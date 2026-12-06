@@ -23,7 +23,7 @@ guard key.isValidSignature(sig, for: indexBytes) else { /* reject the feed */ }
 
 ### Publishing
 
-Add or change a file under `definitions/v1/` and merge to `main`. The **Sign contest definitions** Action rebuilds `index.json`, signs it with the `CONTEST_SIGNING_KEY` repository secret (PEM PKCS#8 Ed25519 private key), verifies the signature against `public-key.txt` and commits `index.json` and `index.json.sig`; GitHub Pages then serves them. Pull requests that touch `definitions/` get a check that the files build into an index.
+Add or change a file under `definitions/v1/` and merge to `main`. The **Sign contest definitions** Action rebuilds `index.json`, signs it with the `CONTEST_SIGNING_KEY` repository secret (an Ed25519 private key, either OpenSSH format from `ssh-keygen` or PEM PKCS#8), verifies the signature against `public-key.txt` and commits `index.json` and `index.json.sig`; GitHub Pages then serves them. Pull requests that touch `definitions/` get a check that the files build into an index.
 
 Locally (signing and verifying need `python3 -m pip install --user cryptography`):
 
@@ -33,10 +33,14 @@ python3 .github/scripts/definitions.py sign KEY.pem     # build + write index.js
 python3 .github/scripts/definitions.py verify           # hashes + signature vs public-key.txt
 ```
 
-Print the public key for `public-key.txt` from the private key (OpenSSL 3):
+Make a key with the `ssh-keygen` built into macOS, and print the public key for `public-key.txt`:
 
 ```sh
-openssl pkey -in contest-signing.pem -pubout -outform DER | tail -c 32 | base64
+ssh-keygen -t ed25519 -N "" -C qsoledger-contests -f ~/contest-signing
+awk '{print $2}' ~/contest-signing.pub | base64 -d | tail -c 32 | base64
 ```
+
+With OpenSSL 3 instead: `openssl genpkey -algorithm ed25519 -out contest-signing.pem`, then
+`openssl pkey -in contest-signing.pem -pubout -outform DER | tail -c 32 | base64`.
 
 Never commit the private key.
