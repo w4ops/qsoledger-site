@@ -1,0 +1,75 @@
+name: Sign contest definitions
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "definitions/**"
+      - ".github/scripts/definitions.py"
+      - ".github/workflows/sign-definitions.yml"
+  pull_request:
+    paths:
+      - "definitions/**"
+      - ".github/scripts/definitions.py"
+      - ".github/workflows/sign-definitions.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: sign-definitions-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check definition files build into an index
+        run: python3 .github/scripts/definitions.py build
+
+  sign:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install --quiet "cryptography==44.0.3"
+
+      - name: Build and sign index.json
+        env:
+          CONTEST_SIGNING_KEY: ${{ secrets.CONTEST_SIGNING_KEY }}
+        run: |
+          if [ -z "$CONTEST_SIGNING_KEY" ]; then
+            echo "::error::Repository secret CONTEST_SIGNING_KEY is not set (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+          umask 077
+          key_file="$RUNNER_TEMP/contest-signing.pem"
+          trap 'rm -f "$key_file"' EXIT
+          printf '%s\n' "$CONTEST_SIGNING_KEY" > "$key_file"
+          python3 .github/scripts/definitions.py sign "$key_file"
+
+      - name: Verify signature against definitions/v1/public-key.txt
+        run: python3 .github/scripts/definitions.py verify
+
+      - name: Commit index.json and index.json.sig
+        run: |
+          git add definitions/v1/index.json definitions/v1/index.json.sig
+          if git diff --cached --quiet; then
+            echo "index.json and index.json.sig are already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sign contest definitions index"
+          git push
