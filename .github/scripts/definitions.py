@@ -44,10 +44,11 @@ def build_index_bytes():
             fail(f"{path.name}: not valid JSON ({e})")
         if doc.get("id") != m["id"]:
             fail(f"{path.name}: \"id\" inside the file must be \"{m['id']}\"")
-        if doc.get("version") != int(m["version"]):
+        version = doc.get("version")
+        if type(version) is not int or version != int(m["version"]):
             fail(f"{path.name}: \"version\" inside the file must be {m['version']}")
         engine_min = doc.get("engineMin")
-        if not isinstance(engine_min, int) or isinstance(engine_min, bool) or engine_min < 1:
+        if type(engine_min) is not int or engine_min < 1:
             fail(f"{path.name}: \"engineMin\" must be a positive integer")
         entries.append({
             "id": m["id"],
