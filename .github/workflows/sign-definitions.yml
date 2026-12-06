@@ -4,12 +4,12 @@ on:
   push:
     branches: [main]
     paths:
-      - "definitions/**"
+      - "contests/**"
       - ".github/scripts/definitions.py"
       - ".github/workflows/sign-definitions.yml"
   pull_request:
     paths:
-      - "definitions/**"
+      - "contests/**"
       - ".github/scripts/definitions.py"
       - ".github/workflows/sign-definitions.yml"
   workflow_dispatch:
@@ -60,12 +60,12 @@ jobs:
           printf '%s\n' "$CONTEST_SIGNING_KEY" > "$key_file"
           python3 .github/scripts/definitions.py sign "$key_file"
 
-      - name: Verify signature against definitions/v1/public-key.txt
+      - name: Verify signature against contests/RA/public-key.txt
         run: python3 .github/scripts/definitions.py verify
 
       - name: Commit index.json and index.json.sig
         run: |
-          git add definitions/v1/index.json definitions/v1/index.json.sig
+          git add contests/RA/index.json contests/RA/index.json.sig
           if git diff --cached --quiet; then
             echo "index.json and index.json.sig are already up to date"
             exit 0
