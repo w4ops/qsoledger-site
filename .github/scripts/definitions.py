@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build, sign and verify the contest-definition index served at
-https://qsoledger.com/contests/R26/.
+https://qsoledger.com/contests/RA/.
 
   python3 .github/scripts/definitions.py build              # rewrite index.json from the files present
   python3 .github/scripts/definitions.py sign KEY.pem       # build, then write index.json.sig
@@ -17,8 +17,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-FEED_DIR = ROOT / "contests" / "R26"
-BASE_URL = "https://qsoledger.com/contests/R26/"
+FEED_DIR = ROOT / "contests" / "RA"
+BASE_URL = "https://qsoledger.com/contests/RA/"
 INDEX = FEED_DIR / "index.json"
 SIG = FEED_DIR / "index.json.sig"
 PUBLIC_KEY = FEED_DIR / "public-key.txt"
