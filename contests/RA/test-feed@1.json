@@ -1,7 +1,0 @@
-{
-  "id": "test-feed",
-  "version": 1,
-  "engineMin": 1,
-  "name": "Test feed (placeholder)",
-  "description": "Placeholder used to prove the signed contest-definition feed end to end. Not a real contest; the app should ignore it."
-}

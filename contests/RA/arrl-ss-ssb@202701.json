@@ -1,0 +1,1014 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "arrl-ss-ssb",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "ARRL November Sweepstakes Phone",
+  "sponsor": {
+    "name": "ARRL",
+    "url": "https://contests.arrl.org/"
+  },
+  "year": 2027,
+  "adifContestID": "ARRL-SS-SSB",
+  "cabrilloContest": "ARRL-SS-SSB",
+  "source": {
+    "rulesURL": "https://contests.arrl.org/ContestRules/SS-Rules.pdf",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "November Sweepstakes Rules Version 2.2 (standing ARRL rules, current on contests.arrl.org)",
+    "datesConfirmed": true,
+    "datesSource": "ARRL contest calendar (contests.arrl.org/calendar.php): SS Phone Nov 20-22, 2027",
+    "discoveryURL": "https://contests.arrl.org/calendar.php"
+  },
+  "periods": [
+    {
+      "start": "2027-11-20T21:00:00Z",
+      "end": "2027-11-22T03:00:00Z"
+    }
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ]
+  },
+  "variants": [
+    {
+      "id": "all",
+      "label": "All stations"
+    }
+  ],
+  "ruleModules": [],
+  "openQuestions": [
+    "Rules Version 2.2 is undated standing text; the ARRL page links the 2026 package. Re-read if a 2027 revision appears.",
+    "The check (last two digits of the year first licensed) must stay the same all contest; the engine should lock sent.check after the first QSO.",
+    "Off-time accounting (24 of 30 hours, 30-minute minimum) is in operatingLimits; how QSOs beyond 24 hours are flagged is an engine decision.",
+    "Limited Antennas is an overlay without a Cabrillo CATEGORY value in the rules; it has no cabrillo token here.",
+    "Precedence comes from the class category (sends); 'U' and 'M' entries also pick a power category."
+  ],
+  "group": "arrl-sweepstakes",
+  "family": "arrl-sweepstakes",
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "class": [
+      {
+        "id": "q",
+        "label": "Single operator QRP (precedence Q)",
+        "maxWatts": 5,
+        "sends": {
+          "prec": "Q"
+        }
+      },
+      {
+        "id": "a",
+        "label": "Single operator low power (precedence A)",
+        "maxWatts": 100,
+        "sends": {
+          "prec": "A"
+        }
+      },
+      {
+        "id": "b",
+        "label": "Single operator high power (precedence B)",
+        "maxWatts": 1500,
+        "sends": {
+          "prec": "B"
+        }
+      },
+      {
+        "id": "u",
+        "label": "Single operator unlimited, assisted (precedence U)",
+        "sends": {
+          "prec": "U"
+        }
+      },
+      {
+        "id": "m",
+        "label": "Multioperator (precedence M)",
+        "sends": {
+          "prec": "M"
+        }
+      },
+      {
+        "id": "s",
+        "label": "School club (precedence S)",
+        "sends": {
+          "prec": "S"
+        }
+      }
+    ],
+    "operator": [
+      {
+        "id": "single-op",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "assisted": [
+      {
+        "id": "non-assisted",
+        "cabrillo": "NON-ASSISTED"
+      },
+      {
+        "id": "assisted",
+        "label": "Unlimited (U) and multioperator",
+        "cabrillo": "ASSISTED"
+      }
+    ],
+    "power": [
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": 1500
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "school",
+        "label": "School club",
+        "cabrillo": "SCHOOL"
+      }
+    ],
+    "overlay": [
+      {
+        "id": "limited-antenna",
+        "label": "Limited antennas overlay"
+      }
+    ]
+  },
+  "operatingLimits": [
+    {
+      "maxHours": 24,
+      "minOffMinutes": 30,
+      "notes": "24 of the 30 hours; off times at least 30 minutes."
+    }
+  ],
+  "exchange": {
+    "sent": [
+      {
+        "id": "nr",
+        "label": "Serial",
+        "kind": "serial",
+        "required": true,
+        "adif": "STX",
+        "cabrilloWidth": 4
+      },
+      {
+        "id": "prec",
+        "label": "Prec",
+        "kind": "domain",
+        "domains": [
+          "ss-precedence"
+        ],
+        "required": true,
+        "adif": "STX_STRING",
+        "cabrilloWidth": 1
+      },
+      {
+        "id": "check",
+        "label": "Check",
+        "kind": "number",
+        "pattern": "^[0-9]{2}$",
+        "required": true,
+        "adif": "STX_STRING",
+        "cabrilloWidth": 2
+      },
+      {
+        "id": "sect",
+        "label": "Section",
+        "kind": "domain",
+        "domains": [
+          "arrl-rac-sections"
+        ],
+        "required": true,
+        "adif": "MY_ARRL_SECT",
+        "cabrilloWidth": 3
+      }
+    ],
+    "received": [
+      {
+        "id": "nr",
+        "label": "Serial",
+        "kind": "serial",
+        "required": true,
+        "adif": "SRX",
+        "cabrilloWidth": 4
+      },
+      {
+        "id": "prec",
+        "label": "Prec",
+        "kind": "domain",
+        "domains": [
+          "ss-precedence"
+        ],
+        "required": true,
+        "adif": "PRECEDENCE",
+        "cabrilloWidth": 1
+      },
+      {
+        "id": "check",
+        "label": "Check",
+        "kind": "number",
+        "pattern": "^[0-9]{2}$",
+        "required": true,
+        "adif": "CHECK",
+        "cabrilloWidth": 2
+      },
+      {
+        "id": "sect",
+        "label": "Section",
+        "kind": "domain",
+        "domains": [
+          "arrl-rac-sections"
+        ],
+        "required": true,
+        "adif": "ARRL_SECT",
+        "cabrilloWidth": 3
+      }
+    ]
+  },
+  "dupe": {
+    "per": [],
+    "locationSensitive": false
+  },
+  "points": [
+    {
+      "points": 2
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "sections",
+      "label": "ARRL/RAC sections",
+      "field": "rcvd.sect",
+      "domains": [
+        "arrl-rac-sections"
+      ],
+      "per": "once"
+    }
+  ],
+  "bonuses": [],
+  "score": {
+    "formula": "qsoPoints * multipliers"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:10} {sent.nr:4} {sent.prec:1} {sent.check:2} {sent.sect:3} {call:10} {rcvd.nr:4} {rcvd.prec:1} {rcvd.check:2} {rcvd.sect:3}",
+    "modeMap": {
+      "CW": "CW",
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.nr",
+      "rcvd.prec",
+      "rcvd.check",
+      "rcvd.sect"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.nr",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.sect",
+      "domain": "arrl-rac-sections",
+      "columns": 10,
+      "per": "none",
+      "groupBy": "area",
+      "label": "Sections (sweep)"
+    },
+    "panels": [
+      {
+        "kind": "exchangeLine",
+        "label": "Exchange",
+        "fields": [
+          "rcvd.nr",
+          "rcvd.prec",
+          "call",
+          "rcvd.check",
+          "rcvd.sect"
+        ],
+        "notes": "One box takes the whole received exchange in any order as copied (e.g. '123 A W1AW 79 CT'); tokens are sorted by shape: number with 1-4 digits = serial, single precedence letter = prec, call-shaped = call, two digits = check, section code = sect. Later tokens of the same shape replace earlier ones (corrections). The parsed parts are shown in the separate boxes and can be edited there."
+      }
+    ]
+  },
+  "messages": {
+    "cutNumbers": {
+      "0": "T",
+      "9": "N"
+    },
+    "run": [
+      {
+        "key": "F1",
+        "label": "CQ",
+        "cw": "CQ SS {MYCALL} {MYCALL}",
+        "voice": {
+          "slot": "cq",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "{CALL} {SERIAL} {sent.prec} {MYCALL} {sent.check} {sent.sect}",
+        "voice": {
+          "slot": "exchange",
+          "live": "only",
+          "prompt": "{CALL} number {SERIAL} {sent.prec} {MYCALL} {sent.check} {sent.sect}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "cw": "TU {MYCALL} SS",
+        "voice": {
+          "slot": "tu",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F4",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F5",
+        "label": "His call",
+        "cw": "{CALL}",
+        "voice": {
+          "slot": "his-call",
+          "live": "only",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{SERIAL} {sent.prec} {MYCALL} {sent.check} {sent.sect}",
+        "voice": {
+          "slot": "repeat",
+          "live": "only",
+          "prompt": "number {SERIAL} {sent.prec} {MYCALL} {sent.check} {sent.sect}"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F8",
+        "label": "NR?",
+        "cw": "NR?",
+        "voice": {
+          "slot": "nr-query",
+          "live": "none"
+        }
+      }
+    ],
+    "sp": [
+      {
+        "key": "F1",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "{SERIAL} {sent.prec} {MYCALL} {sent.check} {sent.sect}",
+        "voice": {
+          "slot": "exchange",
+          "live": "only",
+          "prompt": "number {SERIAL} {sent.prec} {MYCALL} {sent.check} {sent.sect}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "cw": "TU",
+        "voice": {
+          "slot": "tu",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F8",
+        "label": "NR?",
+        "cw": "NR?",
+        "voice": {
+          "slot": "nr-query",
+          "live": "none"
+        }
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "arrl-rac-sections",
+      "title": "ARRL and RAC sections",
+      "notes": "71 ARRL sections and 14 RAC sections. 'area' is the call area row used by the sections grid; DX and MX are not sections and are added per contest as literals.",
+      "entries": [
+        {
+          "code": "CT",
+          "name": "Connecticut",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "EMA",
+          "name": "Eastern Massachusetts",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "ME",
+          "name": "Maine",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "WMA",
+          "name": "Western Massachusetts",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "ENY",
+          "name": "Eastern New York",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "NLI",
+          "name": "New York City - Long Island",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "NNJ",
+          "name": "Northern New Jersey",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "NNY",
+          "name": "Northern New York",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "SNJ",
+          "name": "Southern New Jersey",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "WNY",
+          "name": "Western New York",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware",
+          "area": "3",
+          "country": "US"
+        },
+        {
+          "code": "EPA",
+          "name": "Eastern Pennsylvania",
+          "area": "3",
+          "country": "US"
+        },
+        {
+          "code": "MDC",
+          "name": "Maryland - DC",
+          "area": "3",
+          "country": "US"
+        },
+        {
+          "code": "WPA",
+          "name": "Western Pennsylvania",
+          "area": "3",
+          "country": "US"
+        },
+        {
+          "code": "AL",
+          "name": "Alabama",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "NFL",
+          "name": "Northern Florida",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "PR",
+          "name": "Puerto Rico",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "SFL",
+          "name": "Southern Florida",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "VI",
+          "name": "US Virgin Islands",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "WCF",
+          "name": "West Central Florida",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "NTX",
+          "name": "North Texas",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "STX",
+          "name": "South Texas",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "WTX",
+          "name": "West Texas",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "EB",
+          "name": "East Bay",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "LAX",
+          "name": "Los Angeles",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "ORG",
+          "name": "Orange",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "PAC",
+          "name": "Pacific",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SB",
+          "name": "Santa Barbara",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SCV",
+          "name": "Santa Clara Valley",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SDG",
+          "name": "San Diego",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SF",
+          "name": "San Francisco",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SJV",
+          "name": "San Joaquin Valley",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SV",
+          "name": "Sacramento Valley",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "EWA",
+          "name": "Eastern Washington",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "MT",
+          "name": "Montana",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "UT",
+          "name": "Utah",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "WWA",
+          "name": "Western Washington",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan",
+          "area": "8",
+          "country": "US"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio",
+          "area": "8",
+          "country": "US"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia",
+          "area": "8",
+          "country": "US"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois",
+          "area": "9",
+          "country": "US"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana",
+          "area": "9",
+          "country": "US"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin",
+          "area": "9",
+          "country": "US"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "GH",
+          "name": "Golden Horseshoe",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "ONE",
+          "name": "Ontario East",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "ONN",
+          "name": "Ontario North",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "ONS",
+          "name": "Ontario South",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "TER",
+          "name": "Territories",
+          "area": "Canada",
+          "country": "CA"
+        }
+      ]
+    },
+    {
+      "id": "ss-precedence",
+      "title": "ARRL Sweepstakes precedence",
+      "notes": "The one-letter precedence sent in the Sweepstakes exchange; it is set by the entry category.",
+      "entries": [
+        {
+          "code": "Q",
+          "name": "Single operator QRP (5 W or less)"
+        },
+        {
+          "code": "A",
+          "name": "Single operator low power (100 W or less)"
+        },
+        {
+          "code": "B",
+          "name": "Single operator high power (over 100 W)"
+        },
+        {
+          "code": "U",
+          "name": "Single operator unlimited (any power)"
+        },
+        {
+          "code": "M",
+          "name": "Multioperator (any power)"
+        },
+        {
+          "code": "S",
+          "name": "School club"
+        }
+      ]
+    }
+  ]
+}

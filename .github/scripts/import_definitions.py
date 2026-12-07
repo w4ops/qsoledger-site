@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Copy the ready contest definitions from w4ops/mac-logger v2/main into contests/RA/.
+
+  python3 .github/scripts/import_definitions.py /path/to/mac-logger
+
+Fetches v2/main in that checkout (its working tree is not touched or read), takes
+ContestDefinitions/ from it, and:
+  1. runs ContestDefinitions/validate.py --feed on only the `status: ready` contests plus the
+     templates, shared domains and rule-module registry they need (unverified contests stay out);
+  2. writes each ready contest as contests/RA/<id>@<version>.json, self-contained: its template
+     is merged in (README "Template merge"; variant defaults are left for the app) and every
+     shared domain it names is copied into its own `domains` list;
+  3. runs validate.py --feed again on the self-contained files alone, with no templates or
+     shared domains present;
+  4. rebuilds index.json (definitions.py build).
+A published <id>@<version>.json is never rewritten: if a contest changed, bump its version in
+mac-logger. Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
+main after merge (sign-definitions.yml).
+"""
+import copy
+import io
+import json
+import shutil
+import subprocess
+import sys
+import tarfile
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+FEED_DIR = ROOT / "contests" / "RA"
+BRANCH = "v2/main"
+TEMPLATE_DROP = ("$schema", "kind", "id", "version", "notes", "engineMin")
+REPLACE_KEYS = {"modeGroups"}
+
+
+def fail(msg):
+    sys.exit(f"error: {msg}")
+
+
+def git(repo, *args):
+    return subprocess.run(["git", "-C", str(repo), *args], check=True, capture_output=True).stdout
+
+
+def extract(repo, dest):
+    git(repo, "fetch", "--quiet", "origin", BRANCH)
+    commit = git(repo, "rev-parse", "FETCH_HEAD").decode().strip()
+    tar = git(repo, "archive", "FETCH_HEAD", "ContestDefinitions")
+    with tarfile.open(fileobj=io.BytesIO(tar)) as t:
+        t.extractall(dest, filter="data")
+    return commit, dest / "ContestDefinitions"
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def dump(doc):
+    return (json.dumps(doc, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def merge(base, over):
+    out = copy.deepcopy(base)
+    for k, v in over.items():
+        mergeable = isinstance(v, dict) and isinstance(out.get(k), dict) and k not in REPLACE_KEYS
+        out[k] = merge(out[k], v) if mergeable else copy.deepcopy(v)
+    return out
+
+
+def strings(node):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, dict):
+        for v in node.values():
+            yield from strings(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from strings(v)
+
+
+def self_contained(contest, templates, shared):
+    template = templates.get(contest.get("template"), {})
+    base = {k: v for k, v in template.items() if k not in TEMPLATE_DROP}
+    body = {k: v for k, v in contest.items() if k not in ("$schema", "template")}
+    merged = merge(base, body)
+    out = {k: merged[k] for k in body}
+    out.update((k, merged[k]) for k in merged if k not in out)
+    out["engineMin"] = max(contest["engineMin"], template.get("engineMin", 1))
+    used = set(strings(out)) & set(shared)
+    local = list(out.get("domains", []))
+    for did in sorted(used):
+        d = shared[did]
+        local.append({k: d[k] for k in ("id", "title", "notes", "entries") if k in d})
+    if local:
+        out["domains"] = local
+    return out
+
+
+def validate(stage, src):
+    shutil.copy(src / "validate.py", stage / "validate.py")
+    shutil.copytree(src / "schema", stage / "schema")
+    shutil.copy(src / "rule-modules.json", stage / "rule-modules.json")
+    r = subprocess.run([sys.executable, str(stage / "validate.py"), "--feed"], capture_output=True, text=True)
+    print("  " + (r.stdout.strip().splitlines() or ["(no output)"])[-1])
+    if r.returncode:
+        fail(f"validate.py --feed failed in {stage.name}:\n{r.stdout}{r.stderr}")
+
+
+def main(argv):
+    if len(argv) != 1:
+        sys.exit(__doc__)
+    repo = Path(argv[0]).resolve()
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        commit, src = extract(repo, tmp / "src")
+        print(f"mac-logger {BRANCH} at {commit}")
+        contests = {p.stem: load(p) for p in sorted((src / "contests").glob("*.json"))}
+        templates = {p.stem: load(p) for p in sorted((src / "templates").glob("*.json"))}
+        shared = {p.stem: load(p) for p in sorted((src / "domains").glob("*.json"))}
+        ready = {i: c for i, c in contests.items() if c.get("status") == "ready"}
+        held = sorted(i for i in contests if i not in ready)
+
+        print("checking the ready contests with the templates and domains they use")
+        stage = tmp / "ready"
+        (stage / "contests").mkdir(parents=True)
+        for i in ready:
+            shutil.copy(src / "contests" / f"{i}.json", stage / "contests" / f"{i}.json")
+        resolved = {i: self_contained(c, templates, shared) for i, c in ready.items()}
+        for tid in sorted({c["template"] for c in ready.values() if c.get("template")}):
+            (stage / "templates").mkdir(exist_ok=True)
+            shutil.copy(src / "templates" / f"{tid}.json", stage / "templates" / f"{tid}.json")
+        for did in sorted({d for i, c in ready.items() for d in set(strings(merge(templates.get(c.get("template"), {}), c))) & set(shared)}):
+            (stage / "domains").mkdir(exist_ok=True)
+            shutil.copy(src / "domains" / f"{did}.json", stage / "domains" / f"{did}.json")
+        validate(stage, src)
+
+        print("checking the self-contained files on their own")
+        alone = tmp / "alone"
+        (alone / "contests").mkdir(parents=True)
+        for i, doc in resolved.items():
+            (alone / "contests" / f"{i}.json").write_bytes(dump(doc))
+        validate(alone, src)
+
+        written, unchanged = [], []
+        for i, doc in sorted(resolved.items()):
+            name = f"{i}@{doc['version']}.json"
+            path = FEED_DIR / name
+            data = dump(doc)
+            if path.exists():
+                if path.read_bytes() != data:
+                    fail(f"{name} is already published with different content; bump \"version\" for {i} in mac-logger")
+                unchanged.append(name)
+            else:
+                path.write_bytes(data)
+                written.append(name)
+    published = {p.name.split("@")[0] for p in FEED_DIR.glob("*@*.json")}
+    subprocess.run([sys.executable, str(ROOT / ".github" / "scripts" / "definitions.py"), "build"], check=True)
+    print(f"added {len(written)}: {', '.join(written) or '-'}")
+    print(f"already published, unchanged: {len(unchanged)}")
+    print(f"held back (not ready): {len(held)}: {', '.join(held) or '-'}")
+    stale = sorted(published - set(ready))
+    if stale:
+        print(f"note: in the feed but not ready on {BRANCH} (left as published): {', '.join(stale)}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

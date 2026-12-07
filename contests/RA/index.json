@@ -2,11 +2,165 @@
   "format": 1,
   "definitions": [
     {
-      "id": "test-feed",
-      "version": 1,
+      "id": "arrl-field-day",
+      "version": 202701,
       "engineMin": 1,
-      "sha256": "bfda21311fcf5de46651b6175b4a67d3ae5df8bff1a551c0736c36ffadeec120",
-      "url": "https://qsoledger.com/contests/RA/test-feed@1.json"
+      "sha256": "eaffec61ab64527513aff8ed74601cebe6c642fac90045172f9ee5420831458a",
+      "url": "https://qsoledger.com/contests/RA/arrl-field-day@202701.json"
+    },
+    {
+      "id": "arrl-jan-vhf",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "2fe78d2d930c137c6a8907823a7ddb1879dbf2dd8972cf5c930097f3309ef768",
+      "url": "https://qsoledger.com/contests/RA/arrl-jan-vhf@202701.json"
+    },
+    {
+      "id": "arrl-ss-cw",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "1697657ba53fcca8621372627b49fef11efd2f02a67055e10c80fa075e1599bc",
+      "url": "https://qsoledger.com/contests/RA/arrl-ss-cw@202701.json"
+    },
+    {
+      "id": "arrl-ss-ssb",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "76855b720c1792e42e05d0b4570fd52255ed11a8664f35be21251607a6f95ee6",
+      "url": "https://qsoledger.com/contests/RA/arrl-ss-ssb@202701.json"
+    },
+    {
+      "id": "bc-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "58b840ffcfc5f63f1937275708c40492a3cdfd42ab4020f7e2d76b3391695196",
+      "url": "https://qsoledger.com/contests/RA/bc-qso-party@202701.json"
+    },
+    {
+      "id": "fl-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "8fb0eeb8968adfe463b1e7663d83ce5ab5e27b60885ca7060aaab74198126765",
+      "url": "https://qsoledger.com/contests/RA/fl-qso-party@202701.json"
+    },
+    {
+      "id": "ga-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "0d2350679834c87a890422b47aaac79e0eb91e28c95392eabc46c8c0410a11cf",
+      "url": "https://qsoledger.com/contests/RA/ga-qso-party@202701.json"
+    },
+    {
+      "id": "hi-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "8f74efcc2afab6d043869d4ac992899856db5eabceceeea28e787c8b5ba48c82",
+      "url": "https://qsoledger.com/contests/RA/hi-qso-party@202701.json"
+    },
+    {
+      "id": "la-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "ef123cfa0df9d8cc634168b4377d01f508d84b3fe38537bc91a168f6c0bff77a",
+      "url": "https://qsoledger.com/contests/RA/la-qso-party@202701.json"
+    },
+    {
+      "id": "mi-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "46ee99aac5f7c1fd552896068558e9651402c143ab8fd8f54760774d65489058",
+      "url": "https://qsoledger.com/contests/RA/mi-qso-party@202701.json"
+    },
+    {
+      "id": "mn-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "257b0eae1aa57d349a24f4266b59461d8f6e23d2de794831e43fda8dee7d582b",
+      "url": "https://qsoledger.com/contests/RA/mn-qso-party@202701.json"
+    },
+    {
+      "id": "mo-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "e3b43b4571cf03b237ee88619c05526d8788de1cac87c8817af21c354b1f110d",
+      "url": "https://qsoledger.com/contests/RA/mo-qso-party@202701.json"
+    },
+    {
+      "id": "ms-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "194c7a0732ad0dcb4996db0dc7c6bf66cda3cb9144d22bdd2f5fd124d1528f84",
+      "url": "https://qsoledger.com/contests/RA/ms-qso-party@202701.json"
+    },
+    {
+      "id": "nc-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "cfd270d8ce18a20774661d0049c717c877c428f40777e859ac2462eb37925ea5",
+      "url": "https://qsoledger.com/contests/RA/nc-qso-party@202701.json"
+    },
+    {
+      "id": "nd-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "638485f52b0519c72d943a65631a958be70c0f569685be9760368862bb133ce7",
+      "url": "https://qsoledger.com/contests/RA/nd-qso-party@202701.json"
+    },
+    {
+      "id": "nm-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "61a2bb84fa513afd487ae72654bbb1cddce6f586f20054ffd8fbe5ede4e5f2f4",
+      "url": "https://qsoledger.com/contests/RA/nm-qso-party@202701.json"
+    },
+    {
+      "id": "oh-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "608e395adac7eabbbd79b46405c0deb804b8ec35260641a6a27a436066b30469",
+      "url": "https://qsoledger.com/contests/RA/oh-qso-party@202701.json"
+    },
+    {
+      "id": "on-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "0801f69c645e445e8bda323ea16d5bb672d29e3c7d1c529905807532ce7b9de0",
+      "url": "https://qsoledger.com/contests/RA/on-qso-party@202701.json"
+    },
+    {
+      "id": "qc-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "73bcfa11582400cfb63a10941c112c2db0b52e4b270c6a0814d60b3d36b18e69",
+      "url": "https://qsoledger.com/contests/RA/qc-qso-party@202701.json"
+    },
+    {
+      "id": "va-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "5d12fc24d415a92a02e5b403b2c27528466e9a7de97f2ad3d2fbe9947e423655",
+      "url": "https://qsoledger.com/contests/RA/va-qso-party@202701.json"
+    },
+    {
+      "id": "vt-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "6b1b8e42573627c8485dc5bc08675afece46febbcbaf80020a448314cb4e4d03",
+      "url": "https://qsoledger.com/contests/RA/vt-qso-party@202701.json"
+    },
+    {
+      "id": "wa-salmon-run",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "0a16fc0fe14ed867152db1ffc217dbb11002f7e4ab7c8c112e01e2b1f5001342",
+      "url": "https://qsoledger.com/contests/RA/wa-salmon-run@202701.json"
+    },
+    {
+      "id": "winter-field-day",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "ac12b340b58bac48114ebbf0e93a440f0bfdf25a40d11f39f37c5799dd2d6e42",
+      "url": "https://qsoledger.com/contests/RA/winter-field-day@202701.json"
     }
   ]
 }

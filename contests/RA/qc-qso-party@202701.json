@@ -1,0 +1,764 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "qc-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Quebec QSO Party",
+  "sponsor": {
+    "name": "Club Radio Amateur de l'Outaouais (CRAO)",
+    "url": "https://quebecqsoparty.org/"
+  },
+  "year": 2027,
+  "adifContestID": "QC-QSO-PARTY",
+  "cabrilloContest": "QC-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://quebecqsoparty.org/rules-quebec-qso-party/",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "2026 rules (English)",
+    "datesConfirmed": false,
+    "datesSource": "Projected: Sunday of the third full weekend of April, 1300Z-2400Z (sponsor's stated pattern; 2026 was April 19). Sponsor page still shows 2026.",
+    "discoveryURL": "https://www.contestcalendar.com/contestdetails.php?ref=53"
+  },
+  "periods": [
+    {
+      "start": "2027-04-18T13:00:00Z",
+      "end": "2027-04-19T00:00:00Z"
+    }
+  ],
+  "bands": [
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multi operator (mixed, all power)",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile",
+        "cabrillo": "MOBILE"
+      }
+    ],
+    "mode": [
+      {
+        "id": "mixed",
+        "label": "Mixed",
+        "cabrillo": "MIXED"
+      },
+      {
+        "id": "ph",
+        "label": "Phone only",
+        "cabrillo": "SSB"
+      },
+      {
+        "id": "cw",
+        "label": "CW only",
+        "cabrillo": "CW"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "qc-regions",
+      "title": "Quebec administrative regions (Appendix I)",
+      "entries": [
+        {
+          "code": "BSA",
+          "name": "Bas Saint-Laurent"
+        },
+        {
+          "code": "SLS",
+          "name": "Saguenay-Lac-Saint-Jean"
+        },
+        {
+          "code": "QUE",
+          "name": "National Capital"
+        },
+        {
+          "code": "MAU",
+          "name": "Mauricie"
+        },
+        {
+          "code": "ETE",
+          "name": "Estrie"
+        },
+        {
+          "code": "MTL",
+          "name": "Montreal"
+        },
+        {
+          "code": "OTS",
+          "name": "Outaouais"
+        },
+        {
+          "code": "ATE",
+          "name": "Abitibi-Temiscamingue"
+        },
+        {
+          "code": "CND",
+          "name": "Cote-Nord"
+        },
+        {
+          "code": "NDQ",
+          "name": "Nord-du-Quebec"
+        },
+        {
+          "code": "GIM",
+          "name": "Gaspesie-îles-de-la-Madeleine"
+        },
+        {
+          "code": "CAS",
+          "name": "Chaudiere-Appalaches"
+        },
+        {
+          "code": "LVL",
+          "name": "Laval"
+        },
+        {
+          "code": "LDE",
+          "name": "Lanaudiere"
+        },
+        {
+          "code": "LNS",
+          "name": "Laurentides"
+        },
+        {
+          "code": "MEE",
+          "name": "Monteregie"
+        },
+        {
+          "code": "CDQ",
+          "name": "Centre-du-Quebec"
+        }
+      ]
+    },
+    {
+      "id": "qc-provinces",
+      "title": "Canadian provinces/territories as logged in the QCQP (Appendix II; QC is not valid)",
+      "entries": [
+        {
+          "code": "NF",
+          "name": "Newfoundland"
+        },
+        {
+          "code": "LB",
+          "name": "Labrador"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "NT",
+          "name": "Northern Territories"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        },
+        {
+          "code": "NWT",
+          "name": "Northwest Territories"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints",
+    "byCategory": {
+      "mobile": "ruleModule:per-location-multipliers"
+    }
+  },
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Quebec",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "qc-regions"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "Region",
+            "kind": "domain",
+            "domains": [
+              "qc-regions"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "qc-regions",
+              "qc-provinces",
+              "us-states",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "regions",
+          "label": "Quebec administrative regions",
+          "field": "rcvd.loc",
+          "domains": [
+            "qc-regions"
+          ],
+          "per": "band"
+        },
+        {
+          "id": "provinces",
+          "label": "Provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "qc-provinces"
+          ],
+          "per": "band"
+        },
+        {
+          "id": "states",
+          "label": "US states (incl. AK, HI, DC)",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "band"
+        },
+        {
+          "id": "dx",
+          "label": "DX (one per band)",
+          "field": "rcvd.loc",
+          "domains": [
+            "=DX"
+          ],
+          "per": "band"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "mobile-region",
+          "label": "Mobile: 300 points per region activated (3+ QSOs with 3+ stations)",
+          "kind": "ruleModule",
+          "ruleModule": "location-activation-bonus",
+          "params": {
+            "points": 300,
+            "minQSOs": 3,
+            "minDistinctStations": 3
+          }
+        },
+        {
+          "id": "county-line",
+          "label": "County/parish line: one QSO per county",
+          "kind": "ruleModule",
+          "ruleModule": "county-line-multi-log",
+          "params": {
+            "maxLocations": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Quebec",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "qc-regions"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "qc-regions"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "qc-provinces",
+              "us-states",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "Region",
+            "kind": "domain",
+            "domains": [
+              "qc-regions"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "regions",
+          "label": "Quebec administrative regions",
+          "field": "rcvd.loc",
+          "domains": [
+            "qc-regions"
+          ],
+          "per": "band"
+        }
+      ],
+      "bonuses": []
+    }
+  ],
+  "ruleModules": [
+    "location-activation-bonus",
+    "county-line-multi-log",
+    "per-location-multipliers"
+  ],
+  "openQuestions": [
+    "2027 date projected.",
+    "Appendix II lists both NT ('Northern Territories') and NWT ('Northwest Territories'), and NF/LB separately; kept as published. Kept separate, as published.",
+    "Mobiles on a region boundary log one QSO per region (county-line module)."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band-modeGroup"
+    }
+  }
+}

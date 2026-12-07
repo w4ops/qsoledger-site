@@ -1,0 +1,1335 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "va-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Virginia QSO Party",
+  "sponsor": {
+    "name": "Sterling Park Amateur Radio Club",
+    "url": "https://www.qsl.net/sterling/VA_QSO_Party/2027_VQP/2027_VQP_Main.html"
+  },
+  "year": 2027,
+  "adifContestID": "VA-QSO-PARTY",
+  "cabrilloContest": "VA-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://www.qsl.net/sterling/VA_QSO_Party/2027_VQP/2027_VAQP_Rules.htm",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "2027 rules (sponsor: no changes from 2026)",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor 2027 page: 1400Z Mar 20 - 0400Z Mar 21 and 1200Z - 2400Z Mar 21, 2027.",
+    "discoveryURL": "https://www.contestcalendar.com/contestdetails.php?ref=302"
+  },
+  "periods": [
+    {
+      "start": "2027-03-20T14:00:00Z",
+      "end": "2027-03-21T04:00:00Z"
+    },
+    {
+      "start": "2027-03-21T12:00:00Z",
+      "end": "2027-03-22T00:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m",
+    "1.25m",
+    "70cm"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "RTTY",
+      "PSK31",
+      "PSK63",
+      "OLIVIA",
+      "JS8",
+      "MFSK",
+      "CONTESTI",
+      "HELL",
+      "SSTV",
+      "PKT",
+      "FT8",
+      "FT4"
+    ]
+  },
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-single",
+        "label": "Multi-op single transmitter",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "multi-multi",
+        "label": "Multi-op multi transmitter",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile (Virginia only)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "expedition",
+        "label": "Expedition (Virginia only)",
+        "cabrillo": "PORTABLE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "rover",
+        "label": "Rover (Virginia only)",
+        "cabrillo": "ROVER",
+        "variants": [
+          "in-state"
+        ]
+      }
+    ],
+    "mode": [
+      {
+        "id": "ph",
+        "label": "Phone only",
+        "cabrillo": "SSB"
+      },
+      {
+        "id": "cw",
+        "label": "CW only",
+        "cabrillo": "CW"
+      },
+      {
+        "id": "mixed",
+        "label": "Mixed",
+        "cabrillo": "MIXED"
+      },
+      {
+        "id": "dg",
+        "label": "Digital only",
+        "cabrillo": "DIGITAL"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 150
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "va-counties",
+      "title": "Virginia counties and independent cities (sponsor 3-character abbreviations, cities end in X)",
+      "entries": [
+        {
+          "code": "ACC",
+          "name": "Accomack"
+        },
+        {
+          "code": "ALB",
+          "name": "Albemarle"
+        },
+        {
+          "code": "ALL",
+          "name": "Alleghany"
+        },
+        {
+          "code": "ALX",
+          "name": "Alexandria (city)"
+        },
+        {
+          "code": "AME",
+          "name": "Amelia"
+        },
+        {
+          "code": "AMH",
+          "name": "Amherst"
+        },
+        {
+          "code": "APP",
+          "name": "Appomattox"
+        },
+        {
+          "code": "ARL",
+          "name": "Arlington"
+        },
+        {
+          "code": "AUG",
+          "name": "Augusta"
+        },
+        {
+          "code": "BAT",
+          "name": "Bath"
+        },
+        {
+          "code": "BCH",
+          "name": "Buchanan"
+        },
+        {
+          "code": "BED",
+          "name": "Bedford"
+        },
+        {
+          "code": "BHM",
+          "name": "Buckingham"
+        },
+        {
+          "code": "BLA",
+          "name": "Bland"
+        },
+        {
+          "code": "BOT",
+          "name": "Botetourt"
+        },
+        {
+          "code": "BRU",
+          "name": "Brunswick"
+        },
+        {
+          "code": "BRX",
+          "name": "Bristol (city)"
+        },
+        {
+          "code": "BVX",
+          "name": "Buena Vista (city)"
+        },
+        {
+          "code": "CAM",
+          "name": "Campbell"
+        },
+        {
+          "code": "CCY",
+          "name": "Charles City"
+        },
+        {
+          "code": "CHA",
+          "name": "Charlotte"
+        },
+        {
+          "code": "CHE",
+          "name": "Chesterfield"
+        },
+        {
+          "code": "CHX",
+          "name": "Charlottesville (city)"
+        },
+        {
+          "code": "CLA",
+          "name": "Clarke"
+        },
+        {
+          "code": "CLN",
+          "name": "Caroline"
+        },
+        {
+          "code": "COX",
+          "name": "Colonial Heights (city)"
+        },
+        {
+          "code": "CPX",
+          "name": "Chesapeake (city)"
+        },
+        {
+          "code": "CRA",
+          "name": "Craig"
+        },
+        {
+          "code": "CRL",
+          "name": "Carroll"
+        },
+        {
+          "code": "CUL",
+          "name": "Culpeper"
+        },
+        {
+          "code": "CUM",
+          "name": "Cumberland"
+        },
+        {
+          "code": "CVX",
+          "name": "Covington (city)"
+        },
+        {
+          "code": "DAX",
+          "name": "Danville (city)"
+        },
+        {
+          "code": "DIC",
+          "name": "Dickenson"
+        },
+        {
+          "code": "DIN",
+          "name": "Dinwiddie"
+        },
+        {
+          "code": "EMX",
+          "name": "Emporia (city)"
+        },
+        {
+          "code": "ESS",
+          "name": "Essex"
+        },
+        {
+          "code": "FAU",
+          "name": "Fauquier"
+        },
+        {
+          "code": "FBX",
+          "name": "Fredericksburg (city)"
+        },
+        {
+          "code": "FCX",
+          "name": "Falls Church (city)"
+        },
+        {
+          "code": "FFX",
+          "name": "Fairfax"
+        },
+        {
+          "code": "FLO",
+          "name": "Floyd"
+        },
+        {
+          "code": "FLU",
+          "name": "Fluvanna"
+        },
+        {
+          "code": "FRA",
+          "name": "Franklin"
+        },
+        {
+          "code": "FRE",
+          "name": "Frederick"
+        },
+        {
+          "code": "FRX",
+          "name": "Franklin (city)"
+        },
+        {
+          "code": "FXX",
+          "name": "Fairfax (city)"
+        },
+        {
+          "code": "GAX",
+          "name": "Galax (city)"
+        },
+        {
+          "code": "GIL",
+          "name": "Giles"
+        },
+        {
+          "code": "GLO",
+          "name": "Gloucester"
+        },
+        {
+          "code": "GOO",
+          "name": "Goochland"
+        },
+        {
+          "code": "GRA",
+          "name": "Grayson"
+        },
+        {
+          "code": "GRN",
+          "name": "Greene"
+        },
+        {
+          "code": "GVL",
+          "name": "Greensville"
+        },
+        {
+          "code": "HAL",
+          "name": "Halifax"
+        },
+        {
+          "code": "HAN",
+          "name": "Hanover"
+        },
+        {
+          "code": "HAX",
+          "name": "Hampton (city)"
+        },
+        {
+          "code": "HBX",
+          "name": "Harrisonburg (city)"
+        },
+        {
+          "code": "HCO",
+          "name": "Henrico"
+        },
+        {
+          "code": "HIG",
+          "name": "Highland"
+        },
+        {
+          "code": "HOX",
+          "name": "Hopewell (city)"
+        },
+        {
+          "code": "HRY",
+          "name": "Henry"
+        },
+        {
+          "code": "IOW",
+          "name": "Isle of Wight"
+        },
+        {
+          "code": "JAM",
+          "name": "James City"
+        },
+        {
+          "code": "KGE",
+          "name": "King George"
+        },
+        {
+          "code": "KQN",
+          "name": "King and Queen"
+        },
+        {
+          "code": "KWM",
+          "name": "King William"
+        },
+        {
+          "code": "LAN",
+          "name": "Lancaster"
+        },
+        {
+          "code": "LDN",
+          "name": "Loudoun"
+        },
+        {
+          "code": "LEE",
+          "name": "Lee"
+        },
+        {
+          "code": "LEX",
+          "name": "Lexington (city)"
+        },
+        {
+          "code": "LSA",
+          "name": "Louisa"
+        },
+        {
+          "code": "LUN",
+          "name": "Lunenburg"
+        },
+        {
+          "code": "LYX",
+          "name": "Lynchburg (city)"
+        },
+        {
+          "code": "MAD",
+          "name": "Madison"
+        },
+        {
+          "code": "MAT",
+          "name": "Mathews"
+        },
+        {
+          "code": "MAX",
+          "name": "Manassas (city)"
+        },
+        {
+          "code": "MEC",
+          "name": "Mecklenburg"
+        },
+        {
+          "code": "MID",
+          "name": "Middlesex"
+        },
+        {
+          "code": "MON",
+          "name": "Montgomery"
+        },
+        {
+          "code": "MPX",
+          "name": "Manassas Park (city)"
+        },
+        {
+          "code": "MVX",
+          "name": "Martinsville (city)"
+        },
+        {
+          "code": "NEL",
+          "name": "Nelson"
+        },
+        {
+          "code": "NEW",
+          "name": "New Kent"
+        },
+        {
+          "code": "NFX",
+          "name": "Norfolk (city)"
+        },
+        {
+          "code": "NHA",
+          "name": "Northampton"
+        },
+        {
+          "code": "NNX",
+          "name": "Newport News (city)"
+        },
+        {
+          "code": "NOT",
+          "name": "Nottoway"
+        },
+        {
+          "code": "NRX",
+          "name": "Norton (city)"
+        },
+        {
+          "code": "NUM",
+          "name": "Northumberland"
+        },
+        {
+          "code": "ORG",
+          "name": "Orange"
+        },
+        {
+          "code": "PAG",
+          "name": "Page"
+        },
+        {
+          "code": "PAT",
+          "name": "Patrick"
+        },
+        {
+          "code": "PBX",
+          "name": "Petersburg (city)"
+        },
+        {
+          "code": "PIT",
+          "name": "Pittsylvania"
+        },
+        {
+          "code": "POW",
+          "name": "Powhatan"
+        },
+        {
+          "code": "POX",
+          "name": "Portsmouth (city)"
+        },
+        {
+          "code": "PQX",
+          "name": "Poquoson (city)"
+        },
+        {
+          "code": "PRE",
+          "name": "Prince Edward"
+        },
+        {
+          "code": "PRG",
+          "name": "Prince George"
+        },
+        {
+          "code": "PRW",
+          "name": "Prince William"
+        },
+        {
+          "code": "PUL",
+          "name": "Pulaski"
+        },
+        {
+          "code": "RAP",
+          "name": "Rappahannock"
+        },
+        {
+          "code": "RAX",
+          "name": "Radford (city)"
+        },
+        {
+          "code": "RBR",
+          "name": "Rockbridge"
+        },
+        {
+          "code": "RHM",
+          "name": "Rockingham"
+        },
+        {
+          "code": "RIC",
+          "name": "Richmond"
+        },
+        {
+          "code": "RIX",
+          "name": "Richmond (city)"
+        },
+        {
+          "code": "ROA",
+          "name": "Roanoke"
+        },
+        {
+          "code": "ROX",
+          "name": "Roanoke (city)"
+        },
+        {
+          "code": "RUS",
+          "name": "Russell"
+        },
+        {
+          "code": "SAX",
+          "name": "Salem (city)"
+        },
+        {
+          "code": "SCO",
+          "name": "Scott"
+        },
+        {
+          "code": "SHA",
+          "name": "Southampton"
+        },
+        {
+          "code": "SHE",
+          "name": "Shenandoah"
+        },
+        {
+          "code": "SMY",
+          "name": "Smyth"
+        },
+        {
+          "code": "SPO",
+          "name": "Spotsylvania"
+        },
+        {
+          "code": "STA",
+          "name": "Stafford"
+        },
+        {
+          "code": "STX",
+          "name": "Staunton (city)"
+        },
+        {
+          "code": "SUR",
+          "name": "Surry"
+        },
+        {
+          "code": "SUS",
+          "name": "Sussex"
+        },
+        {
+          "code": "SUX",
+          "name": "Suffolk (city)"
+        },
+        {
+          "code": "TAZ",
+          "name": "Tazewell"
+        },
+        {
+          "code": "VBX",
+          "name": "Virginia Beach (city)"
+        },
+        {
+          "code": "WAR",
+          "name": "Warren"
+        },
+        {
+          "code": "WAS",
+          "name": "Washington"
+        },
+        {
+          "code": "WAX",
+          "name": "Waynesboro (city)"
+        },
+        {
+          "code": "WES",
+          "name": "Westmoreland"
+        },
+        {
+          "code": "WIS",
+          "name": "Wise"
+        },
+        {
+          "code": "WIX",
+          "name": "Winchester (city)"
+        },
+        {
+          "code": "WMX",
+          "name": "Williamsburg (city)"
+        },
+        {
+          "code": "WYT",
+          "name": "Wythe"
+        },
+        {
+          "code": "YOR",
+          "name": "York"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.serial",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "none"
+    }
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.serial:4} {sent.loc:3} {call:13} {rcvd.serial:4} {rcvd.loc:3}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Virginia",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "va-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "serial",
+            "label": "Nr",
+            "kind": "serial",
+            "required": true,
+            "adif": "STX",
+            "cabrilloWidth": 4
+          },
+          {
+            "id": "loc",
+            "label": "County/city",
+            "kind": "domain",
+            "domains": [
+              "va-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 3
+          }
+        ],
+        "received": [
+          {
+            "id": "serial",
+            "label": "Nr",
+            "kind": "serial",
+            "required": true,
+            "adif": "SRX",
+            "cabrilloWidth": 4
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "va-counties",
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 3
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "DG"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Virginia counties and independent cities",
+          "field": "rcvd.loc",
+          "domains": [
+            "va-counties"
+          ],
+          "per": "once"
+        },
+        {
+          "id": "states",
+          "label": "US states except Virginia",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "once",
+          "exclude": [
+            "VA"
+          ]
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "once"
+        },
+        {
+          "id": "dxcc",
+          "label": "DX entities (not US, Alaska, Hawaii, Canada)",
+          "derive": "dxcc",
+          "domains": [
+            "@dxcc-entity"
+          ],
+          "per": "once",
+          "excludeEntities": [
+            "United States",
+            "Alaska",
+            "Hawaii",
+            "Canada"
+          ]
+        },
+        {
+          "id": "activated",
+          "field": "sent.loc",
+          "label": "Mobile/rover/expedition: own county or city after 10+ different stations",
+          "domains": [
+            "va-counties"
+          ],
+          "per": "once",
+          "ruleModule": "activated-county-multiplier",
+          "params": {
+            "minQSOs": 10
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "mobile-points",
+          "label": "3 points per QSO with a Virginia mobile, rover or expedition",
+          "kind": "ruleModule",
+          "ruleModule": "qso-points-override",
+          "params": {
+            "points": 3,
+            "stationTypes": [
+              "mobile",
+              "rover",
+              "expedition"
+            ]
+          }
+        },
+        {
+          "id": "county-activation",
+          "label": "Mobile/rover/expedition: 100 points per county/city with a valid QSO",
+          "kind": "ruleModule",
+          "ruleModule": "location-activation-bonus",
+          "params": {
+            "points": 100,
+            "minQSOs": 1,
+            "minDistinctStations": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Virginia",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "va-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "va-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "serial",
+            "label": "Nr",
+            "kind": "serial",
+            "required": true,
+            "adif": "STX",
+            "cabrilloWidth": 4
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 3
+          }
+        ],
+        "received": [
+          {
+            "id": "serial",
+            "label": "Nr",
+            "kind": "serial",
+            "required": true,
+            "adif": "SRX",
+            "cabrilloWidth": 4
+          },
+          {
+            "id": "loc",
+            "label": "County/city",
+            "kind": "domain",
+            "domains": [
+              "va-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 3
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "DG"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Virginia counties and independent cities",
+          "field": "rcvd.loc",
+          "domains": [
+            "va-counties"
+          ],
+          "per": "once"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "mobile-points",
+          "label": "3 points per QSO with a Virginia mobile, rover or expedition",
+          "kind": "ruleModule",
+          "ruleModule": "qso-points-override",
+          "params": {
+            "points": 3,
+            "stationTypes": [
+              "mobile",
+              "rover",
+              "expedition"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "ruleModules": [
+    "activated-county-multiplier",
+    "location-activation-bonus",
+    "qso-points-override"
+  ],
+  "openQuestions": [
+    "Own-county multiplier for mobiles needs 10 different stations; activated-county-multiplier counts QSOs, so minQSOs 10 approximates it.",
+    "County/city line stations count as one QSO and one multiplier, so no county-line module is used.",
+    "Satellite QSOs are allowed; satellite is not modelled as a band."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  }
+}

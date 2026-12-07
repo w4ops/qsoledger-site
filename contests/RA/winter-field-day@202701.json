@@ -1,0 +1,895 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "winter-field-day",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Winter Field Day",
+  "familyVariant": "winter",
+  "sponsor": {
+    "name": "Winter Field Day Association",
+    "url": "https://winterfieldday.org/"
+  },
+  "year": 2027,
+  "adifContestID": "WFD",
+  "cabrilloContest": "WFD",
+  "source": {
+    "rulesURL": "https://winterfieldday.org/downloads/2027-rules-v3.pdf",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "2027 rules, Version 3, 04 OCT 2026",
+    "datesConfirmed": true,
+    "datesSource": "WFDA 2027 rules: starts 1600 UTC Saturday January 23, ends 21:59 UTC Sunday January 24."
+  },
+  "periods": [
+    {
+      "start": "2027-01-23T16:00:00Z",
+      "end": "2027-01-24T22:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m",
+    "1.25m",
+    "70cm",
+    "33cm",
+    "23cm",
+    "13cm",
+    "9cm",
+    "6cm",
+    "3cm"
+  ],
+  "excludedBands": [
+    "60m",
+    "30m",
+    "17m",
+    "12m"
+  ],
+  "excludedModes": [
+    "FT2",
+    "FST4",
+    "FT4",
+    "FT8",
+    "JT4",
+    "JT9",
+    "JT65",
+    "Q65",
+    "MSK144",
+    "WSPR",
+    "FST4W",
+    "ECHO"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM",
+      "DMR",
+      "C4FM",
+      "DSTAR"
+    ],
+    "CW": [
+      "CW",
+      "MCW"
+    ],
+    "DG": [
+      "RTTY",
+      "PSK31",
+      "PSK63",
+      "OLIVIA",
+      "JS8",
+      "MFSK",
+      "CONTESTI",
+      "HELL",
+      "SSTV",
+      "PKT",
+      "ATV"
+    ]
+  },
+  "categories": {
+    "class": [
+      {
+        "id": "H",
+        "label": "Home"
+      },
+      {
+        "id": "I",
+        "label": "Indoor"
+      },
+      {
+        "id": "O",
+        "label": "Outdoor"
+      },
+      {
+        "id": "M",
+        "label": "Mobile / mobile stationary"
+      }
+    ],
+    "power": [
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "arrl-rac-sections",
+      "title": "ARRL and RAC sections",
+      "notes": "71 ARRL sections and 14 RAC sections. 'area' is the call area row used by the sections grid; DX and MX are not sections and are added per contest as literals.",
+      "entries": [
+        {
+          "code": "CT",
+          "name": "Connecticut",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "EMA",
+          "name": "Eastern Massachusetts",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "ME",
+          "name": "Maine",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "WMA",
+          "name": "Western Massachusetts",
+          "area": "1",
+          "country": "US"
+        },
+        {
+          "code": "ENY",
+          "name": "Eastern New York",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "NLI",
+          "name": "New York City - Long Island",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "NNJ",
+          "name": "Northern New Jersey",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "NNY",
+          "name": "Northern New York",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "SNJ",
+          "name": "Southern New Jersey",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "WNY",
+          "name": "Western New York",
+          "area": "2",
+          "country": "US"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware",
+          "area": "3",
+          "country": "US"
+        },
+        {
+          "code": "EPA",
+          "name": "Eastern Pennsylvania",
+          "area": "3",
+          "country": "US"
+        },
+        {
+          "code": "MDC",
+          "name": "Maryland - DC",
+          "area": "3",
+          "country": "US"
+        },
+        {
+          "code": "WPA",
+          "name": "Western Pennsylvania",
+          "area": "3",
+          "country": "US"
+        },
+        {
+          "code": "AL",
+          "name": "Alabama",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "NFL",
+          "name": "Northern Florida",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "PR",
+          "name": "Puerto Rico",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "SFL",
+          "name": "Southern Florida",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "VI",
+          "name": "US Virgin Islands",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "WCF",
+          "name": "West Central Florida",
+          "area": "4",
+          "country": "US"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "NTX",
+          "name": "North Texas",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "STX",
+          "name": "South Texas",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "WTX",
+          "name": "West Texas",
+          "area": "5",
+          "country": "US"
+        },
+        {
+          "code": "EB",
+          "name": "East Bay",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "LAX",
+          "name": "Los Angeles",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "ORG",
+          "name": "Orange",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "PAC",
+          "name": "Pacific",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SB",
+          "name": "Santa Barbara",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SCV",
+          "name": "Santa Clara Valley",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SDG",
+          "name": "San Diego",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SF",
+          "name": "San Francisco",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SJV",
+          "name": "San Joaquin Valley",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "SV",
+          "name": "Sacramento Valley",
+          "area": "6",
+          "country": "US"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "EWA",
+          "name": "Eastern Washington",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "MT",
+          "name": "Montana",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "UT",
+          "name": "Utah",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "WWA",
+          "name": "Western Washington",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming",
+          "area": "7",
+          "country": "US"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan",
+          "area": "8",
+          "country": "US"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio",
+          "area": "8",
+          "country": "US"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia",
+          "area": "8",
+          "country": "US"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois",
+          "area": "9",
+          "country": "US"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana",
+          "area": "9",
+          "country": "US"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin",
+          "area": "9",
+          "country": "US"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota",
+          "area": "0",
+          "country": "US"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "GH",
+          "name": "Golden Horseshoe",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "ONE",
+          "name": "Ontario East",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "ONN",
+          "name": "Ontario North",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "ONS",
+          "name": "Ontario South",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan",
+          "area": "Canada",
+          "country": "CA"
+        },
+        {
+          "code": "TER",
+          "name": "Territories",
+          "area": "Canada",
+          "country": "CA"
+        }
+      ]
+    }
+  ],
+  "exchange": {
+    "sent": [
+      {
+        "id": "class",
+        "label": "Class",
+        "kind": "class",
+        "pattern": "^[1-9][0-9]?[HIOM]$",
+        "required": true,
+        "adif": "STX_STRING",
+        "cabrilloWidth": 3
+      },
+      {
+        "id": "loc",
+        "label": "Section",
+        "kind": "domain",
+        "domains": [
+          "arrl-rac-sections",
+          "=MX",
+          "=DX"
+        ],
+        "required": true,
+        "adif": "MY_ARRL_SECT",
+        "cabrilloWidth": 5
+      }
+    ],
+    "received": [
+      {
+        "id": "class",
+        "label": "Class",
+        "kind": "class",
+        "pattern": "^[1-9][0-9]?[HIOM]$",
+        "required": true,
+        "adif": "CLASS",
+        "cabrilloWidth": 3
+      },
+      {
+        "id": "loc",
+        "label": "Section",
+        "kind": "domain",
+        "domains": [
+          "arrl-rac-sections",
+          "=MX",
+          "=DX"
+        ],
+        "required": true,
+        "adif": "ARRL_SECT",
+        "cabrilloWidth": 5
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "all",
+      "label": "All stations",
+      "bonuses": [],
+      "objectives": [
+        {
+          "id": "alt-power-station",
+          "label": "Station equipment on alternative power",
+          "multiplier": 1,
+          "kind": "manual"
+        },
+        {
+          "id": "alt-power-100",
+          "label": "100% alternative power",
+          "multiplier": 2,
+          "kind": "manual",
+          "implies": [
+            "alt-power-station"
+          ]
+        },
+        {
+          "id": "away-from-home",
+          "label": "Operate away from home (> 1/2 mile)",
+          "multiplier": 3,
+          "kind": "manual"
+        },
+        {
+          "id": "multiple-antennas",
+          "label": "Deploy and use two or more new antennas",
+          "multiplier": 1,
+          "kind": "manual"
+        },
+        {
+          "id": "sstv-image",
+          "label": "Send and receive the WFD SSTV image",
+          "multiplier": 2,
+          "kind": "manual"
+        },
+        {
+          "id": "crossband-repeater",
+          "label": "Three contacts via your own cross-band repeater",
+          "multiplier": 3,
+          "kind": "manual"
+        },
+        {
+          "id": "winlink",
+          "label": "Send and receive a Winlink email",
+          "multiplier": 1,
+          "kind": "manual"
+        },
+        {
+          "id": "bulletin",
+          "label": "Copy the WFD bulletin",
+          "multiplier": 1,
+          "kind": "manual"
+        },
+        {
+          "id": "six-bands",
+          "label": "3+ QSOs on at least 6 bands",
+          "multiplier": 6,
+          "kind": "computed",
+          "computed": {
+            "rule": "bandsWithMinQSOs",
+            "bands": 6,
+            "minQSOs": 3
+          }
+        },
+        {
+          "id": "twelve-bands",
+          "label": "3+ QSOs on at least 12 bands",
+          "multiplier": 6,
+          "kind": "computed",
+          "computed": {
+            "rule": "bandsWithMinQSOs",
+            "bands": 12,
+            "minQSOs": 3
+          }
+        },
+        {
+          "id": "multiple-modes",
+          "label": "QSOs on at least two mode groups",
+          "multiplier": 2,
+          "kind": "computed",
+          "computed": {
+            "rule": "modeGroupsUsed",
+            "min": 2
+          }
+        },
+        {
+          "id": "qrp",
+          "label": "Whole event QRP (10 W phone / 5 W CW, digital)",
+          "multiplier": 4,
+          "kind": "manual"
+        },
+        {
+          "id": "six-hours",
+          "label": "Operate six continuous hours",
+          "multiplier": 2,
+          "kind": "manual"
+        }
+      ],
+      "score": {
+        "formula": "qsoPoints * (objectiveMultiplier + 1)"
+      }
+    }
+  ],
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.class:3} {sent.loc:5} {call:13} {rcvd.class:3} {rcvd.loc:5}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "PH",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "DG",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "PH",
+      "C4FM": "PH",
+      "DSTAR": "PH",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    },
+    "headers": {
+      "X-EXCHANGE": "{sent.class}",
+      "LOCATION": "{sent.loc}"
+    }
+  },
+  "ruleModules": [],
+  "openQuestions": [
+    "QRP is 10 W on phone and 5 W on CW/digital; maxWatts holds the CW/digital value.",
+    "If a station crosses sections it keeps the first section it worked from (setup rule, not scoring).",
+    "Satellite objectives were removed for 2027."
+  ],
+  "group": "field-day",
+  "family": "field-day",
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": false
+  },
+  "points": [
+    {
+      "modeGroups": [
+        "PH"
+      ],
+      "points": 1
+    },
+    {
+      "modeGroups": [
+        "CW",
+        "DG"
+      ],
+      "points": 2
+    }
+  ],
+  "multipliers": [],
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.class",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "qsoCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "domain": "arrl-rac-sections",
+      "groupBy": "area",
+      "per": "none"
+    }
+  }
+}

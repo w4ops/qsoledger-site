@@ -1,0 +1,564 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "arrl-jan-vhf",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "ARRL January VHF Contest",
+  "sponsor": {
+    "name": "ARRL",
+    "url": "https://contests.arrl.org/"
+  },
+  "year": 2027,
+  "adifContestID": "ARRL-VHF-JAN",
+  "cabrilloContest": "ARRL-VHF-JAN",
+  "source": {
+    "rulesURL": "https://contests.arrl.org/ContestRules/JanJunSep-VHF-Rules.pdf",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "ARRL Jan-Jun-Sep VHF Contest Rules Version 1.2 (standing ARRL rules)",
+    "datesConfirmed": true,
+    "datesSource": "ARRL contest calendar (contests.arrl.org/calendar.php): Jan VHF Jan 16-18, 2027; 1900Z Saturday to 0359Z Monday",
+    "discoveryURL": "https://contests.arrl.org/calendar.php"
+  },
+  "periods": [
+    {
+      "start": "2027-01-16T19:00:00Z",
+      "end": "2027-01-18T04:00:00Z"
+    }
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "AM"
+    ],
+    "FM": [
+      "FM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "FT8",
+      "FT4",
+      "MSK144",
+      "Q65",
+      "JT65",
+      "JT4",
+      "JT9",
+      "FSK441",
+      "RTTY",
+      "PSK31"
+    ]
+  },
+  "bands": [
+    "6m",
+    "2m",
+    "1.25m",
+    "70cm",
+    "33cm",
+    "23cm",
+    "13cm",
+    "9cm",
+    "6cm",
+    "3cm",
+    "1.25cm",
+    "6mm",
+    "4mm",
+    "2.5mm",
+    "2mm",
+    "1mm"
+  ],
+  "categories": {
+    "class": [
+      {
+        "id": "solp",
+        "label": "Single operator low power",
+        "cabrillo": "SINGLE-OP",
+        "maxWattsByBand": {
+          "6m": 200,
+          "2m": 200,
+          "1.25m": 100,
+          "70cm": 100,
+          "33cm": 50,
+          "23cm": 50,
+          "13cm": 50,
+          "9cm": 50,
+          "6cm": 50,
+          "3cm": 50,
+          "1.25cm": 50,
+          "6mm": 50,
+          "4mm": 50,
+          "2.5mm": 50,
+          "2mm": 50,
+          "1mm": 50
+        }
+      },
+      {
+        "id": "sohp",
+        "label": "Single operator high power",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "sop",
+        "label": "Single operator portable (10 W)",
+        "cabrillo": "SINGLE-OP",
+        "maxWatts": 10
+      },
+      {
+        "id": "so3b",
+        "label": "Single operator 3-band (50/144/432 MHz)",
+        "cabrillo": "SINGLE-OP",
+        "bands": [
+          "6m",
+          "2m",
+          "70cm"
+        ],
+        "maxWattsByBand": {
+          "6m": 100,
+          "2m": 100,
+          "70cm": 50
+        }
+      },
+      {
+        "id": "sofm",
+        "label": "Single operator FM only",
+        "cabrillo": "SINGLE-OP",
+        "bands": [
+          "6m",
+          "2m",
+          "1.25m",
+          "70cm",
+          "33cm",
+          "23cm"
+        ],
+        "modeGroups": [
+          "FM"
+        ],
+        "maxWatts": 100
+      },
+      {
+        "id": "rover",
+        "label": "Classic rover",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "rover-limited",
+        "label": "Limited rover (four lowest bands, low power)",
+        "cabrillo": "SINGLE-OP",
+        "bands": [
+          "6m",
+          "2m",
+          "1.25m",
+          "70cm"
+        ],
+        "maxWattsByBand": {
+          "6m": 200,
+          "2m": 200,
+          "1.25m": 100,
+          "70cm": 100
+        }
+      },
+      {
+        "id": "rover-unlimited",
+        "label": "Unlimited rover",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "lm",
+        "label": "Limited multioperator (up to four bands)",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "um",
+        "label": "Unlimited multioperator",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "band": [
+      {
+        "id": "all-bands",
+        "label": "All bands",
+        "cabrillo": "ALL"
+      },
+      {
+        "id": "vhf-3-band",
+        "label": "3-band (SO3B entries)",
+        "cabrillo": "VHF-3-BAND",
+        "bands": [
+          "6m",
+          "2m",
+          "70cm"
+        ]
+      },
+      {
+        "id": "vhf-fm-only",
+        "label": "FM only (SOFM entries)",
+        "cabrillo": "VHF-FM-ONLY",
+        "modeGroups": [
+          "FM"
+        ]
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "portable",
+        "cabrillo": "PORTABLE"
+      },
+      {
+        "id": "rover-station",
+        "label": "Rover (any rover class)",
+        "cabrillo": "ROVER"
+      }
+    ],
+    "mode": [
+      {
+        "id": "all-mode",
+        "label": "All modes"
+      },
+      {
+        "id": "analog",
+        "label": "Analog only (SO, SOP, SO3B)",
+        "modeGroups": [
+          "PH",
+          "FM",
+          "CW"
+        ]
+      }
+    ]
+  },
+  "exchange": {
+    "sent": [
+      {
+        "id": "grid",
+        "label": "Grid",
+        "kind": "grid4",
+        "domains": [
+          "@grid4"
+        ],
+        "required": true,
+        "adif": "MY_GRIDSQUARE",
+        "cabrilloWidth": 6
+      }
+    ],
+    "received": [
+      {
+        "id": "grid",
+        "label": "Grid",
+        "kind": "grid4",
+        "domains": [
+          "@grid4"
+        ],
+        "required": true,
+        "adif": "GRIDSQUARE",
+        "cabrilloWidth": 6
+      }
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band"
+    ],
+    "locationSensitive": true,
+    "locationFields": [
+      "sent.grid",
+      "rcvd.grid"
+    ]
+  },
+  "qsoCountsWhen": {
+    "anyOf": [
+      {
+        "derived": "my.dxcc",
+        "in": [
+          "=K",
+          "=KL7",
+          "=KH6",
+          "=VE"
+        ]
+      },
+      {
+        "derived": "their.dxcc",
+        "in": [
+          "=K",
+          "=KL7",
+          "=KH6",
+          "=VE"
+        ]
+      }
+    ]
+  },
+  "points": [
+    {
+      "when": {
+        "band": [
+          "6m",
+          "2m"
+        ]
+      },
+      "points": 1
+    },
+    {
+      "when": {
+        "band": [
+          "1.25m",
+          "70cm"
+        ]
+      },
+      "points": 2
+    },
+    {
+      "when": {
+        "band": [
+          "33cm",
+          "23cm"
+        ]
+      },
+      "points": 4
+    },
+    {
+      "points": 8
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "grids",
+      "label": "Grids per band",
+      "field": "rcvd.grid",
+      "domains": [
+        "@grid4"
+      ],
+      "per": "band"
+    },
+    {
+      "id": "rover-grids",
+      "label": "Grids activated (rovers)",
+      "field": "sent.grid",
+      "domains": [
+        "@grid4"
+      ],
+      "per": "once",
+      "forCategories": [
+        "rover",
+        "rover-limited",
+        "rover-unlimited"
+      ]
+    }
+  ],
+  "bonuses": [],
+  "score": {
+    "formula": "qsoPoints * multipliers"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.grid:6} {call:13} {rcvd.grid:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "AM": "PH",
+      "FM": "FM",
+      "CW": "CW",
+      "FT8": "DG",
+      "FT4": "DG",
+      "MSK144": "DG",
+      "Q65": "DG",
+      "JT65": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "FSK441": "DG",
+      "RTTY": "RY",
+      "PSK31": "DG"
+    }
+  },
+  "group": "arrl-vhf",
+  "family": "arrl-vhf",
+  "layout": {
+    "entryOrder": [
+      "call",
+      "band",
+      "rcvd.grid"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.grid",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.grid",
+      "domain": "@grid4",
+      "columns": 8,
+      "per": "band",
+      "label": "Grids x bands"
+    },
+    "panels": [
+      {
+        "kind": "roverGridControl",
+        "label": "My grid",
+        "field": "sent.grid",
+        "categories": [
+          "rover",
+          "rover-limited",
+          "rover-unlimited"
+        ],
+        "notes": "Rovers only: current transmitting grid with a 'Change grid' action; lists grids activated so far with QSO counts. A grid change makes every station workable again on every band (dupe locationFields) and the next QSO's sent.grid is the new grid."
+      },
+      {
+        "kind": "neededBands",
+        "label": "Needed",
+        "multipliers": [
+          "grids"
+        ],
+        "notes": "For the call typed: the grids already worked from this station and the bands on which its grid is still new."
+      }
+    ]
+  },
+  "messages": {
+    "cutNumbers": {
+      "0": "T",
+      "9": "N"
+    },
+    "run": [
+      {
+        "key": "F1",
+        "label": "CQ",
+        "cw": "CQ TEST {MYCALL} {MYCALL} TEST",
+        "voice": {
+          "slot": "cq",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "{CALL} {sent.grid}",
+        "voice": {
+          "slot": "exchange",
+          "live": "only",
+          "prompt": "{CALL} {sent.grid}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "cw": "TU {MYCALL} TEST",
+        "voice": {
+          "slot": "tu",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F4",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F5",
+        "label": "His call",
+        "cw": "{CALL}",
+        "voice": {
+          "slot": "his-call",
+          "live": "only",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Grid",
+        "cw": "{sent.grid} {sent.grid}",
+        "voice": {
+          "slot": "grid",
+          "live": "only",
+          "prompt": "{sent.grid} {sent.grid}"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F8",
+        "label": "Grid?",
+        "cw": "GRID?",
+        "voice": {
+          "slot": "grid-query",
+          "live": "none"
+        }
+      }
+    ],
+    "sp": [
+      {
+        "key": "F1",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "TU {sent.grid}",
+        "voice": {
+          "slot": "exchange",
+          "live": "only",
+          "prompt": "thank you {sent.grid}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Grid",
+        "cw": "{sent.grid} {sent.grid}",
+        "voice": {
+          "slot": "grid",
+          "live": "only",
+          "prompt": "{sent.grid} {sent.grid}"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "all",
+      "label": "All stations"
+    }
+  ],
+  "ruleModules": [],
+  "openQuestions": [
+    "Rules Version 1.2 is the standing Jan/Jun/Sep text; the 2027 date comes from the ARRL calendar.",
+    "Rover-to-rover limit: at most 100 QSOs with any one other rover (not Unlimited Rover); not expressible as scoring and left to a log warning.",
+    "Multioperator stations may not work their own operators below 2.3 GHz; not modelled.",
+    "Limited Multioperator may use at most four bands of its choice (any four); category 'bands' cannot express 'choose 4', so the rule is in the label only.",
+    "Rover grid activation counts each grid the rover transmitted from once (multiplier 'rover-grids' with forCategories); the rules give no minimum QSO count per activated grid.",
+    "Cabrillo freq for VHF uses band designators (50, 144, 222, 432, 902, 1.2G, 2.3G ...); the engine's {freq} formatter must apply them above 30 MHz.",
+    "Light (300 GHz and up) is allowed by the rules but is not in the band list.",
+    "The signal report is optional and not part of the exchange here."
+  ]
+}

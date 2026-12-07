@@ -1,0 +1,1106 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "fl-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Florida QSO Party",
+  "sponsor": {
+    "name": "Florida Contest Group",
+    "url": "https://floridaqsoparty.org/"
+  },
+  "year": 2027,
+  "adifContestID": "FCG-FQP",
+  "cabrilloContest": "FCG-FQP",
+  "cabrilloAliases": [
+    "FL-QSO-PARTY"
+  ],
+  "source": {
+    "rulesURL": "https://floridaqsoparty.org/rules/",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "2026 rules page",
+    "datesConfirmed": false,
+    "datesSource": "Projected: last full weekend of April (sponsor's rule), periods as 2026 (1600Z-0159Z, 1200Z-2159Z). Sponsor site only shows 2026.",
+    "discoveryURL": "https://www.contestcalendar.com/contestdetails.php?ref=325"
+  },
+  "periods": [
+    {
+      "start": "2027-04-24T16:00:00Z",
+      "end": "2027-04-25T02:00:00Z"
+    },
+    {
+      "start": "2027-04-25T12:00:00Z",
+      "end": "2027-04-25T22:00:00Z"
+    }
+  ],
+  "bands": [
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "single-op-assisted",
+        "label": "Single operator assisted",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-single",
+        "label": "Multi-single",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "multi-multi",
+        "label": "Multi-multi",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile single-op no driver (Florida only)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "mobile-driver",
+        "label": "Mobile single-op with driver (Florida only)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "mobile-multi-single",
+        "label": "Mobile multi-single (Florida only)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "mobile-multi-multi",
+        "label": "Mobile multi-multi (Florida only)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "expedition",
+        "label": "Expedition (Florida only)",
+        "cabrillo": "EXPEDITION",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "school",
+        "label": "School",
+        "cabrillo": "SCHOOL"
+      },
+      {
+        "id": "special-1x1",
+        "label": "Special 1x1 Spelling Bee station",
+        "cabrillo": "FIXED",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "swl",
+        "label": "SWL",
+        "cabrillo": "SWL"
+      },
+      {
+        "id": "check",
+        "label": "Check log",
+        "cabrillo": "CHECKLOG"
+      }
+    ],
+    "mode": [
+      {
+        "id": "mixed",
+        "label": "Mixed",
+        "cabrillo": "MIXED"
+      },
+      {
+        "id": "ph",
+        "label": "Phone",
+        "cabrillo": "SSB"
+      },
+      {
+        "id": "cw",
+        "label": "CW",
+        "cabrillo": "CW"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null,
+        "multiplier": 1
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100,
+        "multiplier": 2
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5,
+        "multiplier": 3
+      }
+    ],
+    "overlay": [
+      {
+        "id": "novice-tech",
+        "label": "Novice/Technician",
+        "cabrillo": "NOVICE-TECH"
+      },
+      {
+        "id": "rookie",
+        "label": "Rookie (licensed under 3 years)",
+        "cabrillo": "ROOKIE"
+      },
+      {
+        "id": "yl",
+        "label": "YL",
+        "cabrillo": "YL"
+      },
+      {
+        "id": "youth",
+        "label": "Under 25",
+        "cabrillo": "YOUTH"
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "fl-counties",
+      "title": "Florida counties (sponsor three-letter abbreviations)",
+      "entries": [
+        {
+          "code": "ALC",
+          "name": "Alachua"
+        },
+        {
+          "code": "BAK",
+          "name": "Baker"
+        },
+        {
+          "code": "BAY",
+          "name": "Bay"
+        },
+        {
+          "code": "BRA",
+          "name": "Bradford"
+        },
+        {
+          "code": "BRE",
+          "name": "Brevard"
+        },
+        {
+          "code": "BRO",
+          "name": "Broward"
+        },
+        {
+          "code": "CAH",
+          "name": "Calhoun"
+        },
+        {
+          "code": "CHA",
+          "name": "Charlotte"
+        },
+        {
+          "code": "CIT",
+          "name": "Citrus"
+        },
+        {
+          "code": "CLA",
+          "name": "Clay"
+        },
+        {
+          "code": "CLM",
+          "name": "Columbia"
+        },
+        {
+          "code": "CLR",
+          "name": "Collier"
+        },
+        {
+          "code": "DAD",
+          "name": "Miami-Dade"
+        },
+        {
+          "code": "DES",
+          "name": "Desoto"
+        },
+        {
+          "code": "DIX",
+          "name": "Dixie"
+        },
+        {
+          "code": "DUV",
+          "name": "Duval"
+        },
+        {
+          "code": "ESC",
+          "name": "Escambia"
+        },
+        {
+          "code": "FLG",
+          "name": "Flagler"
+        },
+        {
+          "code": "FRA",
+          "name": "Franklin"
+        },
+        {
+          "code": "GAD",
+          "name": "Gadsden"
+        },
+        {
+          "code": "GIL",
+          "name": "Gilchrist"
+        },
+        {
+          "code": "GLA",
+          "name": "Glades"
+        },
+        {
+          "code": "GUL",
+          "name": "Gulf"
+        },
+        {
+          "code": "HAM",
+          "name": "Hamilton"
+        },
+        {
+          "code": "HAR",
+          "name": "Hardee"
+        },
+        {
+          "code": "HEN",
+          "name": "Hendry"
+        },
+        {
+          "code": "HER",
+          "name": "Hernando"
+        },
+        {
+          "code": "HIG",
+          "name": "Highlands"
+        },
+        {
+          "code": "HIL",
+          "name": "Hillsborough"
+        },
+        {
+          "code": "HOL",
+          "name": "Holmes"
+        },
+        {
+          "code": "IDR",
+          "name": "Indian River"
+        },
+        {
+          "code": "JAC",
+          "name": "Jackson"
+        },
+        {
+          "code": "JEF",
+          "name": "Jefferson"
+        },
+        {
+          "code": "LAF",
+          "name": "Lafayette"
+        },
+        {
+          "code": "LAK",
+          "name": "Lake"
+        },
+        {
+          "code": "LEE",
+          "name": "Lee"
+        },
+        {
+          "code": "LEO",
+          "name": "Leon"
+        },
+        {
+          "code": "LEV",
+          "name": "Levy"
+        },
+        {
+          "code": "LIB",
+          "name": "Liberty"
+        },
+        {
+          "code": "MAD",
+          "name": "Madison"
+        },
+        {
+          "code": "MAO",
+          "name": "Marion"
+        },
+        {
+          "code": "MON",
+          "name": "Monroe"
+        },
+        {
+          "code": "MRT",
+          "name": "Martin"
+        },
+        {
+          "code": "MTE",
+          "name": "Manatee"
+        },
+        {
+          "code": "NAS",
+          "name": "Nassau"
+        },
+        {
+          "code": "OKA",
+          "name": "Okaloosa"
+        },
+        {
+          "code": "OKE",
+          "name": "Okeechobee"
+        },
+        {
+          "code": "ORA",
+          "name": "Orange"
+        },
+        {
+          "code": "OSC",
+          "name": "Osceola"
+        },
+        {
+          "code": "PAL",
+          "name": "Palm Beach"
+        },
+        {
+          "code": "PAS",
+          "name": "Pasco"
+        },
+        {
+          "code": "PIN",
+          "name": "Pinellas"
+        },
+        {
+          "code": "POL",
+          "name": "Polk"
+        },
+        {
+          "code": "PUT",
+          "name": "Putnam"
+        },
+        {
+          "code": "SAN",
+          "name": "Santa Rosa"
+        },
+        {
+          "code": "SAR",
+          "name": "Sarasota"
+        },
+        {
+          "code": "SEM",
+          "name": "Seminole"
+        },
+        {
+          "code": "STJ",
+          "name": "St. Johns"
+        },
+        {
+          "code": "STL",
+          "name": "St. Lucie"
+        },
+        {
+          "code": "SUM",
+          "name": "Sumter"
+        },
+        {
+          "code": "SUW",
+          "name": "Suwannee"
+        },
+        {
+          "code": "TAY",
+          "name": "Taylor"
+        },
+        {
+          "code": "UNI",
+          "name": "Union"
+        },
+        {
+          "code": "VOL",
+          "name": "Volusia"
+        },
+        {
+          "code": "WAG",
+          "name": "Washington"
+        },
+        {
+          "code": "WAK",
+          "name": "Wakulla"
+        },
+        {
+          "code": "WAL",
+          "name": "Walton"
+        }
+      ]
+    },
+    {
+      "id": "itu-regions",
+      "title": "ITU regions (maritime mobile exchange)",
+      "entries": [
+        {
+          "code": "R1",
+          "name": "ITU Region 1",
+          "aliases": [
+            "1"
+          ]
+        },
+        {
+          "code": "R2",
+          "name": "ITU Region 2",
+          "aliases": [
+            "2"
+          ]
+        },
+        {
+          "code": "R3",
+          "name": "ITU Region 3",
+          "aliases": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "score": {
+    "formula": "qsoPoints * multipliers * powerMultiplier + bonusPoints",
+    "byCategory": {
+      "mobile": "ruleModule:cumulative-once-multipliers",
+      "mobile-driver": "ruleModule:cumulative-once-multipliers",
+      "mobile-multi-single": "ruleModule:cumulative-once-multipliers",
+      "mobile-multi-multi": "ruleModule:cumulative-once-multipliers",
+      "expedition": "ruleModule:cumulative-once-multipliers",
+      "special-1x1": "ruleModule:qso-count-score"
+    }
+  },
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Florida",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "fl-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "fl-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "fl-counties",
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix",
+              "itu-regions"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "states",
+          "label": "US states (including Florida) and DC",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "home-state",
+          "label": "Florida (any Florida county counts as FL)",
+          "field": "rcvd.loc",
+          "domains": [
+            "fl-counties"
+          ],
+          "per": "modeGroup",
+          "countAs": "FL"
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "dxcc",
+          "label": "DXCC entities",
+          "derive": "dxcc",
+          "domains": [
+            "@dxcc-entity"
+          ],
+          "per": "modeGroup",
+          "excludeEntities": [
+            "United States",
+            "Canada"
+          ]
+        },
+        {
+          "id": "itu",
+          "label": "Maritime mobile ITU regions",
+          "field": "rcvd.loc",
+          "domains": [
+            "itu-regions"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "county-line",
+          "label": "County/parish line: one QSO per county",
+          "kind": "ruleModule",
+          "ruleModule": "county-line-multi-log",
+          "params": {
+            "maxLocations": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Florida",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "fl-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "fl-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix",
+              "itu-regions"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "fl-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Florida counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "fl-counties"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": []
+    }
+  ],
+  "ruleModules": [
+    "county-line-multi-log",
+    "cumulative-once-multipliers",
+    "qso-count-score"
+  ],
+  "openQuestions": [
+    "2027 dates projected (WA7BNM lists April 24-25, 2027; sponsor has not posted).",
+    "Mobile/expedition 'multipliers counted once overall': unclear whether that removes the once-per-mode rule or only pools counties; modelled as both.",
+    "Low power is 'greater than 5 W and less than 100 W'; exactly 100 W is not covered (treated as low).",
+    "Sponsor's Cabrillo spec PDF link returns 404; QSO line follows the generic party layout."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band-modeGroup"
+    }
+  }
+}

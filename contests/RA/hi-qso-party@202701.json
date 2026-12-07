@@ -1,0 +1,759 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "hi-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Hawaii QSO Party",
+  "sponsor": {
+    "name": "Hawaii QSO Party committee",
+    "url": "https://www.hawaiiqsoparty.org/"
+  },
+  "year": 2027,
+  "adifContestID": "HI-QSO-PARTY",
+  "cabrilloContest": "HI-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://www.hawaiiqsoparty.org/rules-page/",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "Current rules page (operating period 1600 UTC Aug 21 - 0359 UTC Aug 23, Saturday Aug 21)",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor home page: 'Next: August 21-22, 2027'; rules page: 36 hours from 1600 UTC Aug 21 through 0359 UTC Aug 23 (Saturday Aug 21). WA7BNM's 28-30 Aug projection is superseded.",
+    "discoveryURL": "https://www.contestcalendar.com/stateparties.php"
+  },
+  "periods": [
+    {
+      "start": "2027-08-21T16:00:00Z",
+      "end": "2027-08-23T04:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "RTTY",
+      "PSK31",
+      "PSK63",
+      "OLIVIA",
+      "JS8",
+      "MFSK",
+      "CONTESTI",
+      "HELL",
+      "SSTV",
+      "PKT",
+      "FT8",
+      "FT4",
+      "FT2",
+      "FST4",
+      "JT4",
+      "JT9",
+      "JT65",
+      "Q65",
+      "MSK144",
+      "ATV"
+    ]
+  },
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-multi",
+        "label": "Multi-op multi-transmitter",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": 1500
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": false
+  },
+  "domains": [
+    {
+      "id": "hi-districts",
+      "title": "Hawaii multiplier districts (sponsor Mult Map abbreviations)",
+      "entries": [
+        {
+          "code": "KAU",
+          "name": "Kauai"
+        },
+        {
+          "code": "NII",
+          "name": "Niihau"
+        },
+        {
+          "code": "HON",
+          "name": "Honolulu"
+        },
+        {
+          "code": "LHN",
+          "name": "Leeward Oahu"
+        },
+        {
+          "code": "PRL",
+          "name": "Pearl Harbor"
+        },
+        {
+          "code": "WHN",
+          "name": "Windward Oahu"
+        },
+        {
+          "code": "KAL",
+          "name": "Kalawao"
+        },
+        {
+          "code": "LNI",
+          "name": "Lanai"
+        },
+        {
+          "code": "MAU",
+          "name": "Maui"
+        },
+        {
+          "code": "MOL",
+          "name": "Molokai"
+        },
+        {
+          "code": "HIL",
+          "name": "Hilo"
+        },
+        {
+          "code": "KOH",
+          "name": "Kohala"
+        },
+        {
+          "code": "KON",
+          "name": "Kona"
+        },
+        {
+          "code": "VOL",
+          "name": "Volcano"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Hawaii",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "hi-districts"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "District",
+            "kind": "domain",
+            "domains": [
+              "hi-districts"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "hi-districts",
+              "us-states",
+              "ca-provinces",
+              "=DX",
+              "@grid4"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 3
+        },
+        {
+          "modeGroups": [
+            "DG"
+          ],
+          "points": 3
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "districts",
+          "label": "Hawaii districts",
+          "field": "rcvd.loc",
+          "domains": [
+            "hi-districts"
+          ],
+          "per": "once"
+        },
+        {
+          "id": "states",
+          "label": "US states including DC",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "once",
+          "exclude": [
+            "HI"
+          ]
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "once"
+        },
+        {
+          "id": "dxcc",
+          "label": "DXCC entities",
+          "derive": "dxcc",
+          "domains": [
+            "@dxcc-entity"
+          ],
+          "per": "once",
+          "excludeEntities": [
+            "United States",
+            "Canada",
+            "Hawaii",
+            "Alaska"
+          ]
+        }
+      ],
+      "bonuses": []
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Hawaii",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "hi-districts"
+        ]
+      },
+      "qsoCountsWhen": {
+        "anyOf": [
+          {
+            "field": "rcvd.loc",
+            "in": [
+              "hi-districts"
+            ]
+          },
+          {
+            "field": "rcvd.loc",
+            "in": [
+              "@grid4"
+            ]
+          }
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "District",
+            "kind": "domain",
+            "domains": [
+              "hi-districts",
+              "@grid4"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 3
+        },
+        {
+          "modeGroups": [
+            "DG"
+          ],
+          "points": 3
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "districts",
+          "label": "Hawaii districts (per band)",
+          "field": "rcvd.loc",
+          "domains": [
+            "hi-districts"
+          ],
+          "per": "band"
+        }
+      ],
+      "bonuses": []
+    }
+  ],
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 7,
+      "per": "band",
+      "domain": "hi-districts"
+    }
+  },
+  "ruleModules": [],
+  "openQuestions": [
+    "Rules page heading still reads 2026 but its operating period (Saturday Aug 21, 1600Z - 0359Z Aug 23) only fits 2027 and matches the home page's 'Next: August 21-22, 2027'; treated as the 2027 rules.",
+    "QSOs count once per band per mode group: CW, SSB, digital (all digital modes incl. RTTY, PSK, FT4/FT8, VarAC are one 'digital' group).",
+    "Non-Hawaii multipliers are the 14 districts per band (max 84); Hawaii station multipliers (districts, states incl. DC, provinces, DXCC) count once only.",
+    "Modes that cannot send a QTH name (FT8/FT4) may exchange a 4-character grid in the QTH column (fake ZZ00 accepted); the sponsor's log checker then assigns the multiplier from the worked call's QRZ address. The engine cannot score multipliers from a grid, so grid-only QSOs count points but no multiplier until log checking.",
+    "Out-of-state stations: only QSOs with Hawaii stations count; grid-logged digital QSOs are assumed to be with Hawaii stations (sponsor ignores non-HI QSOs).",
+    "Sent QTH must always be the district/state/province, never a grid.",
+    "DX stations send 'DX'; the DXCC entity is derived from the call sign. US and Canada assumed not to count as DXCC entities."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  }
+}

@@ -27,11 +27,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Check definition files build into an index
         run: python3 .github/scripts/definitions.py build
+      - name: Check no published definition file is changed
+        run: |
+          changed=$(git diff --name-only --diff-filter=MR "origin/${{ github.base_ref }}...HEAD" -- 'contests/RA/*@*.json')
+          if [ -n "$changed" ]; then
+            echo "::error::Published definition files must not change; bump the contest's version instead: $changed"
+            exit 1
+          fi
 
   sign:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
