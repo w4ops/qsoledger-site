@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Copy the ready contest definitions from w4ops/mac-logger v2/main into contests/RA/.
 
-  python3 .github/scripts/import_definitions.py /path/to/mac-logger [--hold ID ...]
+  python3 .github/scripts/import_definitions.py /path/to/mac-logger [--hold ID ...] [--branch NAME]
 
-Fetches v2/main in that checkout (its working tree is not touched or read), takes
-ContestDefinitions/ from it, and:
-  1. runs ContestDefinitions/validate.py --feed on only the `status: ready` contests plus the
+Fetches v2/main (or the --branch given, e.g. a definitions PR not yet merged) in that checkout (its working tree is not touched or read), takes
+LoggerCore/Sources/ContestEngine/Definitions/ from it, and:
+  1. runs validate.py --feed on only the `status: ready` contests plus the
      templates, shared domains and rule-module registry they need (unverified contests stay out);
   2. writes each ready contest as contests/RA/<id>@<version>.json, self-contained: its template
      is merged in (README "Template merge"; variant defaults are left for the app) and every
@@ -15,7 +15,9 @@ ContestDefinitions/ from it, and:
   4. rebuilds index.json (definitions.py build).
 While contests/RA/locked says "false" (until the first TestFlight build), a changed contest is
 rewritten in place at the same version. Once locked, a published <id>@<version>.json is never
-rewritten: bump its version in mac-logger. `--hold ID` keeps a ready contest out (e.g. while a fix is pending). Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
+rewritten: bump its version in mac-logger. With --branch, only the definitions come from that branch;
+validate.py, schema/ and rule-modules.json always come from v2/main, so importing an unmerged branch never runs
+its code (merge validator changes first). `--hold ID` keeps a ready contest out (e.g. while a fix is pending). Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
 main after merge (sign-definitions.yml).
 """
 import copy
@@ -31,6 +33,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 FEED_DIR = ROOT / "contests" / "RA"
 BRANCH = "v2/main"
+DEFS = "LoggerCore/Sources/ContestEngine/Definitions"
 TEMPLATE_DROP = ("$schema", "kind", "id", "version", "notes", "engineMin")
 REPLACE_KEYS = {"modeGroups"}
 
@@ -43,13 +46,13 @@ def git(repo, *args):
     return subprocess.run(["git", "-C", str(repo), *args], check=True, capture_output=True).stdout
 
 
-def extract(repo, dest):
-    git(repo, "fetch", "--quiet", "origin", BRANCH)
+def extract(repo, dest, branch):
+    git(repo, "fetch", "--quiet", "origin", branch)
     commit = git(repo, "rev-parse", "FETCH_HEAD").decode().strip()
-    tar = git(repo, "archive", "FETCH_HEAD", "ContestDefinitions")
+    tar = git(repo, "archive", "FETCH_HEAD", DEFS)
     with tarfile.open(fileobj=io.BytesIO(tar)) as t:
         t.extractall(dest, filter="data")
-    return commit, dest / "ContestDefinitions"
+    return commit, dest / DEFS
 
 
 def load(path):
@@ -114,11 +117,13 @@ def feed_locked():
 
 
 def main(argv):
-    args, hold = [], set()
+    args, hold, branch = [], set(), BRANCH
     while argv:
         a = argv.pop(0)
         if a == "--hold" and argv:
             hold.add(argv.pop(0))
+        elif a == "--branch" and argv:
+            branch = argv.pop(0)
         else:
             args.append(a)
     if len(args) != 1:
@@ -126,8 +131,9 @@ def main(argv):
     repo = Path(args[0]).resolve()
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        commit, src = extract(repo, tmp / "src")
-        print(f"mac-logger {BRANCH} at {commit}")
+        commit, src = extract(repo, tmp / "src", branch)
+        tools = src if branch == BRANCH else extract(repo, tmp / "tools", BRANCH)[1]
+        print(f"mac-logger {branch} at {commit}")
         contests = {p.stem: load(p) for p in sorted((src / "contests").glob("*.json"))}
         templates = {p.stem: load(p) for p in sorted((src / "templates").glob("*.json"))}
         shared = {p.stem: load(p) for p in sorted((src / "domains").glob("*.json"))}
@@ -146,14 +152,14 @@ def main(argv):
         for did in sorted({d for i, c in ready.items() for d in set(strings(merge(templates.get(c.get("template"), {}), c))) & set(shared)}):
             (stage / "domains").mkdir(exist_ok=True)
             shutil.copy(src / "domains" / f"{did}.json", stage / "domains" / f"{did}.json")
-        validate(stage, src)
+        validate(stage, tools)
 
         print("checking the self-contained files on their own")
         alone = tmp / "alone"
         (alone / "contests").mkdir(parents=True)
         for i, doc in resolved.items():
             (alone / "contests" / f"{i}.json").write_bytes(dump(doc))
-        validate(alone, src)
+        validate(alone, tools)
 
         locked = feed_locked()
         written, rewritten, unchanged = [], [], []
@@ -180,7 +186,7 @@ def main(argv):
     print(f"held back (not ready): {len(held)}: {', '.join(held) or '-'}")
     stale = sorted(published - set(ready))
     if stale:
-        print(f"note: in the feed but not ready on {BRANCH} (left as published): {', '.join(stale)}")
+        print(f"note: in the feed but not ready on {branch} (left as published): {', '.join(stale)}")
 
 
 if __name__ == "__main__":

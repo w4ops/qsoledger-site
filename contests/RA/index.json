@@ -142,6 +142,20 @@
       "url": "https://qsoledger.com/contests/RA/va-qso-party@202701.json"
     },
     {
+      "id": "vt-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "ac046a73820978bb440793b3fa4a8affc5ebba48bcc4972edb9cba45633d7105",
+      "url": "https://qsoledger.com/contests/RA/vt-qso-party@202701.json"
+    },
+    {
+      "id": "wa-salmon-run",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "577b8410561a66ca3f5c803cc262cb338abf99f8e25afed15d808c1167fe6658",
+      "url": "https://qsoledger.com/contests/RA/wa-salmon-run@202701.json"
+    },
+    {
       "id": "winter-field-day",
       "version": 202701,
       "engineMin": 1,
