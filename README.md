@@ -23,9 +23,27 @@ guard key.isValidSignature(sig, for: indexBytes) else { /* reject the feed */ }
 // then check each downloaded definition's SHA-256 against its index entry
 ```
 
+### What the feed carries
+
+Only contests marked `status: ready` in `w4ops/mac-logger` (`v2/main`, `ContestDefinitions/`). Each file is self-contained: its template is merged in and every shared domain it uses (`us-states`, `arrl-rac-sections`, …) is copied into its own `domains` list, so the file's SHA-256 in the index covers everything it needs. Templates, shared domains and the rule-module registry are not published as files. Variant defaults are left in place; the app merges them as it does for its bundled definitions.
+
+The app keeps its bundled definitions as the floor: for each contest id it uses the highest `version` whose `engineMin` is no higher than its own engine number, and only replaces a bundled definition with a higher version. Every 2027 file is `engineMin` 1, the first engine.
+
+Until the first TestFlight build the feed is unlocked: `contests/RA/locked` says `false`, and a published `<id>@<version>.json` may be rewritten in place at the same version (a re-import overwrites changed files; the PR check allows it). Before the first TestFlight build, change `contests/RA/locked` to `true`. From then on a published file never changes (pull requests that modify one fail the check, and the import refuses), and a corrected contest gets a new version, e.g. `202702`. Anything other than `false`, or a missing file, counts as locked, and the lock is one-way: the PR check fails a change from locked back to `false`.
+
 ### Publishing
 
-Add or change a file under `contests/RA/` and merge to `main`. The **Sign contest definitions** Action rebuilds `index.json`, signs it with the `CONTEST_SIGNING_KEY` repository secret (an Ed25519 private key, either OpenSSH format from `ssh-keygen` or PEM PKCS#8), verifies the signature against `public-key.txt` and commits `index.json` and `index.json.sig`; GitHub Pages then serves them. Pull requests that touch `contests/` get a check that the files build into an index.
+To bring in contests from mac-logger, run this with a local clone of it (needs `python3 -m pip install --user jsonschema`), then open a pull request with the result:
+
+```sh
+python3 .github/scripts/import_definitions.py ~/path/to/mac-logger
+```
+
+It fetches `v2/main`, runs `validate.py --feed` on the ready contests with the templates and domains they use, writes the self-contained files, checks them again on their own, and rebuilds `index.json`. Unverified contests are listed as held back.
+
+`--hold ID ...` keeps ready contests out too. Until w4ops/mac-logger#352 (Vermont FT8/FT4 fix) and w4ops/mac-logger#354 (Salmon Run bonus `per` change) are merged, run it with `--hold vt-qso-party --hold wa-salmon-run` so their old files aren't published.
+
+Merge the pull request to `main`. The **Sign contest definitions** Action rebuilds `index.json`, signs it with the `CONTEST_SIGNING_KEY` repository secret (an Ed25519 private key, either OpenSSH format from `ssh-keygen` or PEM PKCS#8), verifies the signature against `public-key.txt` and commits `index.json` and `index.json.sig`; GitHub Pages then serves them. Pull requests that touch `contests/` get a check that the files build into an index.
 
 Locally (signing and verifying need `python3 -m pip install --user cryptography`):
 

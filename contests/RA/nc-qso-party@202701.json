@@ -1,0 +1,1245 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "nc-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "North Carolina QSO Party",
+  "sponsor": {
+    "name": "North Carolina QSO Party committee",
+    "url": "http://ncqsoparty.org/"
+  },
+  "year": 2027,
+  "adifContestID": "NC-QSO-PARTY",
+  "cabrilloContest": "NC-QSO-PARTY",
+  "source": {
+    "rulesURL": "http://ncqsoparty.org/rules/",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "2027 rules (Rules_2027_261115a.pdf, updated 2026-11)",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor: 1500 UTC Feb 28 to 0100 UTC Mar 1, 2027.",
+    "discoveryURL": "https://www.contestcalendar.com/contestdetails.php?ref=265"
+  },
+  "periods": [
+    {
+      "start": "2027-02-28T15:00:00Z",
+      "end": "2027-03-01T01:00:00Z"
+    }
+  ],
+  "bands": [
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "RTTY",
+      "PSK31",
+      "PSK63",
+      "OLIVIA",
+      "JS8",
+      "MFSK",
+      "CONTESTI",
+      "HELL",
+      "SSTV",
+      "PKT"
+    ]
+  },
+  "excludedModes": [
+    "FT8",
+    "FT4"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multi operator (North Carolina only)",
+        "cabrillo": "MULTI-OP",
+        "variants": [
+          "in-state"
+        ]
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile (North Carolina only)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "portable",
+        "label": "Portable / expedition (North Carolina only)",
+        "cabrillo": "PORTABLE",
+        "variants": [
+          "in-state"
+        ]
+      }
+    ],
+    "mode": [
+      {
+        "id": "ph",
+        "label": "Phone only",
+        "cabrillo": "SSB"
+      },
+      {
+        "id": "cw",
+        "label": "CW only",
+        "cabrillo": "CW"
+      },
+      {
+        "id": "mixed",
+        "label": "Mixed",
+        "cabrillo": "MIXED"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 150
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "nc-counties",
+      "title": "North Carolina counties (NCQP 3-letter abbreviations)",
+      "entries": [
+        {
+          "code": "ALA",
+          "name": "Alamance"
+        },
+        {
+          "code": "ALE",
+          "name": "Alexander"
+        },
+        {
+          "code": "ALL",
+          "name": "Alleghany"
+        },
+        {
+          "code": "ANS",
+          "name": "Anson"
+        },
+        {
+          "code": "ASH",
+          "name": "Ashe"
+        },
+        {
+          "code": "AVE",
+          "name": "Avery"
+        },
+        {
+          "code": "BEA",
+          "name": "Beaufort"
+        },
+        {
+          "code": "BER",
+          "name": "Bertie"
+        },
+        {
+          "code": "BLA",
+          "name": "Bladen"
+        },
+        {
+          "code": "BRU",
+          "name": "Brunswick"
+        },
+        {
+          "code": "BUN",
+          "name": "Buncombe"
+        },
+        {
+          "code": "BUR",
+          "name": "Burke"
+        },
+        {
+          "code": "CAB",
+          "name": "Cabarrus"
+        },
+        {
+          "code": "CAL",
+          "name": "Caldwell"
+        },
+        {
+          "code": "CAM",
+          "name": "Camden"
+        },
+        {
+          "code": "CAR",
+          "name": "Carteret"
+        },
+        {
+          "code": "CAS",
+          "name": "Caswell"
+        },
+        {
+          "code": "CAT",
+          "name": "Catawba"
+        },
+        {
+          "code": "CHA",
+          "name": "Chatham"
+        },
+        {
+          "code": "CHE",
+          "name": "Cherokee"
+        },
+        {
+          "code": "CHO",
+          "name": "Chowen"
+        },
+        {
+          "code": "CLA",
+          "name": "Clay"
+        },
+        {
+          "code": "CLE",
+          "name": "Cleveland"
+        },
+        {
+          "code": "COL",
+          "name": "Columbus"
+        },
+        {
+          "code": "CRA",
+          "name": "Craven"
+        },
+        {
+          "code": "CUM",
+          "name": "Cumberland"
+        },
+        {
+          "code": "CUR",
+          "name": "Currituck"
+        },
+        {
+          "code": "DAR",
+          "name": "Dare"
+        },
+        {
+          "code": "DAV",
+          "name": "Davie"
+        },
+        {
+          "code": "DUP",
+          "name": "Duplin"
+        },
+        {
+          "code": "DUR",
+          "name": "Durham"
+        },
+        {
+          "code": "DVD",
+          "name": "Davidson"
+        },
+        {
+          "code": "EDG",
+          "name": "Edgecombe"
+        },
+        {
+          "code": "FOR",
+          "name": "Forsyth"
+        },
+        {
+          "code": "FRA",
+          "name": "Franklin"
+        },
+        {
+          "code": "GAS",
+          "name": "Gaston"
+        },
+        {
+          "code": "GAT",
+          "name": "Gates"
+        },
+        {
+          "code": "GRA",
+          "name": "Granville"
+        },
+        {
+          "code": "GRE",
+          "name": "Greene"
+        },
+        {
+          "code": "GRM",
+          "name": "Graham"
+        },
+        {
+          "code": "GUI",
+          "name": "Guilford"
+        },
+        {
+          "code": "HAL",
+          "name": "Halifax"
+        },
+        {
+          "code": "HAR",
+          "name": "Harnett"
+        },
+        {
+          "code": "HAY",
+          "name": "Haywood"
+        },
+        {
+          "code": "HEN",
+          "name": "Henderson"
+        },
+        {
+          "code": "HER",
+          "name": "Hertford"
+        },
+        {
+          "code": "HOK",
+          "name": "Hoke"
+        },
+        {
+          "code": "HYD",
+          "name": "Hyde"
+        },
+        {
+          "code": "IRE",
+          "name": "Iredell"
+        },
+        {
+          "code": "JAC",
+          "name": "Jackson"
+        },
+        {
+          "code": "JOH",
+          "name": "Johnston"
+        },
+        {
+          "code": "JON",
+          "name": "Jones"
+        },
+        {
+          "code": "LEE",
+          "name": "Lee"
+        },
+        {
+          "code": "LEN",
+          "name": "Lenoir"
+        },
+        {
+          "code": "LIN",
+          "name": "Lincoln"
+        },
+        {
+          "code": "MAC",
+          "name": "Macon"
+        },
+        {
+          "code": "MAD",
+          "name": "Madison"
+        },
+        {
+          "code": "MAR",
+          "name": "Martin"
+        },
+        {
+          "code": "MCD",
+          "name": "Mcdowell"
+        },
+        {
+          "code": "MEC",
+          "name": "Mecklenburg"
+        },
+        {
+          "code": "MIT",
+          "name": "Mitchell"
+        },
+        {
+          "code": "MON",
+          "name": "Montgomery"
+        },
+        {
+          "code": "MOO",
+          "name": "Moore"
+        },
+        {
+          "code": "NAS",
+          "name": "Nash"
+        },
+        {
+          "code": "NEW",
+          "name": "New Hanover"
+        },
+        {
+          "code": "NOR",
+          "name": "Northampton"
+        },
+        {
+          "code": "ONS",
+          "name": "Onslow"
+        },
+        {
+          "code": "ORA",
+          "name": "Orange"
+        },
+        {
+          "code": "PAM",
+          "name": "Pamlico"
+        },
+        {
+          "code": "PAS",
+          "name": "Pasquotank"
+        },
+        {
+          "code": "PEN",
+          "name": "Pender"
+        },
+        {
+          "code": "PEQ",
+          "name": "Perquimans"
+        },
+        {
+          "code": "PER",
+          "name": "Person"
+        },
+        {
+          "code": "PIT",
+          "name": "Pitt"
+        },
+        {
+          "code": "POL",
+          "name": "Polk"
+        },
+        {
+          "code": "RAN",
+          "name": "Randolph"
+        },
+        {
+          "code": "RIC",
+          "name": "Richmond"
+        },
+        {
+          "code": "ROB",
+          "name": "Robeson"
+        },
+        {
+          "code": "ROC",
+          "name": "Rockingham"
+        },
+        {
+          "code": "ROW",
+          "name": "Rowan"
+        },
+        {
+          "code": "RUT",
+          "name": "Rutherford"
+        },
+        {
+          "code": "SAM",
+          "name": "Sampson"
+        },
+        {
+          "code": "SCO",
+          "name": "Scotland"
+        },
+        {
+          "code": "STA",
+          "name": "Stanly"
+        },
+        {
+          "code": "STO",
+          "name": "Stokes"
+        },
+        {
+          "code": "SUR",
+          "name": "Surry"
+        },
+        {
+          "code": "SWA",
+          "name": "Swain"
+        },
+        {
+          "code": "TRA",
+          "name": "Transylvania"
+        },
+        {
+          "code": "TYR",
+          "name": "Tyrrell"
+        },
+        {
+          "code": "UNI",
+          "name": "Union"
+        },
+        {
+          "code": "VAN",
+          "name": "Vance"
+        },
+        {
+          "code": "WAK",
+          "name": "Wake"
+        },
+        {
+          "code": "WAR",
+          "name": "Warren"
+        },
+        {
+          "code": "WAS",
+          "name": "Washington"
+        },
+        {
+          "code": "WAT",
+          "name": "Watauga"
+        },
+        {
+          "code": "WAY",
+          "name": "Wayne"
+        },
+        {
+          "code": "WIL",
+          "name": "Wilson"
+        },
+        {
+          "code": "WLK",
+          "name": "Wilkes"
+        },
+        {
+          "code": "YAD",
+          "name": "Yadkin"
+        },
+        {
+          "code": "YAN",
+          "name": "Yancey"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band-modeGroup"
+    }
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.loc:6} {call:13} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside North Carolina",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "nc-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "nc-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "nc-counties",
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 3
+        },
+        {
+          "modeGroups": [
+            "DG"
+          ],
+          "points": 5
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "North Carolina counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "nc-counties"
+          ],
+          "per": "once"
+        },
+        {
+          "id": "states",
+          "label": "Other US states and DC",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "once",
+          "exclude": [
+            "NC"
+          ]
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "once"
+        },
+        {
+          "id": "dx",
+          "label": "DX (one multiplier)",
+          "field": "rcvd.loc",
+          "domains": [
+            "=DX"
+          ],
+          "per": "once"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "n4h",
+          "label": "Bonus station N4H",
+          "kind": "qsoWith",
+          "calls": [
+            "N4H"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4i",
+          "label": "Bonus station N4I",
+          "kind": "qsoWith",
+          "calls": [
+            "N4I"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4k",
+          "label": "Bonus station N4K",
+          "kind": "qsoWith",
+          "calls": [
+            "N4K"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4e",
+          "label": "Bonus station N4E",
+          "kind": "qsoWith",
+          "calls": [
+            "N4E"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4n",
+          "label": "Bonus station N4N",
+          "kind": "qsoWith",
+          "calls": [
+            "N4N"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4c",
+          "label": "Bonus station N4C",
+          "kind": "qsoWith",
+          "calls": [
+            "N4C"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "sweep",
+          "label": "Sweep of all six bonus stations",
+          "kind": "manual",
+          "points": 200,
+          "maxCount": 1
+        },
+        {
+          "id": "county-activation",
+          "label": "Mobile/portable: 100 points per county activated (1+ QSO)",
+          "kind": "ruleModule",
+          "ruleModule": "location-activation-bonus",
+          "params": {
+            "points": 100,
+            "minQSOs": 1,
+            "minDistinctStations": 1
+          }
+        },
+        {
+          "id": "county-line",
+          "label": "Mobile (stationary)/portable on a county line: one QSO per county",
+          "kind": "ruleModule",
+          "ruleModule": "county-line-multi-log",
+          "params": {
+            "maxLocations": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside North Carolina",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "nc-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "nc-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "nc-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 3
+        },
+        {
+          "modeGroups": [
+            "DG"
+          ],
+          "points": 5
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "North Carolina counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "nc-counties"
+          ],
+          "per": "once"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "n4h",
+          "label": "Bonus station N4H",
+          "kind": "qsoWith",
+          "calls": [
+            "N4H"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4i",
+          "label": "Bonus station N4I",
+          "kind": "qsoWith",
+          "calls": [
+            "N4I"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4k",
+          "label": "Bonus station N4K",
+          "kind": "qsoWith",
+          "calls": [
+            "N4K"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4e",
+          "label": "Bonus station N4E",
+          "kind": "qsoWith",
+          "calls": [
+            "N4E"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4n",
+          "label": "Bonus station N4N",
+          "kind": "qsoWith",
+          "calls": [
+            "N4N"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "n4c",
+          "label": "Bonus station N4C",
+          "kind": "qsoWith",
+          "calls": [
+            "N4C"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "sweep",
+          "label": "Sweep of all six bonus stations",
+          "kind": "manual",
+          "points": 200,
+          "maxCount": 1
+        }
+      ]
+    }
+  ],
+  "ruleModules": [
+    "location-activation-bonus",
+    "county-line-multi-log"
+  ],
+  "openQuestions": [
+    "FT8/FT4 are a separate 'Weak Signal Showcase' outside the regular contest and are excluded here.",
+    "QRP is 5 W on CW/digital but 10 W PEP on phone; maxWatts holds the CW/digital value.",
+    "The exchange has no signal report; the Cabrillo QSO line is assumed to carry only call and location."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  }
+}

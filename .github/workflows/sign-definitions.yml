@@ -27,11 +27,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Check definition files build into an index
         run: python3 .github/scripts/definitions.py build
+      - name: Check no published definition file is changed once the feed is locked
+        run: |
+          # contests/RA/locked holds "false" until the first TestFlight build; anything else (or a missing file) means locked.
+          locked=no
+          for ref in "origin/${{ github.base_ref }}" HEAD; do
+            [ "$(git show "$ref:contests/RA/locked" 2>/dev/null | tr -d '[:space:]')" = "false" ] || locked=yes
+          done
+          changed=$(git diff --name-only --diff-filter=MR "origin/${{ github.base_ref }}...HEAD" -- 'contests/RA/*@*.json')
+          if [ -n "$changed" ]; then
+            if [ "$locked" = yes ]; then
+              echo "::error::The feed is locked: published definition files must not change; bump the contest's version instead: $changed"
+              exit 1
+            fi
+            echo "::notice::The feed is unlocked; these published files are rewritten in place: $changed"
+          fi
 
   sign:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

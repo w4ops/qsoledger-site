@@ -1,0 +1,1008 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "mi-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Michigan QSO Party",
+  "sponsor": {
+    "name": "Mad River Radio Club",
+    "url": "https://miqp.org/"
+  },
+  "year": 2027,
+  "adifContestID": "MI-QSO-PARTY",
+  "cabrilloContest": "MI-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://miqp.org/index.php/rules/",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "Current 'Rules & Awards' page (self-spotting change noted as new in 2024)",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor site banner: 'Next MiQP Sat 17 Apr 2027'; rules give 1600Z Sat - 0400Z Sun.",
+    "discoveryURL": "https://www.contestcalendar.com/contestdetails.php?ref=323"
+  },
+  "periods": [
+    {
+      "start": "2027-04-17T16:00:00Z",
+      "end": "2027-04-18T04:00:00Z"
+    }
+  ],
+  "bands": [
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-single",
+        "label": "Multi-op single transmitter",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "multi-multi",
+        "label": "Multi-op multi transmitter",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile (100 W max)",
+        "cabrillo": "MOBILE"
+      },
+      {
+        "id": "rover",
+        "label": "Rover (100 W max, two or more locations)",
+        "cabrillo": "ROVER"
+      },
+      {
+        "id": "eoc",
+        "label": "Emergency Operations Center (Michigan only)",
+        "cabrillo": "FIXED",
+        "variants": [
+          "in-state"
+        ]
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "mi-counties",
+      "title": "Michigan counties (sponsor official multiplier list)",
+      "entries": [
+        {
+          "code": "ALCO",
+          "name": "Alcona"
+        },
+        {
+          "code": "ALGE",
+          "name": "Alger"
+        },
+        {
+          "code": "ALLE",
+          "name": "Allegan"
+        },
+        {
+          "code": "ALPE",
+          "name": "Alpena"
+        },
+        {
+          "code": "ANTR",
+          "name": "Antrim"
+        },
+        {
+          "code": "AREN",
+          "name": "Arenac"
+        },
+        {
+          "code": "BARA",
+          "name": "Baraga"
+        },
+        {
+          "code": "BARR",
+          "name": "Barry"
+        },
+        {
+          "code": "BAY",
+          "name": "Bay"
+        },
+        {
+          "code": "BENZ",
+          "name": "Benzie"
+        },
+        {
+          "code": "BERR",
+          "name": "Berrien"
+        },
+        {
+          "code": "BRAN",
+          "name": "Branch"
+        },
+        {
+          "code": "CALH",
+          "name": "Calhoun"
+        },
+        {
+          "code": "CASS",
+          "name": "Cass"
+        },
+        {
+          "code": "CHAR",
+          "name": "Charlevoix"
+        },
+        {
+          "code": "CHEB",
+          "name": "Cheboygan"
+        },
+        {
+          "code": "CHIP",
+          "name": "Chippewa"
+        },
+        {
+          "code": "CLAR",
+          "name": "Clare"
+        },
+        {
+          "code": "CLIN",
+          "name": "Clinton"
+        },
+        {
+          "code": "CRAW",
+          "name": "Crawford"
+        },
+        {
+          "code": "DELT",
+          "name": "Delta"
+        },
+        {
+          "code": "DICK",
+          "name": "Dickinson"
+        },
+        {
+          "code": "EATO",
+          "name": "Eaton"
+        },
+        {
+          "code": "EMME",
+          "name": "Emmet"
+        },
+        {
+          "code": "GENE",
+          "name": "Genesee"
+        },
+        {
+          "code": "GLAD",
+          "name": "Gladwin"
+        },
+        {
+          "code": "GOGE",
+          "name": "Gogebic"
+        },
+        {
+          "code": "GRAT",
+          "name": "Gratiot"
+        },
+        {
+          "code": "GRTR",
+          "name": "Grand Traverse"
+        },
+        {
+          "code": "HILL",
+          "name": "Hillsdale"
+        },
+        {
+          "code": "HOUG",
+          "name": "Houghton"
+        },
+        {
+          "code": "HURO",
+          "name": "Huron"
+        },
+        {
+          "code": "INGH",
+          "name": "Ingham"
+        },
+        {
+          "code": "IONI",
+          "name": "Ionia"
+        },
+        {
+          "code": "IOSC",
+          "name": "Iosco"
+        },
+        {
+          "code": "IRON",
+          "name": "Iron"
+        },
+        {
+          "code": "ISAB",
+          "name": "Isabella"
+        },
+        {
+          "code": "JACK",
+          "name": "Jackson"
+        },
+        {
+          "code": "KALK",
+          "name": "Kalkaska"
+        },
+        {
+          "code": "KENT",
+          "name": "Kent"
+        },
+        {
+          "code": "KEWE",
+          "name": "Keweenaw"
+        },
+        {
+          "code": "KZOO",
+          "name": "Kalamazoo"
+        },
+        {
+          "code": "LAKE",
+          "name": "Lake"
+        },
+        {
+          "code": "LAPE",
+          "name": "Lapeer"
+        },
+        {
+          "code": "LEEL",
+          "name": "Leelanau"
+        },
+        {
+          "code": "LENA",
+          "name": "Lenawee"
+        },
+        {
+          "code": "LIVI",
+          "name": "Livingston"
+        },
+        {
+          "code": "LUCE",
+          "name": "Luce"
+        },
+        {
+          "code": "MACK",
+          "name": "Mackinac"
+        },
+        {
+          "code": "MACO",
+          "name": "Macomb"
+        },
+        {
+          "code": "MANI",
+          "name": "Manistee"
+        },
+        {
+          "code": "MARQ",
+          "name": "Marquette"
+        },
+        {
+          "code": "MASO",
+          "name": "Mason"
+        },
+        {
+          "code": "MCLM",
+          "name": "Montcalm"
+        },
+        {
+          "code": "MECO",
+          "name": "Mecosta"
+        },
+        {
+          "code": "MENO",
+          "name": "Menominee"
+        },
+        {
+          "code": "MIDL",
+          "name": "Midland"
+        },
+        {
+          "code": "MISS",
+          "name": "Missaukee"
+        },
+        {
+          "code": "MONR",
+          "name": "Monroe"
+        },
+        {
+          "code": "MTMO",
+          "name": "Montmorency"
+        },
+        {
+          "code": "MUSK",
+          "name": "Muskegon"
+        },
+        {
+          "code": "NEWA",
+          "name": "Newaygo"
+        },
+        {
+          "code": "OAKL",
+          "name": "Oakland"
+        },
+        {
+          "code": "OCEA",
+          "name": "Oceana"
+        },
+        {
+          "code": "OGEM",
+          "name": "Ogemaw"
+        },
+        {
+          "code": "ONTO",
+          "name": "Ontonagon"
+        },
+        {
+          "code": "OSCE",
+          "name": "Osceola"
+        },
+        {
+          "code": "OSCO",
+          "name": "Oscoda"
+        },
+        {
+          "code": "OTSE",
+          "name": "Otsego"
+        },
+        {
+          "code": "OTTA",
+          "name": "Ottawa"
+        },
+        {
+          "code": "PRES",
+          "name": "Presque Isle"
+        },
+        {
+          "code": "ROSC",
+          "name": "Roscommon"
+        },
+        {
+          "code": "SAGI",
+          "name": "Saginaw"
+        },
+        {
+          "code": "SANI",
+          "name": "Sanilac"
+        },
+        {
+          "code": "SCHO",
+          "name": "Schoolcraft"
+        },
+        {
+          "code": "SHIA",
+          "name": "Shiawassee"
+        },
+        {
+          "code": "STCL",
+          "name": "St Clair"
+        },
+        {
+          "code": "STJO",
+          "name": "St Joseph"
+        },
+        {
+          "code": "TUSC",
+          "name": "Tuscola"
+        },
+        {
+          "code": "VANB",
+          "name": "Van Buren"
+        },
+        {
+          "code": "WASH",
+          "name": "Washtenaw"
+        },
+        {
+          "code": "WAYN",
+          "name": "Wayne"
+        },
+        {
+          "code": "WEXF",
+          "name": "Wexford"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Michigan",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "mi-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "mi-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "mi-counties",
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Michigan counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "mi-counties"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "states",
+          "label": "US states other than Michigan, plus DC",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "modeGroup",
+          "exclude": [
+            "MI"
+          ]
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "dx",
+          "label": "DX (one multiplier per mode)",
+          "field": "rcvd.loc",
+          "domains": [
+            "=DX"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": []
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Michigan",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "mi-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "mi-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "mi-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Michigan counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "mi-counties"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": []
+    }
+  ],
+  "ruleModules": [],
+  "openQuestions": [
+    "KH6/KL7 send their state; KP2/KP4 send DX (rules). The engine needs the call to decide which applies.",
+    "Out-of-state rovers become a new station when they change state/province; locationSensitive dupes cover this."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band-modeGroup"
+    }
+  }
+}

@@ -1,0 +1,1017 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "oh-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Ohio QSO Party",
+  "sponsor": {
+    "name": "Mad River Radio Club",
+    "url": "https://www.ohqp.org/"
+  },
+  "year": 2027,
+  "adifContestID": "OH-QSO-PARTY",
+  "cabrilloContest": "OH-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://www.ohqp.org/index.php/rules/",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "Standing rules page (2026 revisions marked [New 2026]) + official multiplier lists",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor site banner: 'Next OhQP Sat 28 Aug 2027'; rules: fourth Saturday of August, 1600Z Saturday - 0400Z Sunday.",
+    "discoveryURL": "https://www.contestcalendar.com/stateparties.php"
+  },
+  "periods": [
+    {
+      "start": "2027-08-28T16:00:00Z",
+      "end": "2027-08-29T04:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator (mixed mode)",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multi operator (mixed mode, any power)",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "eoc",
+        "label": "Emergency Operations Center (Ohio)",
+        "cabrillo": "FIXED",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile (100 W max)",
+        "cabrillo": "MOBILE"
+      },
+      {
+        "id": "rover",
+        "label": "Rover (100 W max, 2+ counties)",
+        "cabrillo": "ROVER"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "oh-counties",
+      "title": "Ohio counties (sponsor official four-letter abbreviations)",
+      "entries": [
+        {
+          "code": "ADAM",
+          "name": "Adams"
+        },
+        {
+          "code": "ALLE",
+          "name": "Allen"
+        },
+        {
+          "code": "ASHL",
+          "name": "Ashland"
+        },
+        {
+          "code": "ASHT",
+          "name": "Ashtabula"
+        },
+        {
+          "code": "ATHE",
+          "name": "Athens"
+        },
+        {
+          "code": "AUGL",
+          "name": "Auglaize"
+        },
+        {
+          "code": "BELM",
+          "name": "Belmont"
+        },
+        {
+          "code": "BROW",
+          "name": "Brown"
+        },
+        {
+          "code": "BUTL",
+          "name": "Butler"
+        },
+        {
+          "code": "CARR",
+          "name": "Carroll"
+        },
+        {
+          "code": "CHAM",
+          "name": "Champaign"
+        },
+        {
+          "code": "CLAR",
+          "name": "Clark"
+        },
+        {
+          "code": "CLER",
+          "name": "Clermont"
+        },
+        {
+          "code": "CLIN",
+          "name": "Clinton"
+        },
+        {
+          "code": "COLU",
+          "name": "Columbiana"
+        },
+        {
+          "code": "COSH",
+          "name": "Coshocton"
+        },
+        {
+          "code": "CRAW",
+          "name": "Crawford"
+        },
+        {
+          "code": "CUYA",
+          "name": "Cuyahoga"
+        },
+        {
+          "code": "DARK",
+          "name": "Darke"
+        },
+        {
+          "code": "DEFI",
+          "name": "Defiance"
+        },
+        {
+          "code": "DELA",
+          "name": "Delaware"
+        },
+        {
+          "code": "ERIE",
+          "name": "Erie"
+        },
+        {
+          "code": "FAIR",
+          "name": "Fairfield"
+        },
+        {
+          "code": "FAYE",
+          "name": "Fayette"
+        },
+        {
+          "code": "FRAN",
+          "name": "Franklin"
+        },
+        {
+          "code": "FULT",
+          "name": "Fulton"
+        },
+        {
+          "code": "GALL",
+          "name": "Gallia"
+        },
+        {
+          "code": "GEAU",
+          "name": "Geauga"
+        },
+        {
+          "code": "GREE",
+          "name": "Greene"
+        },
+        {
+          "code": "GUER",
+          "name": "Guernsey"
+        },
+        {
+          "code": "HAMI",
+          "name": "Hamilton"
+        },
+        {
+          "code": "HANC",
+          "name": "Hancock"
+        },
+        {
+          "code": "HARD",
+          "name": "Hardin"
+        },
+        {
+          "code": "HARR",
+          "name": "Harrison"
+        },
+        {
+          "code": "HENR",
+          "name": "Henry"
+        },
+        {
+          "code": "HIGH",
+          "name": "Highland"
+        },
+        {
+          "code": "HOCK",
+          "name": "Hocking"
+        },
+        {
+          "code": "HOLM",
+          "name": "Holmes"
+        },
+        {
+          "code": "HURO",
+          "name": "Huron"
+        },
+        {
+          "code": "JACK",
+          "name": "Jackson"
+        },
+        {
+          "code": "JEFF",
+          "name": "Jefferson"
+        },
+        {
+          "code": "KNOX",
+          "name": "Knox"
+        },
+        {
+          "code": "LAKE",
+          "name": "Lake"
+        },
+        {
+          "code": "LAWR",
+          "name": "Lawrence"
+        },
+        {
+          "code": "LICK",
+          "name": "Licking"
+        },
+        {
+          "code": "LOGA",
+          "name": "Logan"
+        },
+        {
+          "code": "LORA",
+          "name": "Lorain"
+        },
+        {
+          "code": "LUCA",
+          "name": "Lucas"
+        },
+        {
+          "code": "MADI",
+          "name": "Madison"
+        },
+        {
+          "code": "MAHO",
+          "name": "Mahoning"
+        },
+        {
+          "code": "MARI",
+          "name": "Marion"
+        },
+        {
+          "code": "MEDI",
+          "name": "Medina"
+        },
+        {
+          "code": "MEIG",
+          "name": "Meigs"
+        },
+        {
+          "code": "MERC",
+          "name": "Mercer"
+        },
+        {
+          "code": "MIAM",
+          "name": "Miami"
+        },
+        {
+          "code": "MONR",
+          "name": "Monroe"
+        },
+        {
+          "code": "MONT",
+          "name": "Montgomery"
+        },
+        {
+          "code": "MORG",
+          "name": "Morgan"
+        },
+        {
+          "code": "MORR",
+          "name": "Morrow"
+        },
+        {
+          "code": "MUSK",
+          "name": "Muskingum"
+        },
+        {
+          "code": "NOBL",
+          "name": "Noble"
+        },
+        {
+          "code": "OTTA",
+          "name": "Ottawa"
+        },
+        {
+          "code": "PAUL",
+          "name": "Paulding"
+        },
+        {
+          "code": "PERR",
+          "name": "Perry"
+        },
+        {
+          "code": "PICK",
+          "name": "Pickaway"
+        },
+        {
+          "code": "PIKE",
+          "name": "Pike"
+        },
+        {
+          "code": "PORT",
+          "name": "Portage"
+        },
+        {
+          "code": "PREB",
+          "name": "Preble"
+        },
+        {
+          "code": "PUTN",
+          "name": "Putnam"
+        },
+        {
+          "code": "RICH",
+          "name": "Richland"
+        },
+        {
+          "code": "ROSS",
+          "name": "Ross"
+        },
+        {
+          "code": "SAND",
+          "name": "Sandusky"
+        },
+        {
+          "code": "SCIO",
+          "name": "Scioto"
+        },
+        {
+          "code": "SENE",
+          "name": "Seneca"
+        },
+        {
+          "code": "SHEL",
+          "name": "Shelby"
+        },
+        {
+          "code": "STAR",
+          "name": "Stark"
+        },
+        {
+          "code": "SUMM",
+          "name": "Summit"
+        },
+        {
+          "code": "TRUM",
+          "name": "Trumbull"
+        },
+        {
+          "code": "TUSC",
+          "name": "Tuscarawas"
+        },
+        {
+          "code": "UNIO",
+          "name": "Union"
+        },
+        {
+          "code": "VANW",
+          "name": "Van Wert"
+        },
+        {
+          "code": "VINT",
+          "name": "Vinton"
+        },
+        {
+          "code": "WARR",
+          "name": "Warren"
+        },
+        {
+          "code": "WASH",
+          "name": "Washington"
+        },
+        {
+          "code": "WAYN",
+          "name": "Wayne"
+        },
+        {
+          "code": "WILL",
+          "name": "Williams"
+        },
+        {
+          "code": "WOOD",
+          "name": "Wood"
+        },
+        {
+          "code": "WYAN",
+          "name": "Wyandot"
+        }
+      ]
+    },
+    {
+      "id": "oh-ca-provinces",
+      "title": "Canadian provinces (OhQP official list: 11, NT covers Yukon-NWT-Nunavut)",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "NT",
+          "name": "Yukon, Northwest Territories and Nunavut",
+          "aliases": [
+            "YT",
+            "NU"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Ohio",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "oh-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "oh-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "oh-counties",
+              "us-states",
+              "oh-ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Ohio counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "oh-counties"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "states",
+          "label": "US states other than Ohio, plus DC",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "modeGroup",
+          "exclude": [
+            "OH"
+          ]
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces (11)",
+          "field": "rcvd.loc",
+          "domains": [
+            "oh-ca-provinces"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "dx",
+          "label": "DX (one multiplier)",
+          "field": "rcvd.loc",
+          "domains": [
+            "=DX"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": []
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Ohio",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "oh-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "oh-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "oh-ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "oh-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Ohio counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "oh-counties"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": []
+    }
+  ],
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "modeGroup"
+    }
+  },
+  "ruleModules": [],
+  "openQuestions": [
+    "Rules page is undated standing rules (latest changes marked [New 2026]); no separate 2027 edition is published.",
+    "Multipliers count once per mode (CW, SSB): Ohio stations 88 counties + 49 states + DC + 11 provinces + 1 DX = 150 per mode; others 88 counties per mode.",
+    "OhQP province list has 11 entries: NT stands for Yukon-NWT-Nunavut (YT and NU fold into NT) and MD means Maryland only (DC is its own multiplier).",
+    "Mobile/rover score is QSO points times unique multipliers worked from all counties (one pooled multiplier set), matching the default formula.",
+    "Cabrillo: exactly 10 QSO fields, mode CW or PH; OhQP ignores header categories (entered on the upload page)."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  }
+}

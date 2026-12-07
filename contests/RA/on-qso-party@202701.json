@@ -1,0 +1,996 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "on-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Ontario QSO Party",
+  "sponsor": {
+    "name": "Contest Club Ontario",
+    "url": "http://www.va3cco.com/oqp/"
+  },
+  "year": 2027,
+  "adifContestID": "ON-QSO-PARTY",
+  "cabrilloContest": "ON-QSO-PARTY",
+  "source": {
+    "rulesURL": "http://www.va3cco.com/oqp/rules.htm",
+    "rulesRetrieved": "2026-12-06",
+    "rulesEdition": "2026 rules (revised 2026-03-01); county list effective 2023-01-01",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor page: 1800Z April 17 - 0300Z April 18 and 1200Z - 2000Z April 18, 2027.",
+    "discoveryURL": "https://www.contestcalendar.com/contestdetails.php?ref=357"
+  },
+  "periods": [
+    {
+      "start": "2027-04-17T18:00:00Z",
+      "end": "2027-04-18T03:00:00Z"
+    },
+    {
+      "start": "2027-04-18T12:00:00Z",
+      "end": "2027-04-18T20:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-single",
+        "label": "Multi-op single transmitter",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "multi-two",
+        "label": "Multi-op two transmitters",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "multi-multi",
+        "label": "Multi-op multi transmitter",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "county-line",
+        "label": "Fixed county line",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "rover",
+        "label": "Mobile/Rover",
+        "cabrillo": "ROVER"
+      }
+    ],
+    "mode": [
+      {
+        "id": "mixed",
+        "label": "Mixed",
+        "cabrillo": "MIXED"
+      },
+      {
+        "id": "ph",
+        "label": "Phone only",
+        "cabrillo": "SSB"
+      },
+      {
+        "id": "cw",
+        "label": "CW only",
+        "cabrillo": "CW"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "on-counties",
+      "title": "Ontario counties, districts and single-tier municipalities (OQP multiplier list)",
+      "entries": [
+        {
+          "code": "ALG",
+          "name": "Algoma District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "BFD",
+          "name": "City of Brantford",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "BRA",
+          "name": "Brant County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "BRU",
+          "name": "Bruce County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "CHK",
+          "name": "City of Chatham-Kent",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "COC",
+          "name": "Cochrane District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "DUF",
+          "name": "Dufferin County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "DUR",
+          "name": "Durham Regional Municipality",
+          "arrlSection": "GH"
+        },
+        {
+          "code": "ELG",
+          "name": "Elgin County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "ESX",
+          "name": "Essex County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "FRO",
+          "name": "Frontenac County",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "GRY",
+          "name": "Grey County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "HAL",
+          "name": "Town of Haldimand",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "HAM",
+          "name": "City of Hamilton",
+          "arrlSection": "GH"
+        },
+        {
+          "code": "HAS",
+          "name": "Hastings County",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "HLB",
+          "name": "Haliburton County",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "HTN",
+          "name": "Halton Regional Municipality",
+          "arrlSection": "GH"
+        },
+        {
+          "code": "HUR",
+          "name": "Huron County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "KAW",
+          "name": "City of Kawartha Lakes",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "KEN",
+          "name": "Kenora District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "LAM",
+          "name": "Lambton County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "LAN",
+          "name": "Lanark County",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "LGR",
+          "name": "Leeds & Grenville United Counties",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "LXA",
+          "name": "Lennox-Addington County",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "MAN",
+          "name": "Manitoulin District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "MSX",
+          "name": "Middlesex County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "MUS",
+          "name": "Muskoka District",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "NFK",
+          "name": "Town of Norfolk",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "NIA",
+          "name": "Niagara Regional Municipality",
+          "arrlSection": "GH"
+        },
+        {
+          "code": "NIP",
+          "name": "Nipissing District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "NOR",
+          "name": "Northumberland County",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "OTT",
+          "name": "City of Ottawa",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "OXF",
+          "name": "Oxford County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "PED",
+          "name": "City of Prince Edward",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "PEL",
+          "name": "Peel Regional Municipality",
+          "arrlSection": "GH"
+        },
+        {
+          "code": "PER",
+          "name": "Perth County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "PET",
+          "name": "Peterborough County",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "PRU",
+          "name": "United Counties of Prescott & Russell",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "PSD",
+          "name": "Parry Sound District",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "RAI",
+          "name": "Rainy River District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "REN",
+          "name": "Renfrew County",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "SDG",
+          "name": "United Counties of Stormont, Dundas & Glengarry",
+          "arrlSection": "ONE"
+        },
+        {
+          "code": "SIM",
+          "name": "Simcoe County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "SUD",
+          "name": "Sudbury District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "TBY",
+          "name": "Thunder Bay District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "TIM",
+          "name": "Timiskaming District",
+          "arrlSection": "ONN"
+        },
+        {
+          "code": "TOR",
+          "name": "City of Toronto",
+          "arrlSection": "GH"
+        },
+        {
+          "code": "WAT",
+          "name": "Waterloo Regional Municipality",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "WEL",
+          "name": "Wellington County",
+          "arrlSection": "ONS"
+        },
+        {
+          "code": "YRK",
+          "name": "York Regional Municipality",
+          "arrlSection": "GH"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints",
+    "byCategory": {
+      "rover": "ruleModule:per-location-multipliers"
+    }
+  },
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Ontario",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "on-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "on-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "on-counties",
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH",
+            "CW"
+          ],
+          "points": 10,
+          "whenCall": [
+            "VA3CCO",
+            "VE3CCO",
+            "VE3ODX",
+            "VA3RAC",
+            "VE3RHQ"
+          ]
+        },
+        {
+          "modeGroups": [
+            "PH",
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Ontario counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "on-counties"
+          ],
+          "per": "band"
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "band"
+        },
+        {
+          "id": "states",
+          "label": "US states plus DC",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "band"
+        },
+        {
+          "id": "dxcc",
+          "label": "DXCC entities",
+          "derive": "dxcc",
+          "domains": [
+            "@dxcc-entity"
+          ],
+          "per": "band",
+          "excludeEntities": [
+            "United States",
+            "Canada"
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "rover-county",
+          "label": "Mobile/rover: 300 points per county activated (3+ QSOs with 3+ stations)",
+          "kind": "ruleModule",
+          "ruleModule": "location-activation-bonus",
+          "params": {
+            "points": 300,
+            "minQSOs": 3,
+            "minDistinctStations": 3
+          }
+        },
+        {
+          "id": "county-line",
+          "label": "County/parish line: one QSO per county",
+          "kind": "ruleModule",
+          "ruleModule": "county-line-multi-log",
+          "params": {
+            "maxLocations": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Ontario",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "on-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "on-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "on-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH",
+            "CW"
+          ],
+          "points": 10,
+          "whenCall": [
+            "VA3CCO",
+            "VE3CCO",
+            "VE3ODX",
+            "VA3RAC",
+            "VE3RHQ"
+          ]
+        },
+        {
+          "modeGroups": [
+            "PH",
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Ontario counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "on-counties"
+          ],
+          "per": "band"
+        }
+      ],
+      "bonuses": []
+    }
+  ],
+  "ruleModules": [
+    "location-activation-bonus",
+    "county-line-multi-log",
+    "per-location-multipliers"
+  ],
+  "openQuestions": [
+    "The 300-point rover bonus and county-line logging apply to Ontario mobiles/rovers only, as written.",
+    "Special stations score 10 QSO points per QSO (not a one-time bonus)."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band-modeGroup"
+    }
+  }
+}
