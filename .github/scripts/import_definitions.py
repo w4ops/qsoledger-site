@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Copy the ready contest definitions from w4ops/mac-logger v2/main into contests/RA/.
 
-  python3 .github/scripts/import_definitions.py /path/to/mac-logger
+  python3 .github/scripts/import_definitions.py /path/to/mac-logger [--hold ID ...]
 
 Fetches v2/main in that checkout (its working tree is not touched or read), takes
 ContestDefinitions/ from it, and:
@@ -14,7 +14,7 @@ ContestDefinitions/ from it, and:
      shared domains present;
   4. rebuilds index.json (definitions.py build).
 A published <id>@<version>.json is never rewritten: if a contest changed, bump its version in
-mac-logger. Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
+mac-logger. `--hold ID` keeps a ready contest out (e.g. while a fix is pending). Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
 main after merge (sign-definitions.yml).
 """
 import copy
@@ -107,9 +107,16 @@ def validate(stage, src):
 
 
 def main(argv):
-    if len(argv) != 1:
+    args, hold = [], set()
+    while argv:
+        a = argv.pop(0)
+        if a == "--hold" and argv:
+            hold.add(argv.pop(0))
+        else:
+            args.append(a)
+    if len(args) != 1:
         sys.exit(__doc__)
-    repo = Path(argv[0]).resolve()
+    repo = Path(args[0]).resolve()
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         commit, src = extract(repo, tmp / "src")
@@ -117,7 +124,7 @@ def main(argv):
         contests = {p.stem: load(p) for p in sorted((src / "contests").glob("*.json"))}
         templates = {p.stem: load(p) for p in sorted((src / "templates").glob("*.json"))}
         shared = {p.stem: load(p) for p in sorted((src / "domains").glob("*.json"))}
-        ready = {i: c for i, c in contests.items() if c.get("status") == "ready"}
+        ready = {i: c for i, c in contests.items() if c.get("status") == "ready" and i not in hold}
         held = sorted(i for i in contests if i not in ready)
 
         print("checking the ready contests with the templates and domains they use")

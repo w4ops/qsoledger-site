@@ -142,13 +142,6 @@
       "url": "https://qsoledger.com/contests/RA/va-qso-party@202701.json"
     },
     {
-      "id": "vt-qso-party",
-      "version": 202701,
-      "engineMin": 1,
-      "sha256": "6b1b8e42573627c8485dc5bc08675afece46febbcbaf80020a448314cb4e4d03",
-      "url": "https://qsoledger.com/contests/RA/vt-qso-party@202701.json"
-    },
-    {
       "id": "wa-salmon-run",
       "version": 202701,
       "engineMin": 1,
