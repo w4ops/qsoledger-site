@@ -13,8 +13,9 @@ ContestDefinitions/ from it, and:
   3. runs validate.py --feed again on the self-contained files alone, with no templates or
      shared domains present;
   4. rebuilds index.json (definitions.py build).
-A published <id>@<version>.json is never rewritten: if a contest changed, bump its version in
-mac-logger. `--hold ID` keeps a ready contest out (e.g. while a fix is pending). Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
+While contests/RA/locked says "false" (until the first TestFlight build), a changed contest is
+rewritten in place at the same version. Once locked, a published <id>@<version>.json is never
+rewritten: bump its version in mac-logger. `--hold ID` keeps a ready contest out (e.g. while a fix is pending). Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
 main after merge (sign-definitions.yml).
 """
 import copy
@@ -106,6 +107,12 @@ def validate(stage, src):
         fail(f"validate.py --feed failed in {stage.name}:\n{r.stdout}{r.stderr}")
 
 
+def feed_locked():
+    """contests/RA/locked: "false" until the first TestFlight build; anything else, or no file, is locked."""
+    path = FEED_DIR / "locked"
+    return not path.exists() or path.read_text().strip() != "false"
+
+
 def main(argv):
     args, hold = [], set()
     while argv:
@@ -148,21 +155,27 @@ def main(argv):
             (alone / "contests" / f"{i}.json").write_bytes(dump(doc))
         validate(alone, src)
 
-        written, unchanged = [], []
+        locked = feed_locked()
+        written, rewritten, unchanged = [], [], []
         for i, doc in sorted(resolved.items()):
             name = f"{i}@{doc['version']}.json"
             path = FEED_DIR / name
             data = dump(doc)
             if path.exists():
-                if path.read_bytes() != data:
-                    fail(f"{name} is already published with different content; bump \"version\" for {i} in mac-logger")
-                unchanged.append(name)
+                if path.read_bytes() == data:
+                    unchanged.append(name)
+                    continue
+                if locked:
+                    fail(f"{name} is already published with different content and the feed is locked; bump \"version\" for {i} in mac-logger")
+                path.write_bytes(data)
+                rewritten.append(name)
             else:
                 path.write_bytes(data)
                 written.append(name)
     published = {p.name.split("@")[0] for p in FEED_DIR.glob("*@*.json")}
     subprocess.run([sys.executable, str(ROOT / ".github" / "scripts" / "definitions.py"), "build"], check=True)
     print(f"added {len(written)}: {', '.join(written) or '-'}")
+    print(f"rewritten in place (feed unlocked) {len(rewritten)}: {', '.join(rewritten) or '-'}")
     print(f"already published, unchanged: {len(unchanged)}")
     print(f"held back (not ready): {len(held)}: {', '.join(held) or '-'}")
     stale = sorted(published - set(ready))
