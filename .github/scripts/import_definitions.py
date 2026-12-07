@@ -15,7 +15,9 @@ LoggerCore/Sources/ContestEngine/Definitions/ from it, and:
   4. rebuilds index.json (definitions.py build).
 While contests/RA/locked says "false" (until the first TestFlight build), a changed contest is
 rewritten in place at the same version. Once locked, a published <id>@<version>.json is never
-rewritten: bump its version in mac-logger. `--hold ID` keeps a ready contest out (e.g. while a fix is pending). Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
+rewritten: bump its version in mac-logger. With --branch, only the definitions come from that branch;
+validate.py, schema/ and rule-modules.json always come from v2/main, so importing an unmerged branch never runs
+its code (merge validator changes first). `--hold ID` keeps a ready contest out (e.g. while a fix is pending). Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
 main after merge (sign-definitions.yml).
 """
 import copy
@@ -130,6 +132,7 @@ def main(argv):
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         commit, src = extract(repo, tmp / "src", branch)
+        tools = src if branch == BRANCH else extract(repo, tmp / "tools", BRANCH)[1]
         print(f"mac-logger {branch} at {commit}")
         contests = {p.stem: load(p) for p in sorted((src / "contests").glob("*.json"))}
         templates = {p.stem: load(p) for p in sorted((src / "templates").glob("*.json"))}
@@ -149,14 +152,14 @@ def main(argv):
         for did in sorted({d for i, c in ready.items() for d in set(strings(merge(templates.get(c.get("template"), {}), c))) & set(shared)}):
             (stage / "domains").mkdir(exist_ok=True)
             shutil.copy(src / "domains" / f"{did}.json", stage / "domains" / f"{did}.json")
-        validate(stage, src)
+        validate(stage, tools)
 
         print("checking the self-contained files on their own")
         alone = tmp / "alone"
         (alone / "contests").mkdir(parents=True)
         for i, doc in resolved.items():
             (alone / "contests" / f"{i}.json").write_bytes(dump(doc))
-        validate(alone, src)
+        validate(alone, tools)
 
         locked = feed_locked()
         written, rewritten, unchanged = [], [], []
