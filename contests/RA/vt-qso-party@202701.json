@@ -599,7 +599,7 @@
             "domains": [
               "@grid4"
             ],
-            "required": true,
+            "required": false,
             "adif": "GRIDSQUARE",
             "cabrilloWidth": 6,
             "modeGroups": [
@@ -964,7 +964,7 @@
     "FT8/FT4 (WSJT) QSOs exchange dB report + grid and must be uploaded as ADIF, merged by the sponsor robot; the single Cabrillo template covers phone/CW/RTTY only.",
     "Digital multipliers are 'grids/3 rounded down plus RTTY states' across all digital modes; RTTY (RY) and WSJT (DG) are modelled as separate mode groups, so states worked on RTTY count per RY group.",
     "30/17/12 m are allowed only for FT8/FT4 on the listed dial frequencies; the band list cannot restrict by mode.",
-    "FT8/FT4 contacts carry no county, so stations outside Vermont get QSO credit for them when the received grid is a Vermont grid (vt-grids, the same five squares as the out-of-state grid multiplier); the sponsor (RANV, http://www.ranv.org/vtqso.html) says an FT8/FT4 contact without a grid still earns QSO credit, so for stations outside Vermont a gridless FT8/FT4 contact counts (qsoCountsWhen, grid not required) but gives no multiplier, not even W1NVT; the contest manager decides which digital contacts are valid Vermont contacts. Vermont stations earn no county, state, province or DXCC multipliers on FT8/FT4, only grids (rules: 'If on FT8/FT4, no county multiplier can be claimed! Only grid squares count there.').",
+    "FT8/FT4 contacts carry no county, so stations outside Vermont get QSO credit for them when the received grid is a Vermont grid (vt-grids, the same five squares as the out-of-state grid multiplier); the sponsor (RANV, http://www.ranv.org/vtqso.html) says an FT8/FT4 contact without a grid still earns QSO credit ('If an FT8/FT4 station does not send its grid square, it can count for QSO credit, but not for grid square credit'), so for every entrant the received FT8/FT4 grid is optional and a gridless FT8/FT4 contact counts but gives no multiplier (outside Vermont via qsoCountsWhen, and not even W1NVT); the contest manager decides which digital contacts are valid Vermont contacts. Vermont stations earn no county, state, province or DXCC multipliers on FT8/FT4, only grids (rules: 'If on FT8/FT4, no county multiplier can be claimed! Only grid squares count there.').",
     "Rules list '50 U.S. States'; DC is excluded as a state multiplier (not stated).",
     "Power: high >150 W x1.0, low 5-150 W x1.5, QRP <5 W x2.0; the exact 5 W and 150 W boundaries are as written ('over 5w, under 150w')."
   ],

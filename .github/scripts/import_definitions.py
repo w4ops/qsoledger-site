@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Copy the ready contest definitions from w4ops/mac-logger v2/main into contests/RA/.
 
-  python3 .github/scripts/import_definitions.py /path/to/mac-logger [--hold ID ...]
+  python3 .github/scripts/import_definitions.py /path/to/mac-logger [--hold ID ...] [--branch NAME]
 
-Fetches v2/main in that checkout (its working tree is not touched or read), takes
+Fetches v2/main (or the --branch given, e.g. a definitions PR not yet merged) in that checkout (its working tree is not touched or read), takes
 LoggerCore/Sources/ContestEngine/Definitions/ from it, and:
   1. runs validate.py --feed on only the `status: ready` contests plus the
      templates, shared domains and rule-module registry they need (unverified contests stay out);
@@ -44,8 +44,8 @@ def git(repo, *args):
     return subprocess.run(["git", "-C", str(repo), *args], check=True, capture_output=True).stdout
 
 
-def extract(repo, dest):
-    git(repo, "fetch", "--quiet", "origin", BRANCH)
+def extract(repo, dest, branch):
+    git(repo, "fetch", "--quiet", "origin", branch)
     commit = git(repo, "rev-parse", "FETCH_HEAD").decode().strip()
     tar = git(repo, "archive", "FETCH_HEAD", DEFS)
     with tarfile.open(fileobj=io.BytesIO(tar)) as t:
@@ -115,11 +115,13 @@ def feed_locked():
 
 
 def main(argv):
-    args, hold = [], set()
+    args, hold, branch = [], set(), BRANCH
     while argv:
         a = argv.pop(0)
         if a == "--hold" and argv:
             hold.add(argv.pop(0))
+        elif a == "--branch" and argv:
+            branch = argv.pop(0)
         else:
             args.append(a)
     if len(args) != 1:
@@ -127,8 +129,8 @@ def main(argv):
     repo = Path(args[0]).resolve()
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        commit, src = extract(repo, tmp / "src")
-        print(f"mac-logger {BRANCH} at {commit}")
+        commit, src = extract(repo, tmp / "src", branch)
+        print(f"mac-logger {branch} at {commit}")
         contests = {p.stem: load(p) for p in sorted((src / "contests").glob("*.json"))}
         templates = {p.stem: load(p) for p in sorted((src / "templates").glob("*.json"))}
         shared = {p.stem: load(p) for p in sorted((src / "domains").glob("*.json"))}
@@ -181,7 +183,7 @@ def main(argv):
     print(f"held back (not ready): {len(held)}: {', '.join(held) or '-'}")
     stale = sorted(published - set(ready))
     if stale:
-        print(f"note: in the feed but not ready on {BRANCH} (left as published): {', '.join(stale)}")
+        print(f"note: in the feed but not ready on {branch} (left as published): {', '.join(stale)}")
 
 
 if __name__ == "__main__":
