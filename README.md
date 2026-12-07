@@ -25,7 +25,7 @@ guard key.isValidSignature(sig, for: indexBytes) else { /* reject the feed */ }
 
 ### What the feed carries
 
-Only contests marked `status: ready` in `w4ops/mac-logger` (`v2/main`, `ContestDefinitions/`). Each file is self-contained: its template is merged in and every shared domain it uses (`us-states`, `arrl-rac-sections`, …) is copied into its own `domains` list, so the file's SHA-256 in the index covers everything it needs. Templates, shared domains and the rule-module registry are not published as files. Variant defaults are left in place; the app merges them as it does for its bundled definitions.
+Only contests marked `status: ready` in `w4ops/mac-logger` (`v2/main`, `LoggerCore/Sources/ContestEngine/Definitions/`). Each file is self-contained: its template is merged in and every shared domain it uses (`us-states`, `arrl-rac-sections`, …) is copied into its own `domains` list, so the file's SHA-256 in the index covers everything it needs. Templates, shared domains and the rule-module registry are not published as files. Variant defaults are left in place; the app merges them as it does for its bundled definitions.
 
 The app keeps its bundled definitions as the floor: for each contest id it uses the highest `version` whose `engineMin` is no higher than its own engine number, and only replaces a bundled definition with a higher version. Every 2027 file is `engineMin` 1, the first engine.
 

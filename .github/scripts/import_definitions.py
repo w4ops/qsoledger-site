@@ -4,8 +4,8 @@
   python3 .github/scripts/import_definitions.py /path/to/mac-logger [--hold ID ...]
 
 Fetches v2/main in that checkout (its working tree is not touched or read), takes
-ContestDefinitions/ from it, and:
-  1. runs ContestDefinitions/validate.py --feed on only the `status: ready` contests plus the
+LoggerCore/Sources/ContestEngine/Definitions/ from it, and:
+  1. runs validate.py --feed on only the `status: ready` contests plus the
      templates, shared domains and rule-module registry they need (unverified contests stay out);
   2. writes each ready contest as contests/RA/<id>@<version>.json, self-contained: its template
      is merged in (README "Template merge"; variant defaults are left for the app) and every
@@ -31,6 +31,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 FEED_DIR = ROOT / "contests" / "RA"
 BRANCH = "v2/main"
+DEFS = "LoggerCore/Sources/ContestEngine/Definitions"
 TEMPLATE_DROP = ("$schema", "kind", "id", "version", "notes", "engineMin")
 REPLACE_KEYS = {"modeGroups"}
 
@@ -46,10 +47,10 @@ def git(repo, *args):
 def extract(repo, dest):
     git(repo, "fetch", "--quiet", "origin", BRANCH)
     commit = git(repo, "rev-parse", "FETCH_HEAD").decode().strip()
-    tar = git(repo, "archive", "FETCH_HEAD", "ContestDefinitions")
+    tar = git(repo, "archive", "FETCH_HEAD", DEFS)
     with tarfile.open(fileobj=io.BytesIO(tar)) as t:
         t.extractall(dest, filter="data")
-    return commit, dest / "ContestDefinitions"
+    return commit, dest / DEFS
 
 
 def load(path):
