@@ -29,7 +29,7 @@ Only contests marked `status: ready` in `w4ops/mac-logger` (`v2/main`, `ContestD
 
 The app keeps its bundled definitions as the floor: for each contest id it uses the highest `version` whose `engineMin` is no higher than its own engine number, and only replaces a bundled definition with a higher version. Every 2027 file is `engineMin` 1, the first engine.
 
-Until the first TestFlight build the feed is unlocked: `contests/RA/locked` says `false`, and a published `<id>@<version>.json` may be rewritten in place at the same version (a re-import overwrites changed files; the PR check allows it). Before the first TestFlight build, change `contests/RA/locked` to `true`. From then on a published file never changes (pull requests that modify one fail the check, and the import refuses), and a corrected contest gets a new version, e.g. `202702`. Anything other than `false`, or a missing file, counts as locked.
+Until the first TestFlight build the feed is unlocked: `contests/RA/locked` says `false`, and a published `<id>@<version>.json` may be rewritten in place at the same version (a re-import overwrites changed files; the PR check allows it). Before the first TestFlight build, change `contests/RA/locked` to `true`. From then on a published file never changes (pull requests that modify one fail the check, and the import refuses), and a corrected contest gets a new version, e.g. `202702`. Anything other than `false`, or a missing file, counts as locked, and the lock is one-way: the PR check fails a change from locked back to `false`.
 
 ### Publishing
 
