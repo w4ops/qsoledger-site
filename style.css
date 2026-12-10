@@ -115,3 +115,20 @@ footer a{color:var(--gold2);text-decoration:none;margin-left:22px}
 @media(max-width:860px){#ledger .two,#customize .two,#windows .two{grid-template-columns:minmax(0,1fr)}}
 #customize{border-top:1px solid rgba(0,0,0,.06)}#customize .shot{border-radius:8px}
 #apple{border-top:1px solid rgba(0,0,0,.06)}#apple .wrap{max-width:820px}#apple h2{margin-top:10px}#apple p{font-size:18px;line-height:1.6;color:#5b5446;margin:0 0 14px}#apple p:last-child{margin-bottom:0}
+.feat .wrap{max-width:900px}
+.feat h1{color:var(--green);margin-top:8px}
+.feat h2{font-size:29px;margin:46px 0 8px}
+.feat p,.feat li{color:#5b5446}
+.feat p{margin:0 0 14px}
+.feat ul,.feat ol{margin:0 0 16px;padding-left:22px}
+.feat li{margin:6px 0}
+.feat code{font:15px ui-monospace,Menlo,Consolas,monospace;color:var(--brown);overflow-wrap:anywhere}
+.feat .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 22px;margin:6px 0 16px}
+.feat .note p:last-child{margin-bottom:0}
+.feat figure{margin:26px 0}
+.related{padding:0 0 70px}
+.related .wrap{max-width:900px;border-top:1px solid var(--line);padding-top:34px}
+.related .toc{margin-top:10px}
+.card .more{display:inline-block;margin-top:12px;font:600 14px -apple-system,Helvetica,Arial;color:var(--green);text-decoration:none;border-bottom:1px solid var(--gold)}
+#features .toc{justify-content:center;margin-top:34px}
+@media(max-width:860px){.feat h1{font-size:34px}.feat h2{font-size:24px}}

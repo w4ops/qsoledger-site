@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Import Your Existing Ham Radio Logbook · QSO Ledger</title>
+<meta name="description" content="Move your log to QSO Ledger: export ADIF from AC Log or another logger, drag it onto the Mac window, and check what came over.">
+<link rel="canonical" href="https://qsoledger.com/guides/import-adif.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="QSO Ledger"><meta property="og:url" content="https://qsoledger.com/guides/import-adif.html">
+<meta property="og:title" content="Import Your Existing Ham Radio Logbook · QSO Ledger">
+<meta property="og:description" content="Move your log to QSO Ledger: export ADIF from AC Log or another logger, drag it onto the Mac window, and check what came over.">
+<meta property="og:image" content="https://qsoledger.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="QSO Ledger's main window: recent contacts, DX spots and the entry form">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Import Your Existing Ham Radio Logbook · QSO Ledger">
+<meta name="twitter:description" content="Move your log to QSO Ledger: export ADIF from AC Log or another logger, drag it onto the Mac window, and check what came over.">
+<meta name="twitter:image" content="https://qsoledger.com/og-image.png">
+<link rel="icon" href="../favicon.png" type="image/png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="stylesheet" href="../style.css"></head><body>
+<nav><div class="wrap"><div class="navl"><a class="brand" href="../index.html"><img src="../icon.png" alt="">QSO Ledger</a><a class="fb" href="https://www.facebook.com/groups/qsoledger/" target="_blank" rel="noopener">Facebook group ↗</a></div><ul><li><a href="../index.html#features">Features</a></li><li><a href="../index.html#download">Download</a></li><li><a href="../getting-started.html">Get Started</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../support.html">Support</a></li></ul></div></nav>
+<section class="feat"><div class="wrap">
+<div class="eyebrow">Guide</div>
+<h1>Import Your Existing Ham Radio Logbook</h1>
+<p class="sub">A step-by-step guide to bringing years of contacts into QSO Ledger with an ADIF file, and checking that every one arrived.</p>
+<h2>1. Export an ADIF file from your current logger</h2>
+<p>Almost every logging program can save your log as an ADIF file, which ends in .adi or .adif.</p>
+<ul>
+<li><b>N3FJP's AC Log:</b> AC Log can export your whole log, or selected records, in ADIF. Export the whole log.</li>
+<li><b>RUMlogNG, MacLoggerDX, HAMRS, Log4OM and others:</b> use the program's ADIF export.</li>
+<li><b>An earlier QSO Ledger beta:</b> choose File → Export ADIF…. Version 2 uses a new iCloud container, so a beta log moves over this way.</li>
+<li><b>A spreadsheet:</b> convert it to ADIF first with another tool; QSO Ledger imports ADIF only.</li>
+</ul>
+<p>Note how many contacts the old program says it exported. You'll use that number in step 5. Importing never changes the file you export.</p>
+<h2>2. Import on the Mac</h2>
+<ol>
+<li>Switch to the ledger the contacts should go in. Most people use the General Ledger.</li>
+<li>Drag the file onto the QSO Ledger window, or choose File → Import ADIF… (⇧⌘I). You can drop several files at once; they import one after another.</li>
+<li>Wait for the progress line to finish. Large logs are read a chunk at a time, so a big file doesn't slow the Mac down. If you switch ledgers partway through, the files not yet started aren't imported.</li>
+</ol>
+<p>Import is on the Mac only. Once the contacts are in, iCloud sync brings them to your iPhone and iPad.</p>
+<!-- IMAGE SLOT: adif-import-summary. The import summary after dragging an ADIF file onto the Mac window
+<figure class="feat-shot"><img class="shot framed" src="../img/features/adif-import-summary.png" alt="The import summary after dragging an ADIF file onto the Mac window" width="1600" height="1000" loading="lazy"><figcaption class="cap">The import summary after dragging an ADIF file onto the Mac window</figcaption></figure>
+-->
+
+<h2>3. What comes over</h2>
+<p>Call signs, dates, times, bands, frequencies, modes, signal reports, names, locations, grid squares, counties, POTA park numbers, comments, and your QSL, LoTW and eQSL status. Any other ADIF fields in the file are kept with the contact and written back out when you export. If a contact has no country, CQ zone or ITU zone, QSO Ledger fills it in from the call. Your WAS, DXCC and grid totals are worked out from the imported contacts.</p>
+<h2>4. How duplicates are handled</h2>
+<ul>
+<li><b>Already in your log:</b> a contact with the same call, band and mode, starting within 10 minutes, is skipped. You can change the window in Settings → Log → Entry. Click Review Duplicates… to merge chosen ones, which fills the logged contact's blank fields and takes the file's confirmations.</li>
+<li><b>Listed twice in the file:</b> the two copies become one contact, keeping the confirmed copy (or the one with more filled in). Click Review Merged Contacts… to see each pair, and save the list with Save Report….</li>
+<li><b>The same file twice:</b> safe. Everything from the first import is skipped the second time.</li>
+</ul>
+<h2>5. Check the import</h2>
+<p>The summary says how many contacts were added, how many were already in the log, how many were merged, and how many couldn't be read because the call, date or time was missing or invalid. Added, already there, merged and unreadable together should match the count from step 1. Then:</p>
+<ul>
+<li>Sort the log by date and check your oldest and newest contacts.</li>
+<li>Open Awards (⇧⌘A) and Log Statistics (⌥⌘S) and compare the totals with your old logger.</li>
+<li>If the file isn't valid ADIF, nothing is imported and QSO Ledger explains why. If the last contact was cut off, it says so.</li>
+<li>Set up Settings → Data → Backup so you have an ADIF copy of the new log from day one.</li>
+</ul>
+</div></section>
+<section class="related"><div class="wrap">
+<div class="eyebrow">Related FAQ answers</div><div class="toc"><a href="../faq.html#bringing-your-old-log-over">Bringing your old log over</a><a href="../faq.html#about-qso-ledger">Is it connected to N3FJP?</a><a href="../faq.html#backups-and-moving-to-a-new-mac">Backups and moving to a new Mac</a><a href="../faq.html#awards-and-statistics">Awards and statistics</a></div>
+<div class="eyebrow" style="margin-top:26px">More QSO Ledger features</div><div class="toc"><a href="../features/pota.html">POTA logging</a><a href="../features/radio-control.html">CAT radio control</a><a href="../features/contests.html">Contest logging</a><a href="../features/apple.html">Mac, iPhone and iPad</a></div>
+</div></section>
+<section class="final"><div class="wrap">
+ <h2>QSO Ledger for Mac, iPhone and iPad</h2>
+ <p class="sub" style="color:#E6DECB;margin:0 auto 28px">Free 45-day trial of every feature. One purchase covers all three.</p>
+ <a class="btn gold" href="../index.html#download">Coming soon to the App Store</a>
+</div></section>
+<footer><div class="wrap">
+ <span>© 2026 QSO Ledger · Built by W4OPS · Layout inspired by N3FJP's AC Log. N3FJP and AC Log are trademarks of their owner; QSO Ledger is not affiliated with or endorsed by N3FJP Software.</span>
+ <span><a href="../privacy.html">Privacy</a><a href="../faq.html">FAQ</a><a href="../support.html">Support</a><a href="../getting-started.html">Get Started</a><a href="https://www.facebook.com/groups/qsoledger/">Facebook group</a><a href="../releases.html">Release notes</a></span>
+</div></footer></body></html>
