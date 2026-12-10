@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POTA Logging for Mac, iPhone and iPad · QSO Ledger</title>
+<meta name="description" content="Activate and hunt Parks on the Air with QSO Ledger: Find My Park by GPS, grid from GPS, POTA spots, park totals and ADIF for pota.app.">
+<link rel="canonical" href="https://qsoledger.com/features/pota.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="QSO Ledger"><meta property="og:url" content="https://qsoledger.com/features/pota.html">
+<meta property="og:title" content="POTA Logging for Mac, iPhone and iPad · QSO Ledger">
+<meta property="og:description" content="Activate and hunt Parks on the Air with QSO Ledger: Find My Park by GPS, grid from GPS, POTA spots, park totals and ADIF for pota.app.">
+<meta property="og:image" content="https://qsoledger.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="QSO Ledger's main window: recent contacts, DX spots and the entry form">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="POTA Logging for Mac, iPhone and iPad · QSO Ledger">
+<meta name="twitter:description" content="Activate and hunt Parks on the Air with QSO Ledger: Find My Park by GPS, grid from GPS, POTA spots, park totals and ADIF for pota.app.">
+<meta name="twitter:image" content="https://qsoledger.com/og-image.png">
+<link rel="icon" href="../favicon.png" type="image/png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="stylesheet" href="../style.css"></head><body>
+<nav><div class="wrap"><div class="navl"><a class="brand" href="../index.html"><img src="../icon.png" alt="">QSO Ledger</a><a class="fb" href="https://www.facebook.com/groups/qsoledger/" target="_blank" rel="noopener">Facebook group ↗</a></div><ul><li><a href="../index.html#features">Features</a></li><li><a href="../index.html#download">Download</a></li><li><a href="../getting-started.html">Get Started</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../support.html">Support</a></li></ul></div></nav>
+<section class="feat"><div class="wrap">
+<div class="eyebrow">Features</div>
+<h1>POTA Logging for Mac, iPhone and iPad</h1>
+<p class="sub">How QSO Ledger handles Parks on the Air, from setting up an activation on your phone at the trailhead to hunting parks from the shack and sending your log to pota.app.</p>
+<h2>Set up an activation on iPhone or iPad</h2>
+<ol>
+<li>Make a new ledger for the activation and, under Activities, add POTA. The park you enter becomes My Park when you tap Create.</li>
+<li>Don't know the reference? Tap Find My Park. QSO Ledger uses GPS to list the nearest parks from pota.app with their distance, and tapping one sets My Park.</li>
+<li>For a two-fer, enter both references separated by a comma, such as US-1234,US-5678.</li>
+</ol>
+<p>My Park is saved on every contact you log as <code>MY_POTA_REF</code>, so you don't type it again for each QSO.</p>
+<!-- IMAGE SLOT: pota-find-my-park. Find My Park on iPhone, listing the nearest parks by distance
+<figure class="feat-shot"><img class="shot framed" src="../img/features/pota-find-my-park.png" alt="Find My Park on iPhone, listing the nearest parks by distance" width="1600" height="1000" loading="lazy"><figcaption class="cap">Find My Park on iPhone, listing the nearest parks by distance</figcaption></figure>
+-->
+
+<h2>Your grid square from GPS</h2>
+<p>In Settings → My Station, tap Set grid from my location, or use the “Use … as my grid” button at the top of Find My Park. If GPS later shows a different grid from the one you keep, QSO Ledger tells you, and new contacts are logged with the grid you keep until you change it.</p>
+<h2>Hunting parks</h2>
+<ul>
+<li><b>On the Mac:</b> check POTA Spots in Settings → Connections → Spots. Activations from pota.app arrive alongside your DX clusters, marked with a pine tree, and a spot reported by more than one source shows once. Clicking a spot fills the call and tunes a connected radio.</li>
+<li><b>On iPhone and iPad:</b> open the Spots tab and switch the source to POTA. Tapping a spot fills the Log tab, including Their Park, and tunes a connected radio.</li>
+<li><b>Logging their park on the Mac:</b> the Their Park box (<code>POTA_REF</code>) is hidden until you add it in Settings → Log → Fields &amp; Columns.</li>
+</ul>
+<!-- IMAGE SLOT: pota-spots-mac. POTA spots on the Mac with the pine-tree marker
+<figure class="feat-shot"><img class="shot framed" src="../img/features/pota-spots-mac.png" alt="POTA spots on the Mac with the pine-tree marker" width="1600" height="1000" loading="lazy"><figcaption class="cap">POTA spots on the Mac with the pine-tree marker</figcaption></figure>
+-->
+
+<h2>Parks hunted and activated</h2>
+<p>The POTA tab in the Awards window keeps three counts: parks hunted, worked and confirmed; parks activated; and how many activations were valid, meaning they reached 10 contacts. A two-fer credits each park in it. Park numbers are read from <code>POTA_REF</code> and <code>MY_POTA_REF</code>, or from <code>SIG</code>/<code>SIG_INFO</code> set to POTA, so parks in a log you import count too. Awards are worked out on the Mac.</p>
+<h2>When the park has no signal</h2>
+<p>Logging, searching and editing don't need the internet. Contacts are saved on the device and sync through iCloud once you're back online. Find My Park, spots and callbook lookups do need a connection, so set My Park before you lose coverage.</p>
+<h2>Sending the log to pota.app</h2>
+<p>On the Mac, switch to the activation's ledger and choose File → Export ADIF… (⇧⌘E). You can export the whole ledger, only the contacts you've selected, or a range of record numbers. Then upload the .adi file at pota.app yourself; QSO Ledger doesn't upload to POTA for you. ADIF export is on the Mac, so log on the phone and export once the contacts have synced.</p>
+</div></section>
+<section class="related"><div class="wrap">
+<div class="eyebrow">Related FAQ answers</div><div class="toc"><a href="../faq.html#dx-spots-and-pota">POTA support</a><a href="../faq.html#iphone-and-ipad">iPhone and iPad</a><a href="../faq.html#awards-and-statistics">Awards and statistics</a><a href="../faq.html#about-qso-ledger">Do I need the internet?</a><a href="../faq.html#backups-and-moving-to-a-new-mac">Exporting part of a log</a></div>
+<div class="eyebrow" style="margin-top:26px">More QSO Ledger features</div><div class="toc"><a href="../features/radio-control.html">CAT radio control</a><a href="../features/contests.html">Contest logging</a><a href="../features/apple.html">Mac, iPhone and iPad</a><a href="../guides/import-adif.html">Import your logbook</a></div>
+</div></section>
+<section class="final"><div class="wrap">
+ <h2>QSO Ledger for Mac, iPhone and iPad</h2>
+ <p class="sub" style="color:#E6DECB;margin:0 auto 28px">Free 45-day trial of every feature. One purchase covers all three.</p>
+ <a class="btn gold" href="../index.html#download">Coming soon to the App Store</a>
+</div></section>
+<footer><div class="wrap">
+ <span>© 2026 QSO Ledger · Built by W4OPS · Layout inspired by N3FJP's AC Log. N3FJP and AC Log are trademarks of their owner; QSO Ledger is not affiliated with or endorsed by N3FJP Software.</span>
+ <span><a href="../privacy.html">Privacy</a><a href="../faq.html">FAQ</a><a href="../support.html">Support</a><a href="../getting-started.html">Get Started</a><a href="https://www.facebook.com/groups/qsoledger/">Facebook group</a><a href="../releases.html">Release notes</a></span>
+</div></footer></body></html>
