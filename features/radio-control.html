@@ -39,7 +39,7 @@
 </ul>
 <p>The Log tab's frequency, band and mode follow the radio, and tapping a spot tunes it.</p>
 <h2>CW keying</h2>
-<p>In Settings → Connections → Transmit, send CW through the radio's own keyer or a K1EL WinKeyer. Icom, Kenwood, Elecraft and FlexRadio can key over CAT, as can radios run through Hamlib, flrig or TCI. Yaesu radios have no CAT command for sending typed text, so use flrig or a WinKeyer with a Yaesu.</p>
+<p>In Settings → Connections → Transmit, send CW through the radio's own keyer or a K1EL WinKeyer. Icom, Kenwood and Elecraft can key over CAT, as can radios run through flrig or TCI, and through Hamlib where it supports CW for that radio. Yaesu radios have no CAT command for sending typed text, so use flrig or a WinKeyer with a Yaesu. FlexRadio over the SmartSDR API can't send typed CW yet, so use a WinKeyer.</p>
 <p>F1 to F8 each send a message you write, with tags such as <code>{CALL}</code>, <code>{RST}</code> and <code>{MYCALL}</code> filled in when it sends. Esc stops sending at once, and the CW menu has Faster and Slower.</p>
 <h2>Rotator control</h2>
 <p>Settings → Connections → Rotator talks directly to Yaesu GS-232A/B (and Green Heron, ERC and K3NG controllers that use the same commands), SPID Rot2Prog, Hy-Gain DCU-1 / Rotor-EZ, EasyComm II and Prosistel. Anything else works through Hamlib's rotctld on port 4533.</p>
