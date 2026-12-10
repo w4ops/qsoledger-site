@@ -17,6 +17,7 @@ nav ul a:hover{color:var(--gold2)}
 .eyebrow{font:700 12px -apple-system,Helvetica,Arial;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2)}
 h1{font-size:54px;line-height:1.08;margin:12px 0 12px;font-weight:600}
 .hero h1{white-space:nowrap;font-size:min(64px,3.2vw)}
+.hero h1 .eyebrow{display:block;margin:0 0 12px;line-height:normal;white-space:normal}
 @media(max-width:860px){.hero h1{font-size:6.4vw}}
 h1 em{color:var(--gold2);font-style:italic}
 .lede{font-size:18px;color:#E6DECB;margin:0}
@@ -99,6 +100,7 @@ footer a{color:var(--gold2);text-decoration:none;margin-left:22px}
 .faq summary{cursor:pointer;padding:18px 0;font-size:19px;color:var(--green);font-weight:600;list-style:none}
 .faq summary::after{content:"+";float:right;color:var(--gold);font-weight:700}
 .faq details[open] summary::after{content:"–"}
+.faq summary h3{display:inline;font:inherit;color:inherit;margin:0}
 .faq p{margin:0 0 18px;color:#5b5446}
 .faqpage h3{margin:44px 0 6px;font-size:26px;color:var(--green)}
 .faqpage details ul,.faqpage details ol{margin:-6px 0 18px;color:#5b5446;padding-left:22px}.faqpage details li{margin:4px 0}
