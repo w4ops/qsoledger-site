@@ -68,7 +68,7 @@ tr:nth-child(even) td{background:#EFE6D3}
 .card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold);border-radius:10px 0 0 10px}
 .card h3{margin:0 0 6px;font-size:21px;color:var(--green)}
 .card p{margin:0;color:#5b5446;font-size:16px}
-.card.wide{grid-column:1/-1}.card.wide p{font-size:18px;max-width:880px}
+.card.wide{grid-column:1/-1;text-align:center}.card.wide p{font-size:18px;max-width:880px;margin:0 auto}
 .ico{font:700 13px -apple-system,Helvetica,Arial;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
 .ledger{background:var(--cream);background-image:repeating-linear-gradient(transparent 0 31px,#E3D7BE 31px 32px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
