@@ -106,10 +106,10 @@ footer a{color:var(--gold2);text-decoration:none;margin-left:22px}
 .faqpage .terms-table table{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 22px;border-collapse:separate;width:100%}
 .nb{display:inline-block;font:700 11px -apple-system,Helvetica,Arial;letter-spacing:.6px;text-transform:uppercase;background:var(--gold);color:var(--green);border-radius:5px;padding:3px 7px;vertical-align:middle;margin-left:8px}
 .toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;font:600 14px -apple-system,Helvetica,Arial}.toc a{color:var(--green)}
-.bench{margin:40px auto 0;text-align:left;background:#fff;border:1px dashed var(--gold);border-radius:10px;padding:26px 30px}
-.bench h3{margin:0 0 6px;color:var(--green)}
 .shot{display:block;width:100%;height:auto;margin:30px auto 0}
 .shot.framed{border-radius:10px;box-shadow:0 20px 44px rgba(24,63,53,.25),0 0 0 1px rgba(0,0,0,.1)}
-#ledger .two{grid-template-columns:1.25fr 1fr;gap:48px}#customize .two{grid-template-columns:1fr 1.25fr;gap:48px}#ledger .two>*,#customize .two>*{min-width:0}#ledger figure,#customize figure{margin:0}#ledger .shot,#customize .shot{margin:0}#ledger .cap,#customize .cap{text-align:center;margin-top:12px}#ledger h2,#customize h2{margin-top:10px}#ledger p,#customize p{font-size:18px;line-height:1.6;color:#5b5446;margin:0 0 14px}#ledger p:last-child,#customize p:last-child{margin-bottom:0}
-@media(max-width:860px){#ledger .two,#customize .two{grid-template-columns:minmax(0,1fr)}}
+#ledger .two{grid-template-columns:1.25fr 1fr;gap:48px}#customize .two{grid-template-columns:1fr 1.25fr;gap:48px}
+#windows .two{grid-template-columns:1.25fr 1fr;gap:48px}#ledger .two>*,#customize .two>*,#windows .two>*{min-width:0}#ledger figure,#customize figure,#windows figure{margin:0}#ledger .shot,#customize .shot,#windows .shot{margin:0}#ledger .cap,#customize .cap{text-align:center;margin-top:12px}#ledger h2,#customize h2,#windows h2{margin-top:10px}#ledger p,#customize p,#windows p{font-size:18px;line-height:1.6;color:#5b5446;margin:0 0 14px}#ledger p:last-child,#customize p:last-child,#windows p:last-child{margin-bottom:0}
+@media(max-width:860px){#ledger .two,#customize .two,#windows .two{grid-template-columns:minmax(0,1fr)}}
 #customize{border-top:1px solid rgba(0,0,0,.06)}#customize .shot{border-radius:8px}
+#apple{border-top:1px solid rgba(0,0,0,.06)}#apple .wrap{max-width:820px}#apple h2{margin-top:10px}#apple p{font-size:18px;line-height:1.6;color:#5b5446;margin:0 0 14px}#apple p:last-child{margin-bottom:0}
