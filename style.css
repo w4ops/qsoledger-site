@@ -111,6 +111,7 @@ footer a{color:var(--gold2);text-decoration:none;margin-left:22px}
 .toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;font:600 14px -apple-system,Helvetica,Arial}.toc a{color:var(--green)}
 .shot{display:block;width:100%;height:auto;margin:30px auto 0}
 .shot.framed{border-radius:10px;box-shadow:0 20px 44px rgba(24,63,53,.25),0 0 0 1px rgba(0,0,0,.1)}
+.shot.phone{max-width:300px;border-radius:28px}
 #ledger .two{grid-template-columns:1.25fr 1fr;gap:48px}#customize .two{grid-template-columns:1fr 1.25fr;gap:48px}
 #windows .two{grid-template-columns:1.25fr 1fr;gap:48px}#ledger .two>*,#customize .two>*,#windows .two>*{min-width:0}#ledger figure,#customize figure,#windows figure{margin:0}#ledger .shot,#customize .shot,#windows .shot{margin:0}#ledger .cap,#customize .cap{text-align:center;margin-top:12px}#ledger h2,#customize h2,#windows h2{margin-top:10px}#ledger p,#customize p,#windows p{font-size:18px;line-height:1.6;color:#5b5446;margin:0 0 14px}#ledger p:last-child,#customize p:last-child,#windows p:last-child{margin-bottom:0}
 @media(max-width:860px){#ledger .two,#customize .two,#windows .two{grid-template-columns:minmax(0,1fr)}}
@@ -133,3 +134,5 @@ footer a{color:var(--gold2);text-decoration:none;margin-left:22px}
 .card .more{display:inline-block;margin-top:12px;font:600 14px -apple-system,Helvetica,Arial;color:var(--green);text-decoration:none;border-bottom:1px solid var(--gold)}
 #features .toc{justify-content:center;margin-top:34px}
 @media(max-width:860px){.feat h1{font-size:34px}.feat h2{font-size:24px}}
+.pagehead{font-size:38px;margin:8px 0 12px;color:var(--green)}
+.faqpage h2.faqsec{margin:44px 0 6px;font-size:26px;color:var(--green)}
