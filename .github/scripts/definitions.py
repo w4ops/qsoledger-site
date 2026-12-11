@@ -29,6 +29,29 @@ def fail(msg):
     sys.exit(f"error: {msg}")
 
 
+def listing(doc):
+    """Metadata the app shows in Events before a definition is downloaded."""
+    out = {}
+    for key in ("kind", "status", "name", "year", "group", "family", "adifContestID", "cabrilloContest"):
+        if doc.get(key) is not None:
+            out[key] = doc[key]
+    sponsor = doc.get("sponsor")
+    if isinstance(sponsor, dict):
+        sponsor = sponsor.get("name")
+    if sponsor:
+        out["sponsor"] = sponsor
+    periods = [{"start": p["start"], "end": p["end"]} for p in doc.get("periods") or [] if p.get("start") and p.get("end")]
+    if periods:
+        out["periods"] = periods
+    modes = doc.get("modeGroups")
+    if isinstance(modes, dict) and modes:
+        out["modeGroups"] = sorted(modes)
+    rules = (doc.get("source") or {}).get("rulesURL")
+    if rules:
+        out["rulesURL"] = rules
+    return out
+
+
 def build_index_bytes():
     entries = []
     for path in sorted(FEED_DIR.glob("*.json")):
@@ -50,13 +73,15 @@ def build_index_bytes():
         engine_min = doc.get("engineMin")
         if type(engine_min) is not int or engine_min < 1:
             fail(f"{path.name}: \"engineMin\" must be a positive integer")
-        entries.append({
+        entry = {
             "id": m["id"],
             "version": int(m["version"]),
             "engineMin": engine_min,
             "sha256": hashlib.sha256(raw).hexdigest(),
             "url": BASE_URL + path.name,
-        })
+        }
+        entry.update(listing(doc))
+        entries.append(entry)
     entries.sort(key=lambda e: (e["id"], e["version"]))
     index = {"format": 1, "definitions": entries}
     return (json.dumps(index, indent=2, ensure_ascii=False) + "\n").encode("utf-8")

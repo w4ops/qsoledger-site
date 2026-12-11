@@ -10,7 +10,7 @@ QSO Ledger downloads contest definitions from `https://qsoledger.com/contests/RA
 | File | Format |
 | --- | --- |
 | `contests/RA/<id>@<version>.json` | One contest definition. Must contain `"id"` and `"version"` matching the file name (lowercase id, integer version) and an integer `"engineMin"`. |
-| `contests/RA/index.json` | Generated, never edit by hand. UTF-8 JSON: `{"format": 1, "definitions": [{"id", "version", "engineMin", "sha256", "url"}]}`, sorted by id then version. `sha256` is lowercase hex of the definition file's exact bytes; `url` is absolute. |
+| `contests/RA/index.json` | Generated, never edit by hand. UTF-8 JSON: `{"format": 1, "definitions": [{"id", "version", "engineMin", "sha256", "url"}]}`, sorted by id then version. Each entry also copies listing fields from its file so the app can show a contest in Events before downloading it: `kind`, `status`, `name`, `year`, `group`, `family`, `adifContestID`, `cabrilloContest`, `sponsor` (name), `periods` (`start`/`end`), `modeGroups` (group ids) and `rulesURL`. `sha256` is lowercase hex of the definition file's exact bytes; `url` is absolute. |
 | `contests/RA/index.json.sig` | Generated. Base64 (standard alphabet, padded, one line, no trailing newline) of the raw 64-byte Ed25519 signature over the exact bytes of `index.json`. |
 | `contests/RA/public-key.txt` | Base64 of the raw 32-byte Ed25519 public key (one line). The app bundles the same value. |
 
