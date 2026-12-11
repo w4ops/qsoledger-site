@@ -29,13 +29,13 @@
 <h2>2. Import on the Mac</h2>
 <ol>
 <li>Switch to the ledger the contacts should go in. A ledger is a separate log inside QSO Ledger, such as one for POTA or an event. The General Ledger is your main log, and the one awards are counted from, so most people import their old log there.</li>
-<li>Drag the file onto the QSO Ledger window, or choose File → Import ADIF… (⇧⌘I). You can drop several files at once; they import one after another.</li>
-<li>Wait for the progress line to finish. Large logs are read a chunk at a time, so a big file doesn't slow the Mac down. If you switch ledgers partway through, the files not yet started aren't imported.</li>
+<li>Drag the file onto the QSO Ledger window, or choose File → Import ADIF… (⇧⌘I).</li>
+<li>Check the Import ADIF window. It shows how many contacts are in the file, how many are already in the ledger (same call, band, mode and start time), how many will be imported, and any ADIF fields QSO Ledger doesn't use. Those fields are kept with each contact. Pick the destination ledger here if it isn't the right one. Duplicates are skipped unless you untick the box. Nothing is written until you click Import.</li>
+<li>Click Import and wait for the progress line to finish. Large logs are read a chunk at a time, so a big file doesn't slow the Mac down. If you cancel, or the Mac shuts down partway through, none of that file's contacts are added.</li>
+<li>To import several files, drop them on the window together. They import one after another into the current ledger, without the Import ADIF window. If you switch ledgers partway through, the files not yet started aren't imported.</li>
 </ol>
 <p>Import is on the Mac only. Once the contacts are in, iCloud sync brings them to your iPhone and iPad.</p>
-<!-- IMAGE SLOT: adif-import-summary. The import summary after dragging an ADIF file onto the Mac window
-<figure class="feat-shot"><img class="shot framed" src="../img/features/adif-import-summary.png" alt="The import summary after dragging an ADIF file onto the Mac window" width="1600" height="1000" loading="lazy"><figcaption class="cap">The import summary after dragging an ADIF file onto the Mac window</figcaption></figure>
--->
+<figure class="feat-shot"><img class="shot framed" style="max-width:480px" src="../img/features/adif-import-summary.png" alt="The Import ADIF window: 1,000 contacts in the file, 10 duplicates skipped, 990 to import into the General Ledger" width="480" height="452" loading="lazy"><figcaption class="cap">Before anything is written, the Import ADIF window shows what will come in</figcaption></figure>
 
 <h2>3. What comes over</h2>
 <p>Call signs, dates, times, bands, frequencies, modes, signal reports, names, locations, grid squares, counties, POTA park numbers, comments, and your QSL, LoTW and eQSL status. Any other ADIF fields in the file are kept with the contact and written back out when you export. If a contact has no country, CQ zone or ITU zone, QSO Ledger fills it in from the call. Your WAS, DXCC and grid totals are worked out from the imported contacts.</p>
