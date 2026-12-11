@@ -100,6 +100,10 @@ def self_contained(contest, templates, shared):
     return out
 
 
+def self_contained_special_event(se):
+    return {k: v for k, v in se.items() if k != "$schema"}
+
+
 def validate(stage, src):
     shutil.copy(src / "validate.py", stage / "validate.py")
     shutil.copytree(src / "schema", stage / "schema")
@@ -117,13 +121,15 @@ def feed_locked():
 
 
 def main(argv):
-    args, hold, branch = [], set(), BRANCH
+    args, hold, branch, tools_from_branch = [], set(), BRANCH, False
     while argv:
         a = argv.pop(0)
         if a == "--hold" and argv:
             hold.add(argv.pop(0))
         elif a == "--branch" and argv:
             branch = argv.pop(0)
+        elif a == "--tools-from-branch":
+            tools_from_branch = True
         else:
             args.append(a)
     if len(args) != 1:
@@ -132,24 +138,32 @@ def main(argv):
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         commit, src = extract(repo, tmp / "src", branch)
-        tools = src if branch == BRANCH else extract(repo, tmp / "tools", BRANCH)[1]
+        tools = src if (branch == BRANCH or tools_from_branch) else extract(repo, tmp / "tools", BRANCH)[1]
         print(f"mac-logger {branch} at {commit}")
         contests = {p.stem: load(p) for p in sorted((src / "contests").glob("*.json"))}
+        se_dir = src / "special-events"
+        special_events = {p.stem: load(p) for p in sorted(se_dir.glob("*.json"))} if se_dir.exists() else {}
         templates = {p.stem: load(p) for p in sorted((src / "templates").glob("*.json"))}
         shared = {p.stem: load(p) for p in sorted((src / "domains").glob("*.json"))}
-        ready = {i: c for i, c in contests.items() if c.get("status") == "ready" and i not in hold}
-        held = sorted(i for i in contests if i not in ready)
+        ready_contests = {i: c for i, c in contests.items() if c.get("status") == "ready" and i not in hold}
+        ready_special = {i: se for i, se in special_events.items() if se.get("status") == "ready" and i not in hold}
+        held = sorted([i for i in contests if i not in ready_contests] + [i for i in special_events if i not in ready_special])
 
-        print("checking the ready contests with the templates and domains they use")
+        print("checking the ready definitions with the templates and domains they use")
         stage = tmp / "ready"
         (stage / "contests").mkdir(parents=True)
-        for i in ready:
+        for i in ready_contests:
             shutil.copy(src / "contests" / f"{i}.json", stage / "contests" / f"{i}.json")
-        resolved = {i: self_contained(c, templates, shared) for i, c in ready.items()}
-        for tid in sorted({c["template"] for c in ready.values() if c.get("template")}):
+        if ready_special:
+            (stage / "special-events").mkdir(parents=True)
+            for i in ready_special:
+                shutil.copy(se_dir / f"{i}.json", stage / "special-events" / f"{i}.json")
+        resolved = {i: self_contained(c, templates, shared) for i, c in ready_contests.items()}
+        resolved_special = {i: self_contained_special_event(se) for i, se in ready_special.items()}
+        for tid in sorted({c["template"] for c in ready_contests.values() if c.get("template")}):
             (stage / "templates").mkdir(exist_ok=True)
             shutil.copy(src / "templates" / f"{tid}.json", stage / "templates" / f"{tid}.json")
-        for did in sorted({d for i, c in ready.items() for d in set(strings(merge(templates.get(c.get("template"), {}), c))) & set(shared)}):
+        for did in sorted({d for i, c in ready_contests.items() for d in set(strings(merge(templates.get(c.get("template"), {}), c))) & set(shared)}):
             (stage / "domains").mkdir(exist_ok=True)
             shutil.copy(src / "domains" / f"{did}.json", stage / "domains" / f"{did}.json")
         validate(stage, tools)
@@ -159,11 +173,16 @@ def main(argv):
         (alone / "contests").mkdir(parents=True)
         for i, doc in resolved.items():
             (alone / "contests" / f"{i}.json").write_bytes(dump(doc))
+        if resolved_special:
+            (alone / "special-events").mkdir(parents=True)
+            for i, doc in resolved_special.items():
+                (alone / "special-events" / f"{i}.json").write_bytes(dump(doc))
         validate(alone, tools)
 
+        all_resolved = {**resolved, **resolved_special}
         locked = feed_locked()
         written, rewritten, unchanged = [], [], []
-        for i, doc in sorted(resolved.items()):
+        for i, doc in sorted(all_resolved.items()):
             name = f"{i}@{doc['version']}.json"
             path = FEED_DIR / name
             data = dump(doc)
@@ -184,7 +203,7 @@ def main(argv):
     print(f"rewritten in place (feed unlocked) {len(rewritten)}: {', '.join(rewritten) or '-'}")
     print(f"already published, unchanged: {len(unchanged)}")
     print(f"held back (not ready): {len(held)}: {', '.join(held) or '-'}")
-    stale = sorted(published - set(ready))
+    stale = sorted(published - set(all_resolved))
     if stale:
         print(f"note: in the feed but not ready on {branch} (left as published): {', '.join(stale)}")
 

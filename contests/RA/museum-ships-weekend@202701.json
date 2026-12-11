@@ -1,0 +1,748 @@
+{
+  "format": 2,
+  "kind": "special-event",
+  "id": "museum-ships-weekend",
+  "version": 202701,
+  "engineMin": 2,
+  "status": "ready",
+  "name": "Museum Ships Weekend",
+  "group": "special-event",
+  "sponsor": {
+    "name": "Battleship New Jersey Amateur Radio Station (NJ2BB)",
+    "url": "https://nj2bb.org/museum/"
+  },
+  "year": 2027,
+  "source": {
+    "rulesURL": "https://nj2bb.org/museum/",
+    "rulesRetrieved": "2026-12-10",
+    "rulesEdition": "2026 Museum Ships Weekend rules & 2026-ship-list.xls (114 ships)",
+    "datesConfirmed": false,
+    "datesSource": "Projected: first full weekend of June (0000Z Saturday to 2359Z Sunday). 2027 dates and ship list not yet published by NJ2BB."
+  },
+  "periods": [
+    {
+      "start": "2027-06-05T00:00:00Z",
+      "end": "2027-06-07T00:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "AM",
+      "FM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "FT8",
+      "FT4",
+      "RTTY",
+      "PSK31"
+    ]
+  },
+  "stations": [
+    {
+      "call": "8S0HRA",
+      "name": "SS Sankt Erik",
+      "location": "Stockholm, Sweden",
+      "notes": "Icebreaker"
+    },
+    {
+      "call": "DF0MF/LS",
+      "name": "Amrumbank /Deutsche Bucht",
+      "location": "Emden, Germany",
+      "notes": "Lightship"
+    },
+    {
+      "call": "DK0SN",
+      "name": "MS Seefalke",
+      "location": "Bremerhaven, Germany",
+      "notes": "Salvage Tug"
+    },
+    {
+      "call": "DL0BRF",
+      "name": "BorkumRiff",
+      "location": "Island Borkum, Germany",
+      "notes": "Lightship"
+    },
+    {
+      "call": "DL0DMB",
+      "name": "U-995",
+      "location": "Laboe, Germany",
+      "notes": "Submarine"
+    },
+    {
+      "call": "DL0MCM",
+      "name": "Ex MV Dresden",
+      "location": "Rostock, Germany",
+      "notes": "Cargo Ship"
+    },
+    {
+      "call": "DL0MFH",
+      "name": "MV Cap San Diego",
+      "location": "Hamburg, Germany",
+      "notes": "Freighter"
+    },
+    {
+      "call": "DL0MFM",
+      "name": "MV Iris-Joerg",
+      "location": "Wischhafen,Germany",
+      "notes": "Cargo Ship"
+    },
+    {
+      "call": "DL0VDU",
+      "name": "U-17 (S196)",
+      "location": "Sinsheim, Germany",
+      "notes": "Submarine"
+    },
+    {
+      "call": "DM3G",
+      "name": "HMS Otus",
+      "location": "Sassnitz, Germany",
+      "notes": "Submarine"
+    },
+    {
+      "call": "EH5ALB",
+      "name": "Albatros III",
+      "location": "Torrevieja Spain",
+      "notes": "Patrol Boat"
+    },
+    {
+      "call": "EH5DEL",
+      "name": "S-61 Delfin",
+      "location": "Torrevieja Spain",
+      "notes": "Submarine"
+    },
+    {
+      "call": "II1NS",
+      "name": "Nazario Sauro",
+      "location": "Genoa Italy",
+      "notes": "Submarine"
+    },
+    {
+      "call": "IY4PRC",
+      "name": "Elettra",
+      "location": "Pontecchio Marconi, Italy",
+      "notes": "Yacht"
+    },
+    {
+      "call": "K1USN",
+      "name": "Bare Cove Fire Museum",
+      "location": "Hingham Naval Ammo Depot",
+      "notes": "Museum"
+    },
+    {
+      "call": "K3SAV",
+      "name": "NS Savanah",
+      "location": "Baltimore, MD",
+      "notes": "Nuclear Merchant Vessel"
+    },
+    {
+      "call": "K4DSR",
+      "name": "USS Drum",
+      "location": "Mobile, AL",
+      "notes": "Submarine"
+    },
+    {
+      "call": "K5BS",
+      "name": "SS Grandcamp Memorial",
+      "location": "Texas City, TX",
+      "notes": "French Liberty Ship"
+    },
+    {
+      "call": "K6AA",
+      "name": "USS Los Angeles Memorial",
+      "location": "San Pedro, CA",
+      "notes": "Cruiser"
+    },
+    {
+      "call": "K6JOB",
+      "name": "SS Jeremiah O'Brien",
+      "location": "San Francisco, CA",
+      "notes": "Liberty Ship"
+    },
+    {
+      "call": "K6KPH",
+      "name": "Maritime Radio Historical Society",
+      "location": "Pt. Reyes Station, CA",
+      "notes": "Maaritime Radio Station - KPH"
+    },
+    {
+      "call": "K6YVM",
+      "name": "SS Red Oak Victory",
+      "location": "Richmond, CA",
+      "notes": "Victory Ship"
+    },
+    {
+      "call": "K7C",
+      "name": "USS South Carolina Memorial",
+      "notes": "Cruiser"
+    },
+    {
+      "call": "K8E",
+      "name": "Col. James M Schoonmaker",
+      "location": "Toledo, OH",
+      "notes": "Bulk Carrier"
+    },
+    {
+      "call": "K8JWB",
+      "name": "SS John W Brown",
+      "location": "Baltimore, MD",
+      "notes": "Liberty Ship"
+    },
+    {
+      "call": "KH6BB",
+      "name": "USS Missouri",
+      "location": "Pearl Harbor, HI",
+      "notes": "Battleship"
+    },
+    {
+      "call": "KN4RAM",
+      "name": "CSS Neuse",
+      "location": "Kinston, NC",
+      "notes": "Jun 7; Civil War - Iron Clad Gunboat"
+    },
+    {
+      "call": "N0K",
+      "name": "USS Pueblo Memorial",
+      "location": "Pueblo, CO",
+      "notes": "Research Ship"
+    },
+    {
+      "call": "N0P",
+      "name": "USS Montrose Memorial",
+      "location": "Montrose, CO",
+      "notes": "Attack Transport (Haskell Class)"
+    },
+    {
+      "call": "N0R",
+      "name": "USS Aries",
+      "location": "Gasconade, MO",
+      "notes": "Hydrofoil"
+    },
+    {
+      "call": "N1S",
+      "name": "USS Nautilus SSN",
+      "location": "Groton, CT",
+      "notes": "Submarine"
+    },
+    {
+      "call": "N1SLM",
+      "name": "USS Salem",
+      "location": "Quincy, MA",
+      "notes": "Cruiser"
+    },
+    {
+      "call": "N2T",
+      "name": "USS Ticonderoga (1814)",
+      "location": "Whitehall, NY",
+      "notes": "Schooner"
+    },
+    {
+      "call": "N4HLH",
+      "name": "H L Hunley",
+      "location": "Charleston SC",
+      "notes": "Submarine - Civil War"
+    },
+    {
+      "call": "N4WIS",
+      "name": "USS Wisconsin",
+      "location": "Norfolk, VA",
+      "notes": "Battleship"
+    },
+    {
+      "call": "N5E",
+      "name": "Tall Ship Elissa",
+      "location": "Galveston Island, TX",
+      "notes": "Sailing barque"
+    },
+    {
+      "call": "N5FKP",
+      "name": "USS Cavalla",
+      "location": "Galveston, TX",
+      "notes": "Submarine"
+    },
+    {
+      "call": "N5FKP",
+      "name": "USS Stewart",
+      "location": "Galveston, TX",
+      "notes": "Destroyer Escort"
+    },
+    {
+      "call": "N5H",
+      "name": "USS Hoga (YT-146)",
+      "location": "N. Little Rock AR",
+      "notes": "Tugboat/Cargo Transport"
+    },
+    {
+      "call": "N5R",
+      "name": "USS Razorback",
+      "location": "N. Little Rock AR",
+      "notes": "Submarine"
+    },
+    {
+      "call": "N6MSO",
+      "name": "USS Lucid",
+      "location": "Stockton, CA",
+      "notes": "Minesweeper"
+    },
+    {
+      "call": "N7P",
+      "name": "USS Parche Memorial",
+      "location": "Bremerton, WA",
+      "notes": "Submarine Memorial"
+    },
+    {
+      "call": "N8HPM",
+      "name": "USS Cincinatti",
+      "location": "West Chester, OH",
+      "notes": "Submarine Memorial"
+    },
+    {
+      "call": "N8LST",
+      "name": "LST-393",
+      "location": "Muskegon, MI",
+      "notes": "LST"
+    },
+    {
+      "call": "N8SUB",
+      "name": "USS Silversides",
+      "location": "Muskegon, MI",
+      "notes": "Submarine"
+    },
+    {
+      "call": "NA5DV",
+      "name": "USS Texas",
+      "location": "Baytown, TX",
+      "notes": "Battleship"
+    },
+    {
+      "call": "NB6GC",
+      "name": "USS Hornet",
+      "location": "Alameda Pt. CA",
+      "notes": "Aircraft Carrier"
+    },
+    {
+      "call": "NB9QV",
+      "name": "USS Cobia",
+      "location": "Manitowoc, WI",
+      "notes": "Submarine"
+    },
+    {
+      "call": "NE1PL",
+      "name": "USS Massachusetts",
+      "location": "Fall River, MA",
+      "notes": "Battleship"
+    },
+    {
+      "call": "NE4MW",
+      "name": "USS Alabama",
+      "location": "Mobile, AL",
+      "notes": "Battleship"
+    },
+    {
+      "call": "NE6JP",
+      "name": "USS Potomac",
+      "location": "Oakland, CA",
+      "notes": "CG Cutter/ Pres. Yacht"
+    },
+    {
+      "call": "NI4BK",
+      "name": "USS North Carolina",
+      "location": "Wilmington, NC",
+      "notes": "Battleship"
+    },
+    {
+      "call": "NI6BB",
+      "name": "USS Iowa",
+      "location": "San Pedro, CA",
+      "notes": "Battleship"
+    },
+    {
+      "call": "NI6IW",
+      "name": "USS Midway",
+      "location": "San Diego, CA",
+      "notes": "Aircraft Carrier"
+    },
+    {
+      "call": "NJ2BB",
+      "name": "USS New Jersey",
+      "location": "Camden, NJ",
+      "notes": "Battleship"
+    },
+    {
+      "call": "NJ6VT",
+      "name": "USS Pampanito",
+      "location": "San Francisco, CA",
+      "notes": "Submarine"
+    },
+    {
+      "call": "NK3ST",
+      "name": "USS Torsk",
+      "location": "Baltimore, MD",
+      "notes": "Submarine"
+    },
+    {
+      "call": "NM1JY",
+      "name": "USS Albacore",
+      "location": "Portsmouth, NH",
+      "notes": "Submarine"
+    },
+    {
+      "call": "NM8GS",
+      "name": "LS Huron",
+      "location": "Port Huron, MI",
+      "notes": "Lightship"
+    },
+    {
+      "call": "NS7DD",
+      "name": "USS Turner Joy",
+      "location": "Bremerton, WA",
+      "notes": "Destroyer"
+    },
+    {
+      "call": "NT4HI",
+      "name": "USS Laffey",
+      "location": "Charleston, SC",
+      "notes": "Destroyer"
+    },
+    {
+      "call": "NY3EC",
+      "name": "USS Requin",
+      "location": "Pittsburgh, PA",
+      "notes": "Jun 7; Submarine"
+    },
+    {
+      "call": "OE3XNO",
+      "name": "PB Niederoesterreich",
+      "location": "Danube/Vienna, Austria",
+      "notes": "Jun 7; River Patrol Boat"
+    },
+    {
+      "call": "OE6XMF/9",
+      "name": "SS Hohentwiel",
+      "location": "Bodensee, Austria",
+      "notes": "Paddle Steamer"
+    },
+    {
+      "call": "ON9BD",
+      "name": "LS West-Hinder 3",
+      "location": "Antwerp, Belgium",
+      "notes": "Lightship"
+    },
+    {
+      "call": "PA40MARAC",
+      "name": "HNLMS Abraham Crijnssen",
+      "location": "Den Helder, NL",
+      "notes": "Minesweeper"
+    },
+    {
+      "call": "PA6PARE",
+      "name": "HNMS Mercuur",
+      "location": "Port of Vlissingen, NL",
+      "notes": "Minesweeper"
+    },
+    {
+      "call": "PI4HAL",
+      "name": "SS Rotterdam",
+      "location": "Port of Rotterdam",
+      "notes": "Passenger Ship"
+    },
+    {
+      "call": "R1LK",
+      "name": "Krasin",
+      "location": "St. Petersburg, Russia",
+      "notes": "Icebreaker"
+    },
+    {
+      "call": "SW1ER",
+      "name": "Thalis o Milisios",
+      "location": "Greece",
+      "notes": "Steam Ship (cable laying)"
+    },
+    {
+      "call": "TC0GYT",
+      "name": "TCG Gayret (D-352)",
+      "location": "Izmit, Turkey",
+      "notes": "Destroyer"
+    },
+    {
+      "call": "TC0HZR",
+      "name": "TCG Hizir Reis (S-342)",
+      "location": "Izmit, Turkey",
+      "notes": "Submarine"
+    },
+    {
+      "call": "TM2FLO",
+      "name": "Flore-S645",
+      "location": "Lorient, France",
+      "notes": "Submarine"
+    },
+    {
+      "call": "VA2GNQ",
+      "name": "HMCS Onondaga",
+      "location": "Pointe-au-Pere, Quebec, Canada",
+      "notes": "Submarine"
+    },
+    {
+      "call": "VA3VGC",
+      "name": "SS Keewatin",
+      "location": "Kingston, ON",
+      "notes": "Passenger Steamship"
+    },
+    {
+      "call": "VA3WWV",
+      "name": "HMCS Haida",
+      "location": "Hamilton, Ontario",
+      "notes": "Destroyer"
+    },
+    {
+      "call": "VB2MMQC",
+      "name": "Ernest-Lapointe",
+      "location": "L'islet, Qc, Canada",
+      "notes": "Icebreaker"
+    },
+    {
+      "call": "VE0CNM",
+      "name": "HMCS Sackville",
+      "location": "Halifax, Nova Scotia",
+      "notes": "Flower Class Corvette"
+    },
+    {
+      "call": "VE0MMA",
+      "name": "CSS Acadia",
+      "location": "Halifax, Nova Scotia",
+      "notes": "Survey Vessel"
+    },
+    {
+      "call": "W1E",
+      "name": "Evaline M Goulart",
+      "location": "Essex, MA",
+      "notes": "Fishing Schooner"
+    },
+    {
+      "call": "W1HNJ",
+      "name": "SS Hope Memorial Station",
+      "location": "Chatham, MA",
+      "notes": "Hospital Ship Memorial"
+    },
+    {
+      "call": "W1NLS",
+      "name": "Nantucket Lighthip (LV-112)",
+      "location": "Boston, MA",
+      "notes": "Jun 6; Lightship"
+    },
+    {
+      "call": "W1WCC",
+      "name": "Chatham Radio/WCC Station",
+      "location": "Chatham, MA",
+      "notes": "Maritime Radio Station"
+    },
+    {
+      "call": "W1WQM",
+      "name": "USS Thresher Memorial",
+      "location": "Kittery, ME",
+      "notes": "Submarine Memorial"
+    },
+    {
+      "call": "W2AQ",
+      "name": "LS Ambrose",
+      "location": "East River, NY City, NY",
+      "notes": "Lightship"
+    },
+    {
+      "call": "W2B",
+      "name": "USS Boston (SSN 703)",
+      "location": "Buffalo, NY",
+      "notes": "Submarine Memorial"
+    },
+    {
+      "call": "W2C",
+      "name": "USS Croaker",
+      "location": "Buffalo, NY",
+      "notes": "Submarine"
+    },
+    {
+      "call": "W2L",
+      "name": "USAT LT-5",
+      "location": "Oswego, NY",
+      "notes": "Tugboat/Cargo Transport"
+    },
+    {
+      "call": "W2PE",
+      "name": "USS Littlerock",
+      "location": "Buffalo, NY",
+      "notes": "Cruiser"
+    },
+    {
+      "call": "W2S",
+      "name": "USS The Sullivans",
+      "location": "Buffalo, NY",
+      "notes": "Destroyer"
+    },
+    {
+      "call": "W2SO",
+      "name": "CG-45313",
+      "location": "Dunkirk, NY",
+      "notes": "CG Buoy Tender"
+    },
+    {
+      "call": "W4AVM",
+      "name": "SS American Victory",
+      "location": "Tampa, FL",
+      "notes": "Victory Ship"
+    },
+    {
+      "call": "W4BSF",
+      "name": "USS Tennessee Museum",
+      "location": "Oneida, TN",
+      "notes": "Battleship Museum"
+    },
+    {
+      "call": "W4NNK",
+      "name": "Claud W Somers",
+      "location": "Reedville, VA",
+      "notes": "Chesapeake Bay Skipjack"
+    },
+    {
+      "call": "W5LEX",
+      "name": "USS Lexington",
+      "location": "Corpus Christi, TX",
+      "notes": "Aircraft Carrier"
+    },
+    {
+      "call": "W5MSQ",
+      "name": "SS Selma",
+      "location": "Galveston, TX",
+      "notes": "Merchant ship WWI (Concrete Hull)"
+    },
+    {
+      "call": "W6N",
+      "name": "WWII Base End Station",
+      "location": "San Diego, CA",
+      "notes": "WWII Army Radio Station"
+    },
+    {
+      "call": "W6RO",
+      "name": "RMS Queen Mary",
+      "location": "Long Beach, CA",
+      "notes": "Passenger Ship"
+    },
+    {
+      "call": "W7SUB",
+      "name": "USS Blueback",
+      "location": "Portland, OR",
+      "notes": "Submarine"
+    },
+    {
+      "call": "W8AGB",
+      "name": "USCGC Mackinaw (WAGB-83)",
+      "location": "Mackinaw City, MI",
+      "notes": "Icebreaker"
+    },
+    {
+      "call": "W8COD",
+      "name": "USS Cod",
+      "location": "Cleveland, OH",
+      "notes": "Submarine"
+    },
+    {
+      "call": "WA3BAT",
+      "name": "USS Olympia",
+      "location": "Philadelphia, PA",
+      "notes": "Cruiser"
+    },
+    {
+      "call": "WA4USN",
+      "name": "USS Yorktown",
+      "location": "Charleston, SC",
+      "notes": "Aircraft Carrier"
+    },
+    {
+      "call": "WA5DTK",
+      "name": "USS Houston Memorial",
+      "location": "Houston, TX",
+      "notes": "Heavy Cruiser"
+    },
+    {
+      "call": "WD4PBR",
+      "name": "MK1 PBR, #105",
+      "location": "Charleston, SC",
+      "notes": "River Patrol Boat"
+    },
+    {
+      "call": "WJ4DD",
+      "name": "USS Orleck",
+      "location": "Jacksonville, FL",
+      "notes": "Destroyer"
+    },
+    {
+      "call": "WS0Y",
+      "name": "USS Robalo Monument",
+      "location": "Fargo, ND",
+      "notes": "Submarine"
+    },
+    {
+      "call": "WW2DD",
+      "name": "USS Cassin Young",
+      "location": "Boston, MA",
+      "notes": "Destroyer"
+    },
+    {
+      "call": "WW2DEM",
+      "name": "USS Slater DE766",
+      "location": "Albany, NY",
+      "notes": "Destroyer Escort"
+    },
+    {
+      "call": "WW2IND",
+      "name": "USS Indianapolis Memorial",
+      "location": "Indianapolis, IN",
+      "notes": "Cruiser"
+    },
+    {
+      "call": "WW2LST",
+      "name": "LST 325",
+      "location": "Evansville, IN",
+      "notes": "LST"
+    },
+    {
+      "call": "WW2OK",
+      "name": "USS Oklahoma Mast Memorial",
+      "location": "Muskogee, OK",
+      "notes": "Battleship Mast Memorial"
+    },
+    {
+      "call": "WW2SUB",
+      "name": "USS Batfish",
+      "location": "Muskogee, OK",
+      "notes": "Submarine"
+    },
+    {
+      "call": "ZL2KS",
+      "name": "Edwin Fox Museum",
+      "location": "Picton, New Zealand",
+      "notes": "Merchant Ship"
+    }
+  ],
+  "certificate": {
+    "kind": "count",
+    "required": 15,
+    "includeBonus": false,
+    "description": "Work at least 15 different participating museum ships (any band or mode) to qualify for the certificate."
+  },
+  "openQuestions": [
+    "2027 dates and participating ship list not yet published; using projected first full weekend of June and the official 2026 list of 114 ships."
+  ]
+}

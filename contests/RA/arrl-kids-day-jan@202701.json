@@ -1,0 +1,73 @@
+{
+  "format": 2,
+  "kind": "special-event",
+  "id": "arrl-kids-day-jan",
+  "version": 202701,
+  "engineMin": 2,
+  "status": "ready",
+  "name": "ARRL Kids Day (January)",
+  "group": "special-event",
+  "family": "arrl-kids-day",
+  "sponsor": {
+    "name": "ARRL",
+    "url": "https://www.arrl.org/kids-day"
+  },
+  "year": 2027,
+  "source": {
+    "rulesURL": "https://www.arrl.org/kids-day",
+    "rulesRetrieved": "2026-12-10",
+    "rulesEdition": "ARRL Kids Day rules & 2027 ARRL Contest Calendar",
+    "datesConfirmed": true,
+    "datesSource": "Confirmed on arrl.org/Contest-Calendar: Saturday January 2, 2027, 1800–2359 UTC."
+  },
+  "periods": [
+    {
+      "start": "2027-01-02T18:00:00Z",
+      "end": "2027-01-03T00:00:00Z"
+    }
+  ],
+  "bands": [
+    "80m",
+    "40m",
+    "20m",
+    "17m",
+    "15m",
+    "12m",
+    "10m",
+    "2m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "FM"
+    ]
+  },
+  "suggestedExchange": [
+    {
+      "id": "name",
+      "label": "Name",
+      "placeholder": "First name",
+      "adif": "NAME"
+    },
+    {
+      "id": "age",
+      "label": "Age",
+      "placeholder": "Age",
+      "adif": "COMMENT"
+    },
+    {
+      "id": "location",
+      "label": "Location",
+      "placeholder": "City, State",
+      "adif": "QTH"
+    },
+    {
+      "id": "color",
+      "label": "Favorite Color",
+      "placeholder": "Color",
+      "adif": "COMMENT"
+    }
+  ],
+  "notes": "Designed to encourage young people to enjoy amateur radio. Suggested exchange: name, age, location, and favorite color. No score.",
+  "openQuestions": []
+}

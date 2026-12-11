@@ -1,0 +1,176 @@
+{
+  "format": 2,
+  "kind": "special-event",
+  "id": "route-66-ota",
+  "version": 202701,
+  "engineMin": 2,
+  "status": "ready",
+  "name": "Route 66 On the Air",
+  "group": "special-event",
+  "sponsor": {
+    "name": "Citrus Belt Amateur Radio Club (W6JBT)",
+    "url": "https://w6jbt.org/"
+  },
+  "year": 2027,
+  "source": {
+    "rulesURL": "https://w6jbt.org/",
+    "rulesRetrieved": "2026-12-10",
+    "rulesEdition": "2026 Route 66 On the Air rules & FINAL-CERTIFICATE-APPLICATION-2026-rev.pdf; 2027 dates from w6jbt.org",
+    "datesConfirmed": true,
+    "datesSource": "Confirmed on w6jbt.org: 0001Z September 11 through 2359Z September 19, 2027."
+  },
+  "periods": [
+    {
+      "start": "2027-09-11T00:00:00Z",
+      "end": "2027-09-20T00:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "FT8",
+      "FT4",
+      "RTTY",
+      "PSK31"
+    ]
+  },
+  "stations": [
+    {
+      "call": "W6A",
+      "name": "Santa Monica, CA",
+      "location": "Santa Monica, CA"
+    },
+    {
+      "call": "W6B",
+      "name": "Los Angeles, CA",
+      "location": "Los Angeles, CA"
+    },
+    {
+      "call": "W6C",
+      "name": "San Bernardino, CA",
+      "location": "San Bernardino, CA"
+    },
+    {
+      "call": "W6D",
+      "name": "Oak Hills, CA",
+      "location": "Oak Hills, CA"
+    },
+    {
+      "call": "W6E",
+      "name": "Barstow, CA",
+      "location": "Barstow, CA"
+    },
+    {
+      "call": "W6F",
+      "name": "Kingman, AZ",
+      "location": "Kingman, AZ"
+    },
+    {
+      "call": "W6G",
+      "name": "Flagstaff, AZ",
+      "location": "Flagstaff, AZ"
+    },
+    {
+      "call": "W6H",
+      "name": "Albuquerque, NM",
+      "location": "Albuquerque, NM"
+    },
+    {
+      "call": "W6I",
+      "name": "Amarillo, TX",
+      "location": "Amarillo, TX"
+    },
+    {
+      "call": "W6J",
+      "name": "Elk City, OK",
+      "location": "Elk City, OK"
+    },
+    {
+      "call": "W6K",
+      "name": "Oklahoma City, OK",
+      "location": "Oklahoma City, OK"
+    },
+    {
+      "call": "W6L",
+      "name": "Tulsa, OK",
+      "location": "Tulsa, OK"
+    },
+    {
+      "call": "W6M",
+      "name": "Tribune, KS",
+      "location": "Tribune, KS"
+    },
+    {
+      "call": "W6N",
+      "name": "Joplin, MO",
+      "location": "Joplin, MO"
+    },
+    {
+      "call": "W6O",
+      "name": "Lebanon, MO",
+      "location": "Lebanon, MO"
+    },
+    {
+      "call": "W6P",
+      "name": "St. Louis, MO",
+      "location": "St. Louis, MO"
+    },
+    {
+      "call": "W6Q",
+      "name": "Chicago, IL",
+      "location": "Chicago, IL"
+    },
+    {
+      "call": "W6R",
+      "name": "Springfield, MO",
+      "location": "Springfield, MO"
+    },
+    {
+      "call": "W6S",
+      "name": "Arizona Rover 1",
+      "location": "Arizona"
+    },
+    {
+      "call": "W6T",
+      "name": "Arizona Rover 2",
+      "location": "Arizona"
+    },
+    {
+      "call": "W6W",
+      "name": "Kingman Rover 1",
+      "location": "Kingman, AZ"
+    },
+    {
+      "call": "W6Z",
+      "name": "California Rover",
+      "location": "California"
+    }
+  ],
+  "certificate": {
+    "kind": "count",
+    "required": 1,
+    "sweep": 22,
+    "includeBonus": false,
+    "description": "Work at least 1 Route 66 station for the commemorative certificate; work all 22 stations for a clean sweep."
+  },
+  "openQuestions": [
+    "2027 dates are confirmed on w6jbt.org; 2027 club/rover roster not yet published, using the official 2026 22-station list."
+  ]
+}
