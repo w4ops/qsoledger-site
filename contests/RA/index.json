@@ -2,6 +2,31 @@
   "format": 1,
   "definitions": [
     {
+      "id": "13-colonies",
+      "version": 202701,
+      "engineMin": 2,
+      "sha256": "d4490cafd475095bd831397acb01c5c2f9c55f629b5b9e4762ec4cfb178c87ed",
+      "url": "https://qsoledger.com/contests/RA/13-colonies@202701.json",
+      "kind": "special-event",
+      "status": "ready",
+      "name": "13 Colonies Special Event",
+      "year": 2027,
+      "group": "special-event",
+      "sponsor": "Original 13 Colonies Special Event",
+      "periods": [
+        {
+          "start": "2027-07-01T13:00:00Z",
+          "end": "2027-07-08T04:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://13colonies.us/"
+    },
+    {
       "id": "arrl-field-day",
       "version": 202701,
       "engineMin": 1,
@@ -57,6 +82,77 @@
         "PH"
       ],
       "rulesURL": "https://contests.arrl.org/ContestRules/JanJunSep-VHF-Rules.pdf"
+    },
+    {
+      "id": "arrl-kids-day-jan",
+      "version": 202701,
+      "engineMin": 2,
+      "sha256": "2907f5169c4f51927949fab18427e01578116f8b0b975c5b4a5f47f4c82203d9",
+      "url": "https://qsoledger.com/contests/RA/arrl-kids-day-jan@202701.json",
+      "kind": "special-event",
+      "status": "ready",
+      "name": "ARRL Kids Day (January)",
+      "year": 2027,
+      "group": "special-event",
+      "family": "arrl-kids-day",
+      "sponsor": "ARRL",
+      "periods": [
+        {
+          "start": "2027-01-02T18:00:00Z",
+          "end": "2027-01-03T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "PH"
+      ],
+      "rulesURL": "https://www.arrl.org/kids-day"
+    },
+    {
+      "id": "arrl-kids-day-jun",
+      "version": 202701,
+      "engineMin": 2,
+      "sha256": "222792719d19e4b65749a749fb90d19a0d9b95583cbb1e73a87d9e8f69ef43d7",
+      "url": "https://qsoledger.com/contests/RA/arrl-kids-day-jun@202701.json",
+      "kind": "special-event",
+      "status": "ready",
+      "name": "ARRL Kids Day (June)",
+      "year": 2027,
+      "group": "special-event",
+      "family": "arrl-kids-day",
+      "sponsor": "ARRL",
+      "periods": [
+        {
+          "start": "2027-06-19T18:00:00Z",
+          "end": "2027-06-20T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "PH"
+      ],
+      "rulesURL": "https://www.arrl.org/kids-day"
+    },
+    {
+      "id": "arrl-skn",
+      "version": 202701,
+      "engineMin": 2,
+      "sha256": "ea8f9d58cf7562bea9dffa7e2fd9c6f7be64f74643856b3dc5e568b8a7ed05cd",
+      "url": "https://qsoledger.com/contests/RA/arrl-skn@202701.json",
+      "kind": "special-event",
+      "status": "ready",
+      "name": "ARRL Straight Key Night (SKN)",
+      "year": 2027,
+      "group": "special-event",
+      "sponsor": "ARRL",
+      "periods": [
+        {
+          "start": "2027-01-01T00:00:00Z",
+          "end": "2027-01-02T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW"
+      ],
+      "rulesURL": "https://www.arrl.org/straight-key-night"
     },
     {
       "id": "arrl-ss-cw",
@@ -232,6 +328,56 @@
       "rulesURL": "https://www.hawaiiqsoparty.org/rules-page/"
     },
     {
+      "id": "illw",
+      "version": 202701,
+      "engineMin": 2,
+      "sha256": "e6cc19db9dee911e9ea26e5bc239b5383b90f29a1a8f9f4c517b9eb74985c06a",
+      "url": "https://qsoledger.com/contests/RA/illw@202701.json",
+      "kind": "special-event",
+      "status": "ready",
+      "name": "International Lighthouse Lightship Weekend (ILLW)",
+      "year": 2027,
+      "group": "special-event",
+      "sponsor": "ILLW Organisers",
+      "periods": [
+        {
+          "start": "2027-08-21T00:01:00Z",
+          "end": "2027-08-23T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://illw.net/index.php/guidelines"
+    },
+    {
+      "id": "jota",
+      "version": 202701,
+      "engineMin": 2,
+      "sha256": "549fa08bdc7de233a794bc62325bd9d290f7fb0cbeed0c2012294e39c8a7145c",
+      "url": "https://qsoledger.com/contests/RA/jota@202701.json",
+      "kind": "special-event",
+      "status": "ready",
+      "name": "Jamboree on the Air (JOTA)",
+      "year": 2027,
+      "group": "special-event",
+      "sponsor": "World Organization of the Scout Movement (WOSM) / ARRL",
+      "periods": [
+        {
+          "start": "2027-10-15T00:00:00Z",
+          "end": "2027-10-18T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://www.arrl.org/jamboree-on-the-air-jota"
+    },
+    {
       "id": "la-qso-party",
       "version": 202701,
       "engineMin": 1,
@@ -372,6 +518,31 @@
         "RY"
       ],
       "rulesURL": "https://arrlmiss.org/wp-content/uploads/2025/12/2026-MS-QSO-PARTY-RULES-FINAL.pdf"
+    },
+    {
+      "id": "museum-ships-weekend",
+      "version": 202701,
+      "engineMin": 2,
+      "sha256": "2a0543147414f932ffa2d838ba257d8e34c576a1610a162a24f3646eb0e0a20f",
+      "url": "https://qsoledger.com/contests/RA/museum-ships-weekend@202701.json",
+      "kind": "special-event",
+      "status": "ready",
+      "name": "Museum Ships Weekend",
+      "year": 2027,
+      "group": "special-event",
+      "sponsor": "Battleship New Jersey Amateur Radio Station (NJ2BB)",
+      "periods": [
+        {
+          "start": "2027-06-05T00:00:00Z",
+          "end": "2027-06-07T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://nj2bb.org/museum/"
     },
     {
       "id": "nc-qso-party",
@@ -541,6 +712,31 @@
         "PH"
       ],
       "rulesURL": "https://quebecqsoparty.org/rules-quebec-qso-party/"
+    },
+    {
+      "id": "route-66-ota",
+      "version": 202701,
+      "engineMin": 2,
+      "sha256": "0b28917ea46e19d79f913350db5364466235a2b45745041b09af3b176acb7bef",
+      "url": "https://qsoledger.com/contests/RA/route-66-ota@202701.json",
+      "kind": "special-event",
+      "status": "ready",
+      "name": "Route 66 On the Air",
+      "year": 2027,
+      "group": "special-event",
+      "sponsor": "Citrus Belt Amateur Radio Club (W6JBT)",
+      "periods": [
+        {
+          "start": "2027-09-11T00:01:00Z",
+          "end": "2027-09-20T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://w6jbt.org/"
     },
     {
       "id": "va-qso-party",

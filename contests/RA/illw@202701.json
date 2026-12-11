@@ -1,0 +1,457 @@
+{
+  "format": 2,
+  "kind": "special-event",
+  "id": "illw",
+  "version": 202701,
+  "engineMin": 2,
+  "status": "ready",
+  "name": "International Lighthouse Lightship Weekend (ILLW)",
+  "group": "special-event",
+  "sponsor": {
+    "name": "ILLW Organisers",
+    "url": "https://illw.net/"
+  },
+  "year": 2027,
+  "source": {
+    "rulesURL": "https://illw.net/index.php/guidelines",
+    "rulesRetrieved": "2026-12-10",
+    "rulesEdition": "ILLW Guidelines & 2027/2026 Entrants Lists (illw.net)",
+    "datesConfirmed": true,
+    "datesSource": "Confirmed on illw.net (2027 Entrants List): 0001 UTC August 21 to 2400 UTC August 22, 2027."
+  },
+  "periods": [
+    {
+      "start": "2027-08-21T00:01:00Z",
+      "end": "2027-08-23T00:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "FT8",
+      "FT4",
+      "RTTY",
+      "PSK31"
+    ]
+  },
+  "stations": [
+    {
+      "call": "GB1RP",
+      "name": "Rathlin Island Rue Point",
+      "location": "Northern Ireland",
+      "reference": "UK01185",
+      "notes": "Registered for 2027"
+    },
+    {
+      "call": "GB2EL",
+      "name": "Rathlin Island East Light",
+      "location": "Northern Ireland",
+      "reference": "UK0055-56",
+      "notes": "Registered for 2027"
+    },
+    {
+      "call": "GB2WL",
+      "name": "Rathlin Island West Light",
+      "location": "Northern Ireland",
+      "reference": "UK0217",
+      "notes": "Registered for 2027"
+    },
+    {
+      "call": "KP3LH",
+      "name": "Faro Punta Tuna",
+      "location": "Puerto Rico",
+      "reference": "PR0008",
+      "notes": "Registered for 2027"
+    },
+    {
+      "call": "AZ2D",
+      "name": "Punta Mogotes",
+      "location": "Argentina",
+      "reference": "AR0013"
+    },
+    {
+      "call": "VK2AWX",
+      "name": "Point Stephens Lighthouse",
+      "location": "Australia",
+      "reference": "AU0072"
+    },
+    {
+      "call": "VK2BGL",
+      "name": "Point Perpendicular",
+      "location": "Australia",
+      "reference": "AU0028"
+    },
+    {
+      "call": "VK2MB",
+      "name": "Barrenjoey Head",
+      "location": "Australia",
+      "reference": "AU0022"
+    },
+    {
+      "call": "VK3BML",
+      "name": "Cape Otway",
+      "location": "Australia",
+      "reference": "AU0011"
+    },
+    {
+      "call": "VK3GL",
+      "name": "Point Lonsdale",
+      "location": "Australia",
+      "reference": "AU0056"
+    },
+    {
+      "call": "VK4WIS",
+      "name": "Cape Moreton",
+      "location": "Australia",
+      "reference": "AU0010"
+    },
+    {
+      "call": "VK5ARC",
+      "name": "Cape Jaffa",
+      "location": "Australia",
+      "reference": "AU0077"
+    },
+    {
+      "call": "VK6F",
+      "name": "Cape Leeuwin",
+      "location": "Australia",
+      "reference": "AU0009"
+    },
+    {
+      "call": "VK7LH",
+      "name": "Cape Bruny",
+      "location": "Australia",
+      "reference": "AU0004"
+    },
+    {
+      "call": "PP7AA",
+      "name": "Maceio",
+      "location": "Brazil",
+      "reference": "BR0013"
+    },
+    {
+      "call": "VE1FA",
+      "name": "Peggy's Point",
+      "location": "Canada",
+      "reference": "CA0004"
+    },
+    {
+      "call": "VE1LC",
+      "name": "Cape Forchu",
+      "location": "Canada",
+      "reference": "CA0019"
+    },
+    {
+      "call": "VE3FJB",
+      "name": "Point Clark",
+      "location": "Canada",
+      "reference": "CA0030"
+    },
+    {
+      "call": "VA7GDL",
+      "name": "Fisgard Lighthouse",
+      "location": "Canada",
+      "reference": "CA0012"
+    },
+    {
+      "call": "OZ/DK4LEH",
+      "name": "Hirtshals",
+      "location": "Denmark",
+      "reference": "DK0012"
+    },
+    {
+      "call": "GB0BDL",
+      "name": "Beachy Head",
+      "location": "England",
+      "reference": "UK0017"
+    },
+    {
+      "call": "GB0FL",
+      "name": "Flamborough Head",
+      "location": "England",
+      "reference": "UK0050"
+    },
+    {
+      "call": "GB0SL",
+      "name": "Souter Lighthouse",
+      "location": "England",
+      "reference": "UK0010"
+    },
+    {
+      "call": "GB2LL",
+      "name": "Lizard Lighthouse",
+      "location": "England",
+      "reference": "UK0070"
+    },
+    {
+      "call": "GB2SL",
+      "name": "St Mary's Lighthouse",
+      "location": "England",
+      "reference": "UK0016"
+    },
+    {
+      "call": "OH1F",
+      "name": "Kylmapihlaja",
+      "location": "Finland",
+      "reference": "FI0005"
+    },
+    {
+      "call": "TM0LH",
+      "name": "Phare de Cordouan",
+      "location": "France",
+      "reference": "FR0003"
+    },
+    {
+      "call": "DF0MF/LS",
+      "name": "Lightship Amrumbank / Deutsche Bucht",
+      "location": "Germany",
+      "reference": "DE0001"
+    },
+    {
+      "call": "DL0BRF",
+      "name": "Lightship Borkumriff",
+      "location": "Germany",
+      "reference": "DE0003"
+    },
+    {
+      "call": "DL0SY",
+      "name": "List Ost (Sylt)",
+      "location": "Germany",
+      "reference": "DE0102"
+    },
+    {
+      "call": "DL0SY",
+      "name": "List West (Sylt)",
+      "location": "Germany",
+      "reference": "DE0103"
+    },
+    {
+      "call": "DL0SY",
+      "name": "Kampen (Sylt)",
+      "location": "Germany",
+      "reference": "DE0104"
+    },
+    {
+      "call": "DL0SY",
+      "name": "Rotes Kliff (Sylt)",
+      "location": "Germany",
+      "reference": "DE0106"
+    },
+    {
+      "call": "EI2LH",
+      "name": "Hook Head",
+      "location": "Ireland",
+      "reference": "IE0003"
+    },
+    {
+      "call": "IR3LH",
+      "name": "Malamocco LH (Venezia's Lido)",
+      "location": "Italy",
+      "reference": "IT0043"
+    },
+    {
+      "call": "9M4LHD",
+      "name": "Tanjung Datu",
+      "location": "Malaysia East",
+      "reference": "MY0022"
+    },
+    {
+      "call": "9M4LHJ",
+      "name": "Segenting, Johor",
+      "location": "Malaysia West",
+      "reference": "MY0008"
+    },
+    {
+      "call": "V55LH",
+      "name": "Diaz Point",
+      "location": "Namibia",
+      "reference": "NA0004"
+    },
+    {
+      "call": "PA/DG1DGT",
+      "name": "Brandaris",
+      "location": "Netherlands",
+      "reference": "NL0039"
+    },
+    {
+      "call": "ZL2LH",
+      "name": "Cape Palliser",
+      "location": "New Zealand",
+      "reference": "NZ0006"
+    },
+    {
+      "call": "LA1K",
+      "name": "Kjeungskjaer",
+      "location": "Norway",
+      "reference": "NO0015"
+    },
+    {
+      "call": "3Z0L",
+      "name": "Hel Lighthouse",
+      "location": "Poland",
+      "reference": "PL0005"
+    },
+    {
+      "call": "CS2SJB",
+      "name": "Sao Juliao Barra",
+      "location": "Portugal",
+      "reference": "PT0006"
+    },
+    {
+      "call": "NP3VI",
+      "name": "Punta Mulas",
+      "location": "Puerto Rico",
+      "reference": "PR0009"
+    },
+    {
+      "call": "GB2GNL",
+      "name": "Girdle Ness",
+      "location": "Scotland",
+      "reference": "UK0022"
+    },
+    {
+      "call": "GB2NL",
+      "name": "Neist Point",
+      "location": "Scotland",
+      "reference": "UK0025"
+    },
+    {
+      "call": "ZS1CT",
+      "name": "Green Point",
+      "location": "South Africa",
+      "reference": "ZA0005"
+    },
+    {
+      "call": "EA5RKB",
+      "name": "Faro de Santa Pola",
+      "location": "Spain",
+      "reference": "ES0012"
+    },
+    {
+      "call": "7S0SFJ",
+      "name": "Lightship Finngrundet",
+      "location": "Sweden",
+      "reference": "SE0013"
+    },
+    {
+      "call": "8S6NAV",
+      "name": "Naven",
+      "location": "Sweden",
+      "reference": "SE0017"
+    },
+    {
+      "call": "8S6VAN",
+      "name": "Vanas Lighthouse",
+      "location": "Sweden",
+      "reference": "SE0027"
+    },
+    {
+      "call": "SB7LH",
+      "name": "Lange Erik",
+      "location": "Sweden",
+      "reference": "SE0011"
+    },
+    {
+      "call": "SK6MA",
+      "name": "Visingo",
+      "location": "Sweden",
+      "reference": "SE0029"
+    },
+    {
+      "call": "SK7RN",
+      "name": "Lange Jan Oland Island",
+      "location": "Sweden",
+      "reference": "SE0052"
+    },
+    {
+      "call": "TC3LH",
+      "name": "Sarpincik Lighthouse",
+      "location": "Turkey",
+      "reference": "TR0006"
+    },
+    {
+      "call": "K4WPB",
+      "name": "Jupiter Inlet Lighthouse",
+      "location": "USA (FL)",
+      "reference": "US0025"
+    },
+    {
+      "call": "KC8WIT",
+      "name": "Marblehead Lighthouse",
+      "location": "USA (OH)",
+      "reference": "US0069"
+    },
+    {
+      "call": "W2GSB",
+      "name": "Fire Island Lighthouse",
+      "location": "USA (NY)",
+      "reference": "US0019"
+    },
+    {
+      "call": "W2PE",
+      "name": "Buffalo Main Lighthouse",
+      "location": "USA (NY)",
+      "reference": "US0006"
+    },
+    {
+      "call": "W3EM",
+      "name": "Turtle Rock Lighthouse",
+      "location": "USA (PA)",
+      "reference": "US0053"
+    },
+    {
+      "call": "W4YMI",
+      "name": "Cape Lookout Lighthouse",
+      "location": "USA (NC)",
+      "reference": "US0049"
+    },
+    {
+      "call": "W7L",
+      "name": "Heceta Head Lighthouse",
+      "location": "USA (OR)",
+      "reference": "US0022"
+    },
+    {
+      "call": "W9CBJ",
+      "name": "Port Clinton Lighthouse",
+      "location": "USA (OH)",
+      "reference": "US0228"
+    },
+    {
+      "call": "W9LY",
+      "name": "Michigan City Lighthouse",
+      "location": "USA (IN)",
+      "reference": "US0079"
+    },
+    {
+      "call": "WX2R",
+      "name": "Tarrytown Lighthouse",
+      "location": "USA (NY)",
+      "reference": "US0034"
+    }
+  ],
+  "certificate": {
+    "kind": "none",
+    "description": "Non-competitive operating weekend celebrating lighthouses and lightships worldwide; no official certificates or prizes."
+  },
+  "openQuestions": [
+    "2027 dates are confirmed on illw.net; 2027 registration just opened (4 early entrants: GB1RP, GB2EL, GB2WL, KP3LH). Supplemented with verified 2026 registrants until the full 2027 list is published."
+  ]
+}

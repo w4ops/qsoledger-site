@@ -1,0 +1,77 @@
+{
+  "format": 2,
+  "kind": "special-event",
+  "id": "jota",
+  "version": 202701,
+  "engineMin": 2,
+  "status": "ready",
+  "name": "Jamboree on the Air (JOTA)",
+  "group": "special-event",
+  "sponsor": {
+    "name": "World Organization of the Scout Movement (WOSM) / ARRL",
+    "url": "https://www.arrl.org/jamboree-on-the-air-jota"
+  },
+  "year": 2027,
+  "source": {
+    "rulesURL": "https://www.arrl.org/jamboree-on-the-air-jota",
+    "rulesRetrieved": "2026-12-10",
+    "rulesEdition": "2026 ARRL / WOSM JOTA guidelines",
+    "datesConfirmed": false,
+    "datesSource": "Projected: always held the third full weekend in October (Friday–Sunday). 2027 dates not yet formally posted."
+  },
+  "periods": [
+    {
+      "start": "2027-10-15T00:00:00Z",
+      "end": "2027-10-18T00:00:00Z"
+    }
+  ],
+  "bands": [
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m",
+    "70cm"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "FM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "FT8",
+      "FT4",
+      "RTTY",
+      "PSK31"
+    ]
+  },
+  "suggestedExchange": [
+    {
+      "id": "name",
+      "label": "Name",
+      "placeholder": "Scout's first name",
+      "adif": "NAME"
+    },
+    {
+      "id": "troop",
+      "label": "Scout Unit",
+      "placeholder": "Troop / Pack / Crew",
+      "adif": "COMMENT"
+    },
+    {
+      "id": "location",
+      "label": "Location",
+      "placeholder": "City, State / Country",
+      "adif": "QTH"
+    }
+  ],
+  "notes": "Non-competitive worldwide Scouting operating weekend. No station list or score; exchange friendly greetings with Scouts on the air.",
+  "openQuestions": [
+    "2027 dates projected from the annual third-full-weekend-in-October rule; confirm once WOSM/ARRL publishes the 2027 announcement."
+  ]
+}

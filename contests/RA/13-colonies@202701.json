@@ -1,0 +1,152 @@
+{
+  "format": 2,
+  "kind": "special-event",
+  "id": "13-colonies",
+  "version": 202701,
+  "engineMin": 2,
+  "status": "ready",
+  "name": "13 Colonies Special Event",
+  "group": "special-event",
+  "sponsor": {
+    "name": "Original 13 Colonies Special Event",
+    "url": "https://13colonies.us/"
+  },
+  "year": 2027,
+  "source": {
+    "rulesURL": "https://13colonies.us/",
+    "rulesRetrieved": "2026-12-10",
+    "rulesEdition": "2026 13 Colonies Special Event rules & station list",
+    "datesConfirmed": false,
+    "datesSource": "Projected from annual schedule (July 1 09:00 EDT / 1300Z through July 7 midnight EDT / July 8 0400Z). 2027 dates not yet posted."
+  },
+  "periods": [
+    {
+      "start": "2027-07-01T13:00:00Z",
+      "end": "2027-07-08T04:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "30m",
+    "20m",
+    "17m",
+    "15m",
+    "12m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "FT8",
+      "FT4",
+      "RTTY",
+      "PSK31"
+    ]
+  },
+  "stations": [
+    {
+      "call": "K2A",
+      "name": "New York",
+      "location": "NY"
+    },
+    {
+      "call": "K2B",
+      "name": "Virginia",
+      "location": "VA"
+    },
+    {
+      "call": "K2C",
+      "name": "Rhode Island",
+      "location": "RI"
+    },
+    {
+      "call": "K2D",
+      "name": "Connecticut",
+      "location": "CT"
+    },
+    {
+      "call": "K2E",
+      "name": "Delaware",
+      "location": "DE"
+    },
+    {
+      "call": "K2F",
+      "name": "Maryland",
+      "location": "MD"
+    },
+    {
+      "call": "K2G",
+      "name": "Georgia",
+      "location": "GA"
+    },
+    {
+      "call": "K2H",
+      "name": "Massachusetts",
+      "location": "MA"
+    },
+    {
+      "call": "K2I",
+      "name": "New Jersey",
+      "location": "NJ"
+    },
+    {
+      "call": "K2J",
+      "name": "North Carolina",
+      "location": "NC"
+    },
+    {
+      "call": "K2K",
+      "name": "New Hampshire",
+      "location": "NH"
+    },
+    {
+      "call": "K2L",
+      "name": "South Carolina",
+      "location": "SC"
+    },
+    {
+      "call": "K2M",
+      "name": "Pennsylvania",
+      "location": "PA"
+    },
+    {
+      "call": "WM3PEN",
+      "name": "Independence Hall (Bonus)",
+      "location": "Philadelphia, PA",
+      "bonus": true
+    },
+    {
+      "call": "GB13COL",
+      "name": "Great Britain (Bonus)",
+      "location": "Durham, England",
+      "bonus": true
+    },
+    {
+      "call": "TM13COL",
+      "name": "France (Bonus)",
+      "location": "France",
+      "bonus": true
+    }
+  ],
+  "certificate": {
+    "kind": "count",
+    "required": 1,
+    "sweep": 13,
+    "includeBonus": false,
+    "description": "Work at least 1 colony station for the participation certificate, or all 13 original colony stations (K2A–K2M) for a Clean Sweep; WM3PEN, GB13COL, and TM13COL are bonus stations."
+  },
+  "openQuestions": [
+    "2027 dates and bonus station roster not yet published on 13colonies.us; using projected July 1–8 schedule and the 2026 13-colony + 3-bonus station list."
+  ]
+}
