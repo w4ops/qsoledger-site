@@ -29,8 +29,11 @@
     "160m",
     "80m",
     "40m",
+    "30m",
     "20m",
+    "17m",
     "15m",
+    "12m",
     "10m",
     "6m",
     "2m"
@@ -137,9 +140,11 @@
     }
   ],
   "certificate": {
-    "kind": "all",
+    "kind": "count",
+    "required": 1,
+    "sweep": 13,
     "includeBonus": false,
-    "description": "Work all 13 original colony stations (K2A–K2M) for a Clean Sweep; WM3PEN, GB13COL, and TM13COL are bonus stations (1+ station earns a participation certificate)."
+    "description": "Work at least 1 colony station for the participation certificate, or all 13 original colony stations (K2A–K2M) for a Clean Sweep; WM3PEN, GB13COL, and TM13COL are bonus stations."
   },
   "openQuestions": [
     "2027 dates and bonus station roster not yet published on 13colonies.us; using projected July 1–8 schedule and the 2026 13-colony + 3-bonus station list."

@@ -5,7 +5,7 @@
       "id": "13-colonies",
       "version": 202701,
       "engineMin": 2,
-      "sha256": "43221c23ba55a7a28847720cc0e720628d87477fdbed2c5085e93804dcee57ee",
+      "sha256": "d4490cafd475095bd831397acb01c5c2f9c55f629b5b9e4762ec4cfb178c87ed",
       "url": "https://qsoledger.com/contests/RA/13-colonies@202701.json",
       "kind": "special-event",
       "status": "ready",
@@ -331,7 +331,7 @@
       "id": "illw",
       "version": 202701,
       "engineMin": 2,
-      "sha256": "646cfe3a9121d6cdf180cbd8808b33f2de50b372cfe2bbecf6108c2ceab77590",
+      "sha256": "e6cc19db9dee911e9ea26e5bc239b5383b90f29a1a8f9f4c517b9eb74985c06a",
       "url": "https://qsoledger.com/contests/RA/illw@202701.json",
       "kind": "special-event",
       "status": "ready",
@@ -341,7 +341,7 @@
       "sponsor": "ILLW Organisers",
       "periods": [
         {
-          "start": "2027-08-21T00:00:00Z",
+          "start": "2027-08-21T00:01:00Z",
           "end": "2027-08-23T00:00:00Z"
         }
       ],
@@ -717,7 +717,7 @@
       "id": "route-66-ota",
       "version": 202701,
       "engineMin": 2,
-      "sha256": "b7a4962d87c64e68148124311e311eea3c6c2873e41ade69dd404f15bd8e6cda",
+      "sha256": "0b28917ea46e19d79f913350db5364466235a2b45745041b09af3b176acb7bef",
       "url": "https://qsoledger.com/contests/RA/route-66-ota@202701.json",
       "kind": "special-event",
       "status": "ready",
@@ -727,7 +727,7 @@
       "sponsor": "Citrus Belt Amateur Radio Club (W6JBT)",
       "periods": [
         {
-          "start": "2027-09-11T00:00:00Z",
+          "start": "2027-09-11T00:01:00Z",
           "end": "2027-09-20T00:00:00Z"
         }
       ],
