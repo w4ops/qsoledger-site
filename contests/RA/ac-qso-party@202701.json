@@ -1,0 +1,1062 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "ac-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Atlantic Canada QSO Party",
+  "sponsor": {
+    "name": "Atlantic Canada QSO Party committee",
+    "url": "https://www.acqp.ca/"
+  },
+  "year": 2027,
+  "adifContestID": "AC-QSO-PARTY",
+  "cabrilloContest": "AC-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://www.acqp.ca/rules/",
+    "rulesRetrieved": "2026-12-07",
+    "rulesEdition": "Rules V26.0.1 (last updated 2026-05-01); county/division list from the Resources page",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor rules page: June 6, 2027, 1400Z Sunday until 0100Z Monday.",
+    "discoveryURL": "https://www.contestcalendar.com/contestdetails.php?ref=773"
+  },
+  "periods": [
+    {
+      "start": "2027-06-06T14:00:00Z",
+      "end": "2027-06-07T01:00:00Z"
+    }
+  ],
+  "bands": [
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multi operator",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "multi-club",
+        "label": "Multi-club (Atlantic Canada)",
+        "cabrillo": "MULTI-OP",
+        "variants": [
+          "in-state"
+        ]
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile (Atlantic Canada)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "portable",
+        "label": "Portable (Atlantic Canada)",
+        "cabrillo": "PORTABLE",
+        "variants": [
+          "in-state"
+        ]
+      }
+    ],
+    "mode": [
+      {
+        "id": "mixed",
+        "label": "Mixed",
+        "cabrillo": "MIXED"
+      },
+      {
+        "id": "ph",
+        "label": "SSB only",
+        "cabrillo": "SSB"
+      },
+      {
+        "id": "cw",
+        "label": "CW only",
+        "cabrillo": "CW"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "ac-counties",
+      "title": "Atlantic Canada counties and Newfoundland/Labrador divisions (ACQP five-letter codes)",
+      "entries": [
+        {
+          "code": "NLASJ",
+          "name": "Division: Avalon Peninsula-St. John's, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLBMT",
+          "name": "Division: Burin Peninsula-Marystown, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLSCB",
+          "name": "Division: South Coast-Channel-Port aux Basques, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLSGS",
+          "name": "Division: St. George's - Stephenville, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLHCB",
+          "name": "Division: Humber District-Corner Brook, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLGFW",
+          "name": "Division: Central Newfoundland-Grand Falls-Windsor, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLBTC",
+          "name": "Division: Bonavista / Trinity-Clarenville, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLNDL",
+          "name": "Division: Notre Dame Bay-Lewisporte, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLNSA",
+          "name": "Division: Northern Peninsula-St. Anthony, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLLGB",
+          "name": "Division: Labrador - Happy Valley-Goose Bay, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "NLLNN",
+          "name": "Division: Nunatsiavut-Nain, Newfoundland and Labrador",
+          "area": "NL",
+          "country": "CA"
+        },
+        {
+          "code": "PEKGS",
+          "name": "Kings County, Prince Edward Island",
+          "area": "PE",
+          "country": "CA"
+        },
+        {
+          "code": "PEQNS",
+          "name": "Queens County, Prince Edward Island",
+          "area": "PE",
+          "country": "CA"
+        },
+        {
+          "code": "PEPRN",
+          "name": "Prince County, Prince Edward Island",
+          "area": "PE",
+          "country": "CA"
+        },
+        {
+          "code": "NBALB",
+          "name": "Albert County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBCAR",
+          "name": "Carleton County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBCHA",
+          "name": "Charlotte County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBGLO",
+          "name": "Gloucester County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBKEN",
+          "name": "Kent County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBKGS",
+          "name": "Kings County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBMAD",
+          "name": "Madawaska County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBNOR",
+          "name": "Northumberland County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBQNS",
+          "name": "Queens County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBRES",
+          "name": "Restigouche County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBSJC",
+          "name": "Saint John County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBSUN",
+          "name": "Sunbury County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBVIC",
+          "name": "Victoria County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBWES",
+          "name": "Westmorland County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NBYOR",
+          "name": "York County, New Brunswick",
+          "area": "NB",
+          "country": "CA"
+        },
+        {
+          "code": "NSANP",
+          "name": "Annapolis County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSATG",
+          "name": "Antigonish County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSCBR",
+          "name": "Cape Breton County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSCOL",
+          "name": "Colchester County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSCMB",
+          "name": "Cumberland County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSDIG",
+          "name": "Digby County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSGUY",
+          "name": "Guysborough County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSHRM",
+          "name": "Halifax County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSHNT",
+          "name": "Hants County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSINV",
+          "name": "Inverness County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSKGS",
+          "name": "Kings County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSLUN",
+          "name": "Lunenburg County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSPIC",
+          "name": "Pictou County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSQNS",
+          "name": "Queens County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSRIC",
+          "name": "Richmond County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSSHL",
+          "name": "Shelburne County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSVIC",
+          "name": "Victoria County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        },
+        {
+          "code": "NSYAR",
+          "name": "Yarmouth County, Nova Scotia",
+          "area": "NS",
+          "country": "CA"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Atlantic Canada",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "ac-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County/Div",
+            "kind": "domain",
+            "domains": [
+              "ac-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "ac-counties",
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH",
+            "CW"
+          ],
+          "points": 1
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories (13)",
+          "field": "rcvd.loc",
+          "domains": [
+            "ac-counties",
+            "ca-provinces"
+          ],
+          "per": "band-modeGroup",
+          "aliases": {
+            "NLASJ": "NL",
+            "NLBMT": "NL",
+            "NLSCB": "NL",
+            "NLSGS": "NL",
+            "NLHCB": "NL",
+            "NLGFW": "NL",
+            "NLBTC": "NL",
+            "NLNDL": "NL",
+            "NLNSA": "NL",
+            "NLLGB": "NL",
+            "NLLNN": "NL",
+            "PEKGS": "PE",
+            "PEQNS": "PE",
+            "PEPRN": "PE",
+            "NBALB": "NB",
+            "NBCAR": "NB",
+            "NBCHA": "NB",
+            "NBGLO": "NB",
+            "NBKEN": "NB",
+            "NBKGS": "NB",
+            "NBMAD": "NB",
+            "NBNOR": "NB",
+            "NBQNS": "NB",
+            "NBRES": "NB",
+            "NBSJC": "NB",
+            "NBSUN": "NB",
+            "NBVIC": "NB",
+            "NBWES": "NB",
+            "NBYOR": "NB",
+            "NSANP": "NS",
+            "NSATG": "NS",
+            "NSCBR": "NS",
+            "NSCOL": "NS",
+            "NSCMB": "NS",
+            "NSDIG": "NS",
+            "NSGUY": "NS",
+            "NSHRM": "NS",
+            "NSHNT": "NS",
+            "NSINV": "NS",
+            "NSKGS": "NS",
+            "NSLUN": "NS",
+            "NSPIC": "NS",
+            "NSQNS": "NS",
+            "NSRIC": "NS",
+            "NSSHL": "NS",
+            "NSVIC": "NS",
+            "NSYAR": "NS"
+          }
+        },
+        {
+          "id": "states",
+          "label": "US states (50)",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "band-modeGroup",
+          "aliases": {
+            "DC": "MD"
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "county-line",
+          "label": "County/division line: one QSO per county/division",
+          "kind": "ruleModule",
+          "ruleModule": "county-line-multi-log",
+          "params": {
+            "maxLocations": 4
+          }
+        },
+        {
+          "id": "bonus-stations",
+          "label": "Bonus stations: 5 points each, once per band and mode",
+          "kind": "qsoWith",
+          "calls": [
+            "VE1RAC",
+            "VE9RAC",
+            "VO1RAC",
+            "VO2RAC",
+            "VY2RAC",
+            "VE0CNM",
+            "VE0MMA",
+            "VA1ACQ",
+            "VE9ACQ",
+            "VO1ACQ"
+          ],
+          "points": 5,
+          "maxCount": 100,
+          "per": [
+            "band",
+            "modeGroup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Atlantic Canada",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "ac-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "ac-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County/Div",
+            "kind": "domain",
+            "domains": [
+              "ac-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH",
+            "CW"
+          ],
+          "points": 1
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Atlantic counties/divisions (47)",
+          "field": "rcvd.loc",
+          "domains": [
+            "ac-counties"
+          ],
+          "per": "band-modeGroup"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "bonus-stations",
+          "label": "Bonus stations: 5 points each, once per band and mode",
+          "kind": "qsoWith",
+          "calls": [
+            "VE1RAC",
+            "VE9RAC",
+            "VO1RAC",
+            "VO2RAC",
+            "VY2RAC",
+            "VE0CNM",
+            "VE0MMA",
+            "VA1ACQ",
+            "VE9ACQ",
+            "VO1ACQ"
+          ],
+          "points": 5,
+          "maxCount": 100,
+          "per": [
+            "band",
+            "modeGroup"
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band-modeGroup",
+      "domain": "ac-counties"
+    }
+  },
+  "ruleModules": [
+    "county-line-multi-log"
+  ],
+  "openQuestions": [
+    "No separate 2027 edition: scoring follows rules V26.0.1 (2026-05-01); the 2027 date is confirmed on the sponsor rules page.",
+    "Multi-province domain: 47 five-letter province+county/division codes across NL, PE, NB and NS.",
+    "Multipliers count per band and mode: the rules give a provincial mult 'on each band and mode' and FAQ 6 says out-of-region stations get 'a mult by band and mode' for each county/division; the '/band' maxima are read per mode.",
+    "In-region stations count their own and other Atlantic provinces from the 5-letter codes; DC counts as MD; DX gives QSO points but no multiplier.",
+    "Bonus stations score 5 points once per band and mode each (10 calls x 5 bands x 2 modes = 100 max); the list is from FAQ AC1 (VE0CNM; the rules page misprints it VEOCNM). Bonus station activity is not guaranteed.",
+    "Mobile/portable county-line QSOs need a separate full QSO per county/division (county-line-multi-log)."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  }
+}

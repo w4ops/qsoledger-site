@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Copy the ready contest definitions from w4ops/mac-logger v2/main into contests/RA/.
+"""Copy the ready contest definitions from w4ops/qsoledger v2/main into contests/RA/.
 
-  python3 .github/scripts/import_definitions.py /path/to/mac-logger [--hold ID ...] [--branch NAME]
+  python3 .github/scripts/import_definitions.py /path/to/qsoledger [--hold ID ...] [--branch NAME]
 
 Fetches v2/main (or the --branch given, e.g. a definitions PR not yet merged) in that checkout (its working tree is not touched or read), takes
 LoggerCore/Sources/ContestEngine/Definitions/ from it, and:
@@ -15,7 +15,7 @@ LoggerCore/Sources/ContestEngine/Definitions/ from it, and:
   4. rebuilds index.json (definitions.py build).
 While contests/RA/locked says "false" (until the first TestFlight build), a changed contest is
 rewritten in place at the same version. Once locked, a published <id>@<version>.json is never
-rewritten: bump its version in mac-logger. With --branch, only the definitions come from that branch;
+rewritten: bump its version in qsoledger. With --branch, only the definitions come from that branch;
 validate.py, schema/ and rule-modules.json always come from v2/main, so importing an unmerged branch never runs
 its code (merge validator changes first). `--hold ID` keeps a ready contest out (e.g. while a fix is pending). Needs `jsonschema` (python3 -m pip install --user jsonschema). Signing happens on
 main after merge (sign-definitions.yml).
@@ -139,7 +139,7 @@ def main(argv):
         tmp = Path(tmp)
         commit, src = extract(repo, tmp / "src", branch)
         tools = src if (branch == BRANCH or tools_from_branch) else extract(repo, tmp / "tools", BRANCH)[1]
-        print(f"mac-logger {branch} at {commit}")
+        print(f"qsoledger {branch} at {commit}")
         contests = {p.stem: load(p) for p in sorted((src / "contests").glob("*.json"))}
         se_dir = src / "special-events"
         special_events = {p.stem: load(p) for p in sorted(se_dir.glob("*.json"))} if se_dir.exists() else {}
@@ -191,7 +191,7 @@ def main(argv):
                     unchanged.append(name)
                     continue
                 if locked:
-                    fail(f"{name} is already published with different content and the feed is locked; bump \"version\" for {i} in mac-logger")
+                    fail(f"{name} is already published with different content and the feed is locked; bump \"version\" for {i} in qsoledger")
                 path.write_bytes(data)
                 rewritten.append(name)
             else:

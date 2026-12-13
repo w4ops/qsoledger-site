@@ -1,0 +1,689 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "naqp-ssb",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "North American QSO Party SSB (January)",
+  "sponsor": {
+    "name": "National Contest Journal (NCJ)",
+    "url": "https://ncjweb.com/naqp/"
+  },
+  "year": 2027,
+  "adifContestID": "NAQP-SSB",
+  "cabrilloContest": "NAQP-SSB",
+  "source": {
+    "rulesURL": "https://ncjweb.com/NAQP-Rules.pdf",
+    "rulesRetrieved": "2026-12-07",
+    "rulesEdition": "Rules: 2026 North American QSO Party (CW/SSB/RTTY), NCJ October/November 2025",
+    "datesConfirmed": false,
+    "rulesProjected": true,
+    "datesSource": "Projected from the standing rule: third full weekend of January, 1800Z Saturday to 0559Z Sunday. The 2027 rules are not yet published.",
+    "discoveryURL": "https://ncjweb.com/naqp/"
+  },
+  "periods": [
+    {
+      "start": "2027-01-16T18:00:00Z",
+      "end": "2027-01-17T06:00:00Z"
+    }
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB"
+    ]
+  },
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multioperator two-transmitter",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "assisted": [
+      {
+        "id": "non-assisted",
+        "cabrillo": "NON-ASSISTED"
+      },
+      {
+        "id": "assisted",
+        "cabrillo": "ASSISTED"
+      }
+    ],
+    "transmitter": [
+      {
+        "id": "one",
+        "cabrillo": "ONE"
+      },
+      {
+        "id": "two",
+        "cabrillo": "TWO"
+      }
+    ],
+    "power": [
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "operatingLimits": [
+    {
+      "categories": [
+        "single-op"
+      ],
+      "maxHours": 10,
+      "minOffMinutes": 30,
+      "notes": "Single operators (assisted or not) 10 of the 12 hours; off times of at least 30 minutes (31 minutes between QSO times)."
+    },
+    {
+      "categories": [
+        "two"
+      ],
+      "minBandDwellMinutes": 10
+    }
+  ],
+  "exchange": {
+    "sent": [
+      {
+        "id": "name",
+        "label": "Name",
+        "kind": "text",
+        "required": true,
+        "adif": "MY_NAME",
+        "cabrilloWidth": 10
+      },
+      {
+        "id": "loc",
+        "label": "Location",
+        "kind": "domain",
+        "domains": [
+          "us-states",
+          "ca-provinces",
+          "@dxcc-prefix",
+          "=DX"
+        ],
+        "required": true,
+        "adif": "STX_STRING",
+        "cabrilloWidth": 3
+      }
+    ],
+    "received": [
+      {
+        "id": "name",
+        "label": "Name",
+        "kind": "text",
+        "required": true,
+        "adif": "NAME",
+        "cabrilloWidth": 10
+      },
+      {
+        "id": "loc",
+        "label": "Location",
+        "kind": "domain",
+        "domains": [
+          "us-states",
+          "ca-provinces",
+          "@dxcc-prefix",
+          "=DX"
+        ],
+        "required": true,
+        "adif": "SRX_STRING",
+        "cabrilloWidth": 3
+      }
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band"
+    ],
+    "locationSensitive": false
+  },
+  "qsoCountsWhen": {
+    "anyOf": [
+      {
+        "derived": "my.continent",
+        "in": [
+          "=NA"
+        ]
+      },
+      {
+        "derived": "my.dxcc",
+        "in": [
+          "=KH6"
+        ]
+      },
+      {
+        "derived": "their.continent",
+        "in": [
+          "=NA"
+        ]
+      },
+      {
+        "derived": "their.dxcc",
+        "in": [
+          "=KH6"
+        ]
+      }
+    ]
+  },
+  "points": [
+    {
+      "points": 1
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "na-mults",
+      "label": "States, DC, provinces and NA entities",
+      "field": "rcvd.loc",
+      "domains": [
+        "us-states",
+        "ca-provinces",
+        "@dxcc-prefix"
+      ],
+      "per": "band",
+      "countsWhen": {
+        "allOf": [
+          {
+            "anyOf": [
+              {
+                "derived": "their.continent",
+                "in": [
+                  "=NA"
+                ]
+              },
+              {
+                "derived": "their.dxcc",
+                "in": [
+                  "=KH6"
+                ]
+              }
+            ]
+          },
+          {
+            "not": {
+              "callSuffix": [
+                "MM",
+                "AM"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "bonuses": [],
+  "score": {
+    "formula": "qsoPoints * multipliers"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.name:10} {sent.loc:3} {call:13} {rcvd.name:10} {rcvd.loc:3}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH"
+    }
+  },
+  "group": "naqp",
+  "family": "naqp",
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.name",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "domain": "us-states",
+      "columns": 10,
+      "per": "band",
+      "label": "States x bands"
+    },
+    "extraWorkedGrids": [
+      {
+        "field": "rcvd.loc",
+        "domain": "ca-provinces",
+        "columns": 7,
+        "per": "band",
+        "label": "Provinces x bands"
+      }
+    ]
+  },
+  "messages": {
+    "cutNumbers": {
+      "0": "T",
+      "9": "N"
+    },
+    "run": [
+      {
+        "key": "F1",
+        "label": "CQ",
+        "voice": {
+          "slot": "cq",
+          "live": "none",
+          "radioMemory": 1
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "voice": {
+          "slot": "exchange",
+          "live": "before",
+          "radioMemory": 2,
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "voice": {
+          "slot": "tu",
+          "live": "none",
+          "radioMemory": 3
+        }
+      },
+      {
+        "key": "F4",
+        "label": "My call",
+        "voice": {
+          "slot": "my-call",
+          "live": "none",
+          "radioMemory": 4
+        }
+      },
+      {
+        "key": "F5",
+        "label": "His call",
+        "voice": {
+          "slot": "his-call",
+          "live": "only",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "voice": {
+          "slot": "repeat",
+          "live": "none",
+          "radioMemory": 5
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      }
+    ],
+    "sp": [
+      {
+        "key": "F1",
+        "label": "My call",
+        "voice": {
+          "slot": "my-call",
+          "live": "none",
+          "radioMemory": 4
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "voice": {
+          "slot": "exchange",
+          "live": "none",
+          "radioMemory": 2
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "voice": {
+          "slot": "repeat",
+          "live": "none",
+          "radioMemory": 5
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "all",
+      "label": "All stations"
+    }
+  ],
+  "ruleModules": [],
+  "openQuestions": [
+    "The 2027 rules are not published yet (checked 2026-12-07); exchange, QSO points, multipliers and score were verified against the 2026 rules. Re-read when the 2027 rules appear.",
+    "Non-North American stations send their name only; they log DX in the location field. Hawaii counts as North America (rule 3), handled by the KH6 clause in qsoCountsWhen and the multiplier countsWhen.",
+    "Other North American DXCC entities send their DXCC prefix as location; '@dxcc-prefix' accepts it, and countsWhen keeps only North American ones as multipliers.",
+    "Each entrant keeps one name for the whole contest; the engine should lock sent.name after the first QSO.",
+    "Over 100 W entries are check logs; there is no high-power category.",
+    "Multi-two 10-minute band rule is in operatingLimits (minBandDwellMinutes); QSOs made too early on another band do not count for the entrant.",
+    "Busted calls and NIL cost one QSO point each in log checking; not modelled."
+  ],
+  "domains": [
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ]
+}

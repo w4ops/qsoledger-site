@@ -1,0 +1,1186 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "tn-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Tennessee QSO Party",
+  "sponsor": {
+    "name": "Tennessee Contest Group",
+    "url": "https://tnqp.org/"
+  },
+  "year": 2027,
+  "adifContestID": "TN-QSO-PARTY",
+  "cabrilloContest": "TN-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://tnqp.org/wp-content/uploads/2026/08/Tennessee-QSO-Party-2026-Rules.pdf",
+    "rulesRetrieved": "2026-12-07",
+    "rulesEdition": "Tennessee QSO Party 2026 Rules",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor home page: 'September 5, 2027'. Hours follow the 2026 rules (1700Z Sunday - 0300Z Monday).",
+    "discoveryURL": "https://www.contestcalendar.com/stateparties.php"
+  },
+  "periods": [
+    {
+      "start": "2027-09-05T17:00:00Z",
+      "end": "2027-09-06T03:00:00Z"
+    }
+  ],
+  "bands": [
+    "2190m",
+    "630m",
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m",
+    "1.25m",
+    "70cm",
+    "33cm",
+    "23cm",
+    "13cm",
+    "9cm",
+    "6cm",
+    "3cm",
+    "1.25cm",
+    "6mm",
+    "4mm",
+    "2.5mm",
+    "2mm",
+    "1mm"
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "RTTY",
+      "PSK31",
+      "PSK63",
+      "OLIVIA",
+      "JS8",
+      "MFSK",
+      "CONTESTI",
+      "HELL",
+      "SSTV",
+      "PKT",
+      "FT8",
+      "FT4",
+      "FT2",
+      "FST4",
+      "JT4",
+      "JT9",
+      "JT65",
+      "Q65",
+      "MSK144",
+      "ATV"
+    ]
+  },
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multi operator",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed (incl. single-location portable)",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile (Tennessee)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "rover",
+        "label": "Rover (Tennessee)",
+        "cabrillo": "ROVER",
+        "variants": [
+          "in-state"
+        ]
+      }
+    ],
+    "mode": [
+      {
+        "id": "mixed",
+        "label": "Mixed",
+        "cabrillo": "MIXED"
+      },
+      {
+        "id": "cw",
+        "label": "CW",
+        "cabrillo": "CW"
+      },
+      {
+        "id": "ssb",
+        "label": "SSB",
+        "cabrillo": "SSB"
+      },
+      {
+        "id": "digital",
+        "label": "Digital",
+        "cabrillo": "DIGI"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "tn-counties",
+      "title": "Tennessee counties (sponsor four-letter abbreviations)",
+      "entries": [
+        {
+          "code": "ANDE",
+          "name": "Anderson"
+        },
+        {
+          "code": "BEDF",
+          "name": "Bedford"
+        },
+        {
+          "code": "BENT",
+          "name": "Benton"
+        },
+        {
+          "code": "BLED",
+          "name": "Bledsoe"
+        },
+        {
+          "code": "BLOU",
+          "name": "Blount"
+        },
+        {
+          "code": "BRAD",
+          "name": "Bradley"
+        },
+        {
+          "code": "CAMP",
+          "name": "Campbell"
+        },
+        {
+          "code": "CANN",
+          "name": "Cannon"
+        },
+        {
+          "code": "CARR",
+          "name": "Carroll"
+        },
+        {
+          "code": "CART",
+          "name": "Carter"
+        },
+        {
+          "code": "CHEA",
+          "name": "Cheatham"
+        },
+        {
+          "code": "CHES",
+          "name": "Chester"
+        },
+        {
+          "code": "CLAI",
+          "name": "Claiborne"
+        },
+        {
+          "code": "CLAY",
+          "name": "Clay"
+        },
+        {
+          "code": "COCK",
+          "name": "Cocke"
+        },
+        {
+          "code": "COFF",
+          "name": "Coffee"
+        },
+        {
+          "code": "CROC",
+          "name": "Crockett"
+        },
+        {
+          "code": "CUMB",
+          "name": "Cumberland"
+        },
+        {
+          "code": "DAVI",
+          "name": "Davidson"
+        },
+        {
+          "code": "DEKA",
+          "name": "DeKalb"
+        },
+        {
+          "code": "DECA",
+          "name": "Decatur"
+        },
+        {
+          "code": "DICK",
+          "name": "Dickson"
+        },
+        {
+          "code": "DYER",
+          "name": "Dyer"
+        },
+        {
+          "code": "FAYE",
+          "name": "Fayette"
+        },
+        {
+          "code": "FENT",
+          "name": "Fentress"
+        },
+        {
+          "code": "FRAN",
+          "name": "Franklin"
+        },
+        {
+          "code": "GIBS",
+          "name": "Gibson"
+        },
+        {
+          "code": "GILE",
+          "name": "Giles"
+        },
+        {
+          "code": "GRAI",
+          "name": "Grainger"
+        },
+        {
+          "code": "GREE",
+          "name": "Greene"
+        },
+        {
+          "code": "GRUN",
+          "name": "Grundy"
+        },
+        {
+          "code": "HAMB",
+          "name": "Hamblen"
+        },
+        {
+          "code": "HAMI",
+          "name": "Hamilton"
+        },
+        {
+          "code": "HANC",
+          "name": "Hancock"
+        },
+        {
+          "code": "HARD",
+          "name": "Hardeman"
+        },
+        {
+          "code": "HARN",
+          "name": "Hardin"
+        },
+        {
+          "code": "HAWK",
+          "name": "Hawkins"
+        },
+        {
+          "code": "HAYW",
+          "name": "Haywood"
+        },
+        {
+          "code": "HEND",
+          "name": "Henderson"
+        },
+        {
+          "code": "HENR",
+          "name": "Henry"
+        },
+        {
+          "code": "HICK",
+          "name": "Hickman"
+        },
+        {
+          "code": "HOUS",
+          "name": "Houston"
+        },
+        {
+          "code": "HUMP",
+          "name": "Humphreys"
+        },
+        {
+          "code": "JACK",
+          "name": "Jackson"
+        },
+        {
+          "code": "JEFF",
+          "name": "Jefferson"
+        },
+        {
+          "code": "JOHN",
+          "name": "Johnson"
+        },
+        {
+          "code": "KNOX",
+          "name": "Knox"
+        },
+        {
+          "code": "LAKE",
+          "name": "Lake"
+        },
+        {
+          "code": "LAUD",
+          "name": "Lauderdale"
+        },
+        {
+          "code": "LAWR",
+          "name": "Lawrence"
+        },
+        {
+          "code": "LEWI",
+          "name": "Lewis"
+        },
+        {
+          "code": "LINC",
+          "name": "Lincoln"
+        },
+        {
+          "code": "LOUD",
+          "name": "Loudon"
+        },
+        {
+          "code": "MACO",
+          "name": "Macon"
+        },
+        {
+          "code": "MADI",
+          "name": "Madison"
+        },
+        {
+          "code": "MARI",
+          "name": "Marion"
+        },
+        {
+          "code": "MARS",
+          "name": "Marshall"
+        },
+        {
+          "code": "MAUR",
+          "name": "Maury"
+        },
+        {
+          "code": "MEIG",
+          "name": "Meigs"
+        },
+        {
+          "code": "MCMI",
+          "name": "Minn"
+        },
+        {
+          "code": "MONR",
+          "name": "Monroe"
+        },
+        {
+          "code": "MONT",
+          "name": "Montgomery"
+        },
+        {
+          "code": "MOOR",
+          "name": "Moore"
+        },
+        {
+          "code": "MORG",
+          "name": "Morgan"
+        },
+        {
+          "code": "MCNA",
+          "name": "Nairy"
+        },
+        {
+          "code": "OBIO",
+          "name": "Obion"
+        },
+        {
+          "code": "OVER",
+          "name": "Overton"
+        },
+        {
+          "code": "PERR",
+          "name": "Perry"
+        },
+        {
+          "code": "PICK",
+          "name": "Pickett"
+        },
+        {
+          "code": "POLK",
+          "name": "Polk"
+        },
+        {
+          "code": "PUTN",
+          "name": "Putnam"
+        },
+        {
+          "code": "RHEA",
+          "name": "Rhea"
+        },
+        {
+          "code": "ROAN",
+          "name": "Roane"
+        },
+        {
+          "code": "ROBE",
+          "name": "Robertson"
+        },
+        {
+          "code": "RUTH",
+          "name": "Rutherford"
+        },
+        {
+          "code": "SCOT",
+          "name": "Scott"
+        },
+        {
+          "code": "SEQU",
+          "name": "Sequatchie"
+        },
+        {
+          "code": "SEVI",
+          "name": "Sevier"
+        },
+        {
+          "code": "SHEL",
+          "name": "Shelby"
+        },
+        {
+          "code": "SMIT",
+          "name": "Smith"
+        },
+        {
+          "code": "STEW",
+          "name": "Stewart"
+        },
+        {
+          "code": "SULL",
+          "name": "Sullivan"
+        },
+        {
+          "code": "SUMN",
+          "name": "Sumner"
+        },
+        {
+          "code": "TIPT",
+          "name": "Tipton"
+        },
+        {
+          "code": "TROU",
+          "name": "Trousdale"
+        },
+        {
+          "code": "UNIC",
+          "name": "Unicoi"
+        },
+        {
+          "code": "UNIO",
+          "name": "Union"
+        },
+        {
+          "code": "VANB",
+          "name": "Van Buren"
+        },
+        {
+          "code": "WARR",
+          "name": "Warren"
+        },
+        {
+          "code": "WASH",
+          "name": "Washington"
+        },
+        {
+          "code": "WAYN",
+          "name": "Wayne"
+        },
+        {
+          "code": "WEAK",
+          "name": "Weakley"
+        },
+        {
+          "code": "WHIT",
+          "name": "White"
+        },
+        {
+          "code": "WILL",
+          "name": "Williamson"
+        },
+        {
+          "code": "WILS",
+          "name": "Wilson"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Tennessee",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "tn-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "tn-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "tn-counties",
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH",
+            "CW",
+            "DG"
+          ],
+          "points": 3
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Tennessee counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "tn-counties"
+          ],
+          "per": "band"
+        },
+        {
+          "id": "states",
+          "label": "US states other than Tennessee (DC counts as MD)",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "band",
+          "exclude": [
+            "TN"
+          ],
+          "aliases": {
+            "DC": "MD"
+          }
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "band"
+        },
+        {
+          "id": "dxcc",
+          "label": "DXCC entities",
+          "derive": "dxcc",
+          "domains": [
+            "@dxcc-entity"
+          ],
+          "per": "band",
+          "excludeEntities": [
+            "United States",
+            "Canada",
+            "Alaska",
+            "Hawaii"
+          ]
+        },
+        {
+          "id": "own-county",
+          "label": "Own county after 10 QSOs (mobile/rover)",
+          "field": "sent.loc",
+          "domains": [
+            "tn-counties"
+          ],
+          "per": "once",
+          "ruleModule": "activated-county-multiplier",
+          "params": {
+            "minQSOs": 10
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "k4tcg",
+          "label": "Worked K4TCG (100 per band/mode)",
+          "kind": "qsoWith",
+          "calls": [
+            "K4TCG"
+          ],
+          "points": 100,
+          "maxCount": 72,
+          "per": [
+            "band",
+            "modeGroup"
+          ]
+        },
+        {
+          "id": "county-activation",
+          "label": "Mobile/rover: 500 points per county with 10+ QSOs",
+          "kind": "ruleModule",
+          "ruleModule": "location-activation-bonus",
+          "params": {
+            "points": 500,
+            "minQSOs": 10,
+            "minDistinctStations": 1
+          }
+        },
+        {
+          "id": "county-line",
+          "label": "County line: one QSO per county",
+          "kind": "ruleModule",
+          "ruleModule": "county-line-multi-log",
+          "params": {
+            "maxLocations": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Tennessee",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "tn-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "tn-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "tn-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH",
+            "CW",
+            "DG"
+          ],
+          "points": 3
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Tennessee counties (per band)",
+          "field": "rcvd.loc",
+          "domains": [
+            "tn-counties"
+          ],
+          "per": "band"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "k4tcg",
+          "label": "Worked K4TCG (100 per band/mode)",
+          "kind": "qsoWith",
+          "calls": [
+            "K4TCG"
+          ],
+          "points": 100,
+          "maxCount": 72,
+          "per": [
+            "band",
+            "modeGroup"
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band"
+    }
+  },
+  "ruleModules": [
+    "activated-county-multiplier",
+    "location-activation-bonus",
+    "county-line-multi-log"
+  ],
+  "openQuestions": [
+    "Follows the 2026 rules; 2027 rules are not yet published. Date from the sponsor home page (September 5, 2027); hours 1700Z-0300Z as in 2026. Recheck when the 2027 rules are out.",
+    "Bands: all amateur bands except 60, 30, 17 and 12 m, i.e. 2200 m (ADIF 2190m), 630 m and every band from 160 m to 1 mm except 560 m, 8 m and 5 m (no US amateur allocation). Multipliers accumulate per band.",
+    "Every QSO is 3 points. Phone, CW and digital are separate modes; all voice modes are one mode and all non-CW digital modes (incl. FT8, per the rules' example) are one mode.",
+    "Tennessee stations: TN counties, 49 states (TN excluded, DC counts as MD), 13 provinces/territories and DXCC entities other than USA, Canada, Alaska and Hawaii, all per band. Outside stations: TN counties per band and only QSOs with TN stations.",
+    "Mobile/rover own-county multiplier: once per county with 10+ QSOs, only if that county was not otherwise earned as a multiplier on any band (activated-county-multiplier does exactly this when the scopes differ).",
+    "Mobile/rover bonus: 500 points per TN county with 10+ QSOs. K4TCG: 100 points once per band and mode (per band-modeGroup, so a rover re-working K4TCG from another county earns no second bonus); maxCount 72 = 24 bands x 3 modes.",
+    "County-line operation is for mobiles/rovers only, two counties at a time (MARAC rules), one log line per county (maxLocations 2); the engine does not stop fixed stations from logging a compound county.",
+    "DX stations send their DXCC entity; logged as a DXCC prefix with the entity derived from the call sign. Alaska and Hawaii count as states only."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  }
+}
