@@ -1,0 +1,1056 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "in-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Indiana QSO Party",
+  "sponsor": {
+    "name": "Hoosier DX and Contest Club (HDXCC)",
+    "url": "http://www.hdxcc.org/inqp/"
+  },
+  "year": 2027,
+  "adifContestID": "IN-QSO-PARTY",
+  "cabrilloContest": "IN-QSO-PARTY",
+  "source": {
+    "rulesRetrieved": "2026-12-07",
+    "rulesURL": "http://www.hdxcc.org/inqp/rules.html",
+    "rulesEdition": "2026 rules (2-point QSOs, rule change for 2026)",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor home page lists the 2027 INQP as May 1-2, 2027; times from the 2026 rules (1500Z Saturday to 0259Z Sunday). WA7BNM projects 1600Z-0400Z instead.",
+    "discoveryURL": "https://www.contestcalendar.com/contestdetails.php?ref=8"
+  },
+  "periods": [
+    {
+      "start": "2027-05-01T15:00:00Z",
+      "end": "2027-05-02T03:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-single",
+        "label": "Multi-op single transmitter",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "multi-multi",
+        "label": "Multi-op multi transmitter",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile",
+        "cabrillo": "MOBILE"
+      },
+      {
+        "id": "portable",
+        "label": "Portable (one county)",
+        "cabrillo": "PORTABLE"
+      },
+      {
+        "id": "portable-county-line",
+        "label": "Portable (county line)",
+        "cabrillo": "PORTABLE"
+      },
+      {
+        "id": "rover",
+        "label": "Rover",
+        "cabrillo": "ROVER"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "in-counties",
+      "title": "Indiana counties (sponsor five-letter INQP exchange)",
+      "entries": [
+        {
+          "code": "INADA",
+          "name": "Adams"
+        },
+        {
+          "code": "INALL",
+          "name": "Allen"
+        },
+        {
+          "code": "INBAR",
+          "name": "Bartholomew"
+        },
+        {
+          "code": "INBEN",
+          "name": "Benton"
+        },
+        {
+          "code": "INBLA",
+          "name": "Blackford"
+        },
+        {
+          "code": "INBOO",
+          "name": "Boone"
+        },
+        {
+          "code": "INBRO",
+          "name": "Brown"
+        },
+        {
+          "code": "INCAR",
+          "name": "Carroll"
+        },
+        {
+          "code": "INCAS",
+          "name": "Cass"
+        },
+        {
+          "code": "INCLR",
+          "name": "Clark"
+        },
+        {
+          "code": "INCLY",
+          "name": "Clay"
+        },
+        {
+          "code": "INCLI",
+          "name": "Clinton"
+        },
+        {
+          "code": "INCRA",
+          "name": "Crawford"
+        },
+        {
+          "code": "INDAV",
+          "name": "Daviess"
+        },
+        {
+          "code": "INDEA",
+          "name": "Dearborn"
+        },
+        {
+          "code": "INDEC",
+          "name": "Decatur"
+        },
+        {
+          "code": "INDEK",
+          "name": "DeKalb"
+        },
+        {
+          "code": "INDEL",
+          "name": "Delaware"
+        },
+        {
+          "code": "INDUB",
+          "name": "Dubois"
+        },
+        {
+          "code": "INELK",
+          "name": "Elkhart"
+        },
+        {
+          "code": "INFAY",
+          "name": "Fayette"
+        },
+        {
+          "code": "INFLO",
+          "name": "Floyd"
+        },
+        {
+          "code": "INFOU",
+          "name": "Fountain"
+        },
+        {
+          "code": "INFRA",
+          "name": "Franklin"
+        },
+        {
+          "code": "INFUL",
+          "name": "Fulton"
+        },
+        {
+          "code": "INGIB",
+          "name": "Gibson"
+        },
+        {
+          "code": "INGRA",
+          "name": "Grant"
+        },
+        {
+          "code": "INGRE",
+          "name": "Greene"
+        },
+        {
+          "code": "INHAM",
+          "name": "Hamilton"
+        },
+        {
+          "code": "INHAN",
+          "name": "Hancock"
+        },
+        {
+          "code": "INHAR",
+          "name": "Harrison"
+        },
+        {
+          "code": "INHND",
+          "name": "Hendricks"
+        },
+        {
+          "code": "INHNR",
+          "name": "Henry"
+        },
+        {
+          "code": "INHOW",
+          "name": "Howard"
+        },
+        {
+          "code": "INHUN",
+          "name": "Huntington"
+        },
+        {
+          "code": "INJAC",
+          "name": "Jackson"
+        },
+        {
+          "code": "INJAS",
+          "name": "Jasper"
+        },
+        {
+          "code": "INJAY",
+          "name": "Jay"
+        },
+        {
+          "code": "INJEF",
+          "name": "Jefferson"
+        },
+        {
+          "code": "INJEN",
+          "name": "Jennings"
+        },
+        {
+          "code": "INJOH",
+          "name": "Johnson"
+        },
+        {
+          "code": "INKNO",
+          "name": "Knox"
+        },
+        {
+          "code": "INKOS",
+          "name": "Kosciusko"
+        },
+        {
+          "code": "INLAG",
+          "name": "Lagrange"
+        },
+        {
+          "code": "INLAK",
+          "name": "Lake"
+        },
+        {
+          "code": "INLAP",
+          "name": "LaPorte"
+        },
+        {
+          "code": "INLAW",
+          "name": "Lawrence"
+        },
+        {
+          "code": "INMAD",
+          "name": "Madison"
+        },
+        {
+          "code": "INMRN",
+          "name": "Marion"
+        },
+        {
+          "code": "INMRS",
+          "name": "Marshall"
+        },
+        {
+          "code": "INMRT",
+          "name": "Martin"
+        },
+        {
+          "code": "INMIA",
+          "name": "Miami"
+        },
+        {
+          "code": "INMNR",
+          "name": "Monroe"
+        },
+        {
+          "code": "INMNT",
+          "name": "Montgomery"
+        },
+        {
+          "code": "INMOR",
+          "name": "Morgan"
+        },
+        {
+          "code": "INNEW",
+          "name": "Newton"
+        },
+        {
+          "code": "INNOB",
+          "name": "Noble"
+        },
+        {
+          "code": "INOHI",
+          "name": "Ohio"
+        },
+        {
+          "code": "INORA",
+          "name": "Orange"
+        },
+        {
+          "code": "INOWE",
+          "name": "Owen"
+        },
+        {
+          "code": "INPAR",
+          "name": "Parke"
+        },
+        {
+          "code": "INPER",
+          "name": "Perry"
+        },
+        {
+          "code": "INPIK",
+          "name": "Pike"
+        },
+        {
+          "code": "INPOR",
+          "name": "Porter"
+        },
+        {
+          "code": "INPOS",
+          "name": "Posey"
+        },
+        {
+          "code": "INPUL",
+          "name": "Pulaski"
+        },
+        {
+          "code": "INPUT",
+          "name": "Putnam"
+        },
+        {
+          "code": "INRAN",
+          "name": "Randolph"
+        },
+        {
+          "code": "INRIP",
+          "name": "Ripley"
+        },
+        {
+          "code": "INRUS",
+          "name": "Rush"
+        },
+        {
+          "code": "INSCO",
+          "name": "Scott"
+        },
+        {
+          "code": "INSHE",
+          "name": "Shelby"
+        },
+        {
+          "code": "INSPE",
+          "name": "Spencer"
+        },
+        {
+          "code": "INSTA",
+          "name": "Starke"
+        },
+        {
+          "code": "INSTE",
+          "name": "Steuben"
+        },
+        {
+          "code": "INSTJ",
+          "name": "St. Joseph"
+        },
+        {
+          "code": "INSUL",
+          "name": "Sullivan"
+        },
+        {
+          "code": "INSWI",
+          "name": "Switzerland"
+        },
+        {
+          "code": "INTPP",
+          "name": "Tippecanoe"
+        },
+        {
+          "code": "INTPT",
+          "name": "Tipton"
+        },
+        {
+          "code": "INUNI",
+          "name": "Union"
+        },
+        {
+          "code": "INVAN",
+          "name": "Vanderburgh"
+        },
+        {
+          "code": "INVER",
+          "name": "Vermillion"
+        },
+        {
+          "code": "INVIG",
+          "name": "Vigo"
+        },
+        {
+          "code": "INWAB",
+          "name": "Wabash"
+        },
+        {
+          "code": "INWRN",
+          "name": "Warren"
+        },
+        {
+          "code": "INWRK",
+          "name": "Warrick"
+        },
+        {
+          "code": "INWAS",
+          "name": "Washington"
+        },
+        {
+          "code": "INWAY",
+          "name": "Wayne"
+        },
+        {
+          "code": "INWEL",
+          "name": "Wells"
+        },
+        {
+          "code": "INWHT",
+          "name": "White"
+        },
+        {
+          "code": "INWHL",
+          "name": "Whitley"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Indiana",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "in-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "in-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "in-counties",
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Indiana counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "in-counties"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "states",
+          "label": "Other US states (DC counts as MD)",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "modeGroup",
+          "exclude": [
+            "IN"
+          ],
+          "aliases": {
+            "DC": "MD"
+          }
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces and territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "county-line",
+          "label": "County line: one QSO per county (max two counties)",
+          "kind": "ruleModule",
+          "ruleModule": "county-line-multi-log",
+          "params": {
+            "maxLocations": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Indiana",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "in-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "in-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "in-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Indiana counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "in-counties"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": []
+    }
+  ],
+  "ruleModules": [
+    "county-line-multi-log"
+  ],
+  "openQuestions": [
+    "Follows the 2026 rules, the latest the sponsor has published; the home page lists May 1-2, 2027. Re-check if 2027 rules are posted.",
+    "Period: rule 2 sets 1500 UTC Saturday to 0259 UTC Sunday on the first full weekend of May, which with the sponsor's May 1-2, 2027 date gives 1500Z May 1 to 0259Z May 2 (end modelled as exclusive 0300Z). WA7BNM's 1600Z-0400Z projection is not the sponsor's.",
+    "Indiana county exchange is the sponsor's five-letter code including the IN prefix (e.g. INMRN), kept verbatim so Delaware/Ohio/Washington counties never collide with state codes.",
+    "Multipliers count once per mode (not per band), as published; DX QSOs earn points but no multiplier.",
+    "County-line stations may be logged as one QSO per county or one QSO naming both counties; modelled as one QSO per county (max two counties)."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band-modeGroup"
+    }
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "rac-winter",
+  "version": 202601,
+  "engineMin": 3,
+  "status": "ready",
+  "name": "RAC Canada Winter Contest",
+  "sponsor": {
+    "name": "Radio Amateurs of Canada",
+    "url": "https://www.rac.ca/canadawinter/"
+  },
+  "year": 2026,
+  "adifContestID": "RAC-CANADA-WINTER",
+  "cabrilloContest": "CANADA-WINTER",
+  "group": "rac-winter",
+  "family": "rac-canada",
+  "source": {
+    "rulesURL": "https://www.rac.ca/mivahih/2026/10/RAC_CanadaWinterContestRules_2026.pdf",
+    "rulesRetrieved": "2026-12-13",
+    "rulesEdition": "RAC Canada Winter Contest Rules 2026",
+    "datesConfirmed": true,
+    "datesSource": "Rules: Sunday, December 27, 2026, 00:00:00 to 23:59:59 UTC",
+    "discoveryURL": "https://www.rac.ca/canadawinter/"
+  },
+  "periods": [
+    {
+      "start": "2026-12-27T00:00:00Z",
+      "end": "2026-12-28T00:00:00Z"
+    }
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multi-operator",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "checklog",
+        "cabrillo": "CHECKLOG"
+      }
+    ],
+    "assisted": [
+      {
+        "id": "non-assisted",
+        "label": "Not assisted",
+        "cabrillo": "NON-ASSISTED"
+      },
+      {
+        "id": "assisted",
+        "label": "Assisted (spotting)",
+        "cabrillo": "ASSISTED"
+      }
+    ],
+    "transmitter": [
+      {
+        "id": "one",
+        "label": "Multi-operator single transmitter",
+        "cabrillo": "ONE"
+      },
+      {
+        "id": "unlimited",
+        "label": "Multi-operator multi-transmitter",
+        "cabrillo": "MULTI"
+      }
+    ],
+    "band": [
+      {
+        "id": "all",
+        "label": "All band",
+        "cabrillo": "ALL"
+      },
+      {
+        "id": "b160m",
+        "label": "Single band 160m",
+        "cabrillo": "160M",
+        "bands": [
+          "160m"
+        ]
+      },
+      {
+        "id": "b80m",
+        "label": "Single band 80m",
+        "cabrillo": "80M",
+        "bands": [
+          "80m"
+        ]
+      },
+      {
+        "id": "b40m",
+        "label": "Single band 40m",
+        "cabrillo": "40M",
+        "bands": [
+          "40m"
+        ]
+      },
+      {
+        "id": "b20m",
+        "label": "Single band 20m",
+        "cabrillo": "20M",
+        "bands": [
+          "20m"
+        ]
+      },
+      {
+        "id": "b15m",
+        "label": "Single band 15m",
+        "cabrillo": "15M",
+        "bands": [
+          "15m"
+        ]
+      },
+      {
+        "id": "b10m",
+        "label": "Single band 10m",
+        "cabrillo": "10M",
+        "bands": [
+          "10m"
+        ]
+      },
+      {
+        "id": "b6m",
+        "label": "Single band 6m",
+        "cabrillo": "6M",
+        "bands": [
+          "6m"
+        ]
+      },
+      {
+        "id": "b2m",
+        "label": "Single band 2m",
+        "cabrillo": "2M",
+        "bands": [
+          "2m"
+        ]
+      }
+    ],
+    "mode": [
+      {
+        "id": "mixed",
+        "label": "Mixed (phone and CW)",
+        "cabrillo": "MIXED"
+      },
+      {
+        "id": "cw",
+        "label": "CW only",
+        "cabrillo": "CW",
+        "modeGroups": [
+          "CW"
+        ]
+      },
+      {
+        "id": "ph",
+        "label": "Phone only",
+        "cabrillo": "SSB",
+        "modeGroups": [
+          "PH"
+        ]
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": 1500
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ],
+    "overlay": [
+      {
+        "id": "rookie",
+        "label": "Rookie",
+        "cabrillo": "ROOKIE"
+      }
+    ]
+  },
+  "operatingLimits": [
+    {
+      "categories": [
+        "one"
+      ],
+      "minBandDwellMinutes": 10,
+      "notes": "Multi-operator single transmitter: one run and one multiplier signal on different bands; the 10-minute rule applies."
+    }
+  ],
+  "exchange": {
+    "sent": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_SENT",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "exch",
+        "label": "Prov",
+        "kind": "domain",
+        "domains": [
+          "ca-provinces"
+        ],
+        "required": true,
+        "adif": "STX_STRING",
+        "cabrilloWidth": 6
+      }
+    ],
+    "received": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_RCVD",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "exch",
+        "label": "Exch",
+        "kind": "text",
+        "pattern": "[A-Z]{2,3}|[0-9]{1,5}",
+        "required": true,
+        "adif": "SRX_STRING",
+        "cabrilloWidth": 6,
+        "domains": [
+          "ca-provinces"
+        ]
+      }
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": false
+  },
+  "points": [
+    {
+      "whenCall": [
+        "VA2RAC",
+        "VA3RAC",
+        "VE1RAC",
+        "VE3RHQ",
+        "VE4RAC",
+        "VE5RAC",
+        "VE6RAC",
+        "VE7RAC",
+        "VE8RAC",
+        "VE9RAC",
+        "VO1RAC",
+        "VO2RAC",
+        "VY0RAC",
+        "VY1RAC",
+        "VY2RAC"
+      ],
+      "points": 20
+    },
+    {
+      "when": {
+        "derived": "their.dxcc",
+        "in": [
+          "=VE",
+          "=CY0",
+          "=CY9"
+        ]
+      },
+      "points": 10
+    },
+    {
+      "points": 2
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "provinces",
+      "label": "Canadian provinces and territories",
+      "field": "rcvd.exch",
+      "domains": [
+        "ca-provinces"
+      ],
+      "per": "band-modeGroup",
+      "countsWhen": {
+        "derived": "their.dxcc",
+        "in": [
+          "=VE",
+          "=CY0",
+          "=CY9"
+        ]
+      }
+    }
+  ],
+  "bonuses": [],
+  "score": {
+    "formula": "qsoPoints * multipliers"
+  },
+  "variants": [
+    {
+      "id": "ve",
+      "label": "Canada (province or territory)",
+      "appliesWhen": {
+        "derived": "my.dxcc",
+        "in": [
+          "=VE",
+          "=CY0",
+          "=CY9"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3,
+            "cwCut": true
+          },
+          {
+            "id": "exch",
+            "label": "Prov",
+            "kind": "domain",
+            "domains": [
+              "ca-provinces"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3,
+            "cwCut": true
+          },
+          {
+            "id": "exch",
+            "label": "Exch",
+            "kind": "text",
+            "pattern": "[A-Z]{2,3}|[0-9]{1,5}",
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6,
+            "domains": [
+              "ca-provinces"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dx",
+      "label": "Outside Canada (serial number)",
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3,
+            "cwCut": true
+          },
+          {
+            "id": "exch",
+            "label": "Serial",
+            "kind": "serial",
+            "required": true,
+            "adif": "STX",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3,
+            "cwCut": true
+          },
+          {
+            "id": "exch",
+            "label": "Exch",
+            "kind": "text",
+            "pattern": "[A-Z]{2,3}|[0-9]{1,5}",
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6,
+            "domains": [
+              "ca-provinces"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ruleModules": [],
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO:{khz} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.exch:6} {call:13} {rcvd.rst:3} {rcvd.exch:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.rst",
+      "rcvd.exch"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.exch",
+      "domain": "ca-provinces",
+      "columns": 7,
+      "per": "band-modeGroup",
+      "label": "Provinces x band x mode"
+    }
+  },
+  "messages": {
+    "cutNumbers": {
+      "0": "T",
+      "9": "N"
+    },
+    "run": [
+      {
+        "key": "F1",
+        "label": "CQ",
+        "cw": "CQ TEST {MYCALL} {MYCALL} TEST",
+        "voice": {
+          "slot": "cq",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "{CALL} {sent.rst} {sent.exch}",
+        "voice": {
+          "slot": "exchange",
+          "live": "before",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "cw": "TU {MYCALL} TEST",
+        "voice": {
+          "slot": "tu",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F4",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F5",
+        "label": "His call",
+        "cw": "{CALL}",
+        "voice": {
+          "slot": "his-call",
+          "live": "only",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {sent.exch} {sent.exch}",
+        "voice": {
+          "slot": "repeat",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F8",
+        "label": "QTH?",
+        "cw": "QTH?",
+        "voice": {
+          "slot": "qth-query",
+          "live": "none"
+        }
+      }
+    ],
+    "sp": [
+      {
+        "key": "F1",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "TU {sent.rst} {sent.exch}",
+        "voice": {
+          "slot": "exchange",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {sent.exch} {sent.exch}",
+        "voice": {
+          "slot": "repeat",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      }
+    ]
+  },
+  "openQuestions": [
+    "Canadian stations send a province or territory; VE0 maritime mobile stations and stations outside Canada send a serial (variant 'dx'). A VE0 entrant is offered the Canada variant and should switch to 'dx'.",
+    "QSOs with the 15 RAC official stations score 20 points; other QSOs with Canada (VE0 included) 10; all others 2. Contacts with stations outside Canada count only for points.",
+    "The rules give a multiplier of 1 when no Canadian station was worked; the engine scores 0 in that case.",
+    "Special Canadian prefixes count for their province; the received province decides the multiplier. Sable (CY0) and St Paul (CY9) count as Canada (Nova Scotia).",
+    "RAC Cabrillo wants kHz on every band (50000, 144000), so the template uses {khz} rather than the band designators of {freq}.",
+    "Cabrillo transmitter column (0 run, 1 multiplier) is required only for multi-operator single transmitter and is not written."
+  ],
+  "domains": [
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    }
+  ]
+}

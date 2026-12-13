@@ -1,0 +1,776 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "arrl-scr-feb",
+  "version": 202701,
+  "engineMin": 3,
+  "status": "ready",
+  "name": "ARRL School Club Roundup (February)",
+  "sponsor": {
+    "name": "ARRL",
+    "url": "https://www.arrl.org/school-club-roundup"
+  },
+  "year": 2027,
+  "adifContestID": "ARRL-SCR",
+  "cabrilloContest": "ARRL-SCR",
+  "group": "arrl-scr",
+  "family": "arrl-scr",
+  "source": {
+    "rulesURL": "https://www.arrl.org/school-club-roundup",
+    "rulesRetrieved": "2026-12-13",
+    "rulesEdition": "ARRL School Club Roundup rules (web page) and SCR Cabrillo Specification 0.96",
+    "datesConfirmed": true,
+    "datesSource": "Rules: Monday through Friday of the second full school week of February, 1300 UTC Monday to 2359 UTC Friday (Feb 8-12, 2027)",
+    "discoveryURL": "https://www.arrl.org/school-club-roundup"
+  },
+  "periods": [
+    {
+      "start": "2027-02-08T13:00:00Z",
+      "end": "2027-02-13T00:00:00Z"
+    }
+  ],
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ],
+    "DG": [
+      "RTTY",
+      "PSK31",
+      "PSK63",
+      "PKT"
+    ]
+  },
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m",
+    "1.25m",
+    "70cm"
+  ],
+  "excludedModes": [
+    "FT8",
+    "FT4"
+  ],
+  "categories": {
+    "station": [
+      {
+        "id": "class-i",
+        "label": "Individual (I)",
+        "cabrillo": "CLASS-I",
+        "sends": {
+          "class": "I"
+        }
+      },
+      {
+        "id": "class-c",
+        "label": "Club or multi-op group, non-school (C)",
+        "cabrillo": "CLASS-C",
+        "sends": {
+          "class": "C"
+        }
+      },
+      {
+        "id": "school-el",
+        "label": "School: elementary (S)",
+        "cabrillo": "CLASS-S-EL",
+        "sends": {
+          "class": "S"
+        }
+      },
+      {
+        "id": "school-jh",
+        "label": "School: middle / junior high (S)",
+        "cabrillo": "CLASS-S-JH",
+        "sends": {
+          "class": "S"
+        }
+      },
+      {
+        "id": "school-hs",
+        "label": "School: senior high (S)",
+        "cabrillo": "CLASS-S-HS",
+        "sends": {
+          "class": "S"
+        }
+      },
+      {
+        "id": "school-un",
+        "label": "School: college / university (S)",
+        "cabrillo": "CLASS-S-UN",
+        "sends": {
+          "class": "S"
+        }
+      }
+    ]
+  },
+  "operatingLimits": [
+    {
+      "maxHours": 24,
+      "minOffMinutes": 10,
+      "notes": "At most 6 hours in any 24-hour period and 24 hours of the 107-hour event; marked breaks of 10 minutes or more don't count."
+    }
+  ],
+  "exchange": {
+    "sent": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_SENT",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "class",
+        "label": "Class",
+        "kind": "class",
+        "pattern": "^[ICS]$",
+        "required": true,
+        "adif": "STX_STRING",
+        "cabrilloWidth": 1
+      },
+      {
+        "id": "qth",
+        "label": "QTH",
+        "kind": "domain",
+        "domains": [
+          "us-states",
+          "ca-provinces",
+          "=DX"
+        ],
+        "required": true,
+        "adif": "MY_STATE",
+        "cabrilloWidth": 2
+      }
+    ],
+    "received": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_RCVD",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "class",
+        "label": "Class",
+        "kind": "class",
+        "pattern": "^[ICS]$",
+        "required": true,
+        "adif": "SRX_STRING",
+        "cabrilloWidth": 1
+      },
+      {
+        "id": "qth",
+        "label": "QTH",
+        "kind": "domain",
+        "domains": [
+          "us-states",
+          "ca-provinces",
+          "=DX"
+        ],
+        "required": true,
+        "adif": "STATE",
+        "cabrilloWidth": 2
+      }
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": false
+  },
+  "points": [
+    {
+      "modeGroups": [
+        "PH"
+      ],
+      "points": 1
+    },
+    {
+      "modeGroups": [
+        "CW",
+        "DG"
+      ],
+      "points": 2
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "states",
+      "label": "US states",
+      "field": "rcvd.qth",
+      "domains": [
+        "us-states"
+      ],
+      "per": "once",
+      "exclude": [
+        "DC"
+      ]
+    },
+    {
+      "id": "provinces",
+      "label": "Canadian provinces and territories",
+      "field": "rcvd.qth",
+      "domains": [
+        "ca-provinces"
+      ],
+      "per": "once"
+    },
+    {
+      "id": "countries",
+      "label": "DX countries/entities",
+      "derive": "dxcc",
+      "domains": [
+        "@dxcc-entity"
+      ],
+      "per": "once",
+      "excludeEntities": [
+        "United States",
+        "Alaska",
+        "Hawaii",
+        "Canada"
+      ]
+    },
+    {
+      "id": "clubs",
+      "label": "Clubs contacted (x2)",
+      "derive": "call",
+      "domains": [
+        "@call"
+      ],
+      "per": "once",
+      "countsWhen": {
+        "field": "rcvd.class",
+        "in": [
+          "=C"
+        ]
+      },
+      "weightByBand": {
+        "160m": 2,
+        "80m": 2,
+        "40m": 2,
+        "20m": 2,
+        "15m": 2,
+        "10m": 2,
+        "6m": 2,
+        "2m": 2,
+        "1.25m": 2,
+        "70cm": 2
+      }
+    },
+    {
+      "id": "schools",
+      "label": "Schools contacted (x5)",
+      "derive": "call",
+      "domains": [
+        "@call"
+      ],
+      "per": "once",
+      "countsWhen": {
+        "field": "rcvd.class",
+        "in": [
+          "=S"
+        ]
+      },
+      "weightByBand": {
+        "160m": 5,
+        "80m": 5,
+        "40m": 5,
+        "20m": 5,
+        "15m": 5,
+        "10m": 5,
+        "6m": 5,
+        "2m": 5,
+        "1.25m": 5,
+        "70cm": 5
+      }
+    }
+  ],
+  "bonuses": [],
+  "score": {
+    "formula": "qsoPoints * multipliers"
+  },
+  "variants": [
+    {
+      "id": "all",
+      "label": "All entrants"
+    }
+  ],
+  "ruleModules": [],
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.class:1} {sent.qth:2} {call:13} {rcvd.rst:3} {rcvd.class:1} {rcvd.qth:2}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "PH",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "RY",
+      "PSK63": "RY",
+      "PKT": "RY"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.rst",
+      "rcvd.class",
+      "rcvd.qth"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.qth",
+      "domain": "us-states",
+      "columns": 10,
+      "per": "none",
+      "label": "States"
+    },
+    "extraWorkedGrids": [
+      {
+        "field": "rcvd.qth",
+        "domain": "ca-provinces",
+        "columns": 7,
+        "per": "none",
+        "label": "Provinces"
+      }
+    ]
+  },
+  "messages": {
+    "cutNumbers": {
+      "0": "T",
+      "9": "N"
+    },
+    "run": [
+      {
+        "key": "F1",
+        "label": "CQ",
+        "cw": "CQ TEST {MYCALL} {MYCALL} TEST",
+        "voice": {
+          "slot": "cq",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "{CALL} {sent.rst} {sent.class} {sent.qth}",
+        "voice": {
+          "slot": "exchange",
+          "live": "before",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "cw": "TU {MYCALL} TEST",
+        "voice": {
+          "slot": "tu",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F4",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F5",
+        "label": "His call",
+        "cw": "{CALL}",
+        "voice": {
+          "slot": "his-call",
+          "live": "only",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {sent.class} {sent.qth} {sent.class} {sent.qth}",
+        "voice": {
+          "slot": "repeat",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F8",
+        "label": "QTH?",
+        "cw": "QTH?",
+        "voice": {
+          "slot": "qth-query",
+          "live": "none"
+        }
+      }
+    ],
+    "sp": [
+      {
+        "key": "F1",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "TU {sent.rst} {sent.class} {sent.qth}",
+        "voice": {
+          "slot": "exchange",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {sent.class} {sent.qth} {sent.class} {sent.qth}",
+        "voice": {
+          "slot": "repeat",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      }
+    ]
+  },
+  "openQuestions": [
+    "Multiplier = states + provinces/territories + DX entities, plus 2 for each club station and 5 for each school station worked (each call once). Clubs and schools are counted by base call, using the class the station sent.",
+    "Alaska and Hawaii count as states; DC is not a state. Puerto Rico, the US Virgin Islands and other possessions count as DX entities, as the rules say.",
+    "Only digital modes that carry the full exchange count; FT8/FT4 are excluded. RTTY, PSK and packet are the digital group.",
+    "The 6-hours-in-24 limit is not checked; the 24-hour total is in operatingLimits.",
+    "Repeater contacts and 146.52 MHz are not allowed; not checked. All bands except 60/30/17/12 m are allowed; the list stops at 70 cm.",
+    "The October session is a separate contest file."
+  ],
+  "domains": [
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ]
+}

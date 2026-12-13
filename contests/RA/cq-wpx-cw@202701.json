@@ -1,0 +1,552 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "cq-wpx-cw",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "CQ WPX Contest CW",
+  "sponsor": {
+    "name": "CQ Communications",
+    "url": "https://www.cq-amateur-radio.com/"
+  },
+  "year": 2027,
+  "adifContestID": "CQ-WPX-CW",
+  "cabrilloContest": "CQ-WPX-CW",
+  "source": {
+    "rulesURL": "https://www.cqwpx.com/rules.htm",
+    "rulesRetrieved": "2026-12-07",
+    "rulesEdition": "CQ WPX Contest rules as published for 2026 (CW May 30-31, 2026)",
+    "datesConfirmed": false,
+    "rulesProjected": true,
+    "datesSource": "Projected from the standing rule: last full weekend of May, 0000Z Saturday to 2400Z Sunday. 2027 rules not yet published."
+  },
+  "periods": [
+    {
+      "start": "2027-05-29T00:00:00Z",
+      "end": "2027-05-31T00:00:00Z"
+    }
+  ],
+  "modeGroups": {
+    "CW": [
+      "CW"
+    ]
+  },
+  "variants": [
+    {
+      "id": "all",
+      "label": "All stations"
+    }
+  ],
+  "ruleModules": [],
+  "openQuestions": [
+    "The 2027 rules are not published yet (checked 2026-12-07); exchange, QSO points, multipliers and score were verified against the 2026 rules. Re-read when the 2027 rules appear.",
+    "The WPX prefix (derive 'wpxPrefix') follows the rules: a portable prefix replaces the home prefix, a designator without a number gets 0 (PA/N8BJQ -> PA0), a call without a number gets 0 after its first two letters (XEFTJW -> XE0), and /A /E /J /P /M /MM /AM and licence-class suffixes are ignored.",
+    "Same-country QSOs are 1 point on every band; the row order (same DXCC first) encodes this.",
+    "Multi-two/unlimited/distributed use a serial per band (transmitter serialScope 'band'); the {SERIAL} fill-in follows that scope.",
+    "Single operators may operate 36 of 48 hours with 60-minute off times; operatingLimits names single-op, which also covers assisted single operators."
+  ],
+  "group": "cq-wpx",
+  "family": "cq-wpx",
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "checklog",
+        "cabrillo": "CHECKLOG"
+      }
+    ],
+    "assisted": [
+      {
+        "id": "non-assisted",
+        "cabrillo": "NON-ASSISTED"
+      },
+      {
+        "id": "assisted",
+        "cabrillo": "ASSISTED"
+      }
+    ],
+    "band": [
+      {
+        "id": "all",
+        "label": "All band",
+        "cabrillo": "ALL"
+      },
+      {
+        "id": "b160m",
+        "label": "Single band 160m",
+        "cabrillo": "160M",
+        "bands": [
+          "160m"
+        ]
+      },
+      {
+        "id": "b80m",
+        "label": "Single band 80m",
+        "cabrillo": "80M",
+        "bands": [
+          "80m"
+        ]
+      },
+      {
+        "id": "b40m",
+        "label": "Single band 40m",
+        "cabrillo": "40M",
+        "bands": [
+          "40m"
+        ]
+      },
+      {
+        "id": "b20m",
+        "label": "Single band 20m",
+        "cabrillo": "20M",
+        "bands": [
+          "20m"
+        ]
+      },
+      {
+        "id": "b15m",
+        "label": "Single band 15m",
+        "cabrillo": "15M",
+        "bands": [
+          "15m"
+        ]
+      },
+      {
+        "id": "b10m",
+        "label": "Single band 10m",
+        "cabrillo": "10M",
+        "bands": [
+          "10m"
+        ]
+      }
+    ],
+    "transmitter": [
+      {
+        "id": "one",
+        "label": "Multi-single (MULTI-ONE)",
+        "cabrillo": "ONE"
+      },
+      {
+        "id": "two",
+        "label": "Multi-two",
+        "cabrillo": "TWO",
+        "serialScope": "band"
+      },
+      {
+        "id": "unlimited",
+        "label": "Multi-multi",
+        "cabrillo": "UNLIMITED",
+        "serialScope": "band"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "distributed",
+        "label": "Multi-distributed",
+        "cabrillo": "DISTRIBUTED",
+        "serialScope": "band"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": 1500
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ],
+    "overlay": [
+      {
+        "id": "tb-wires",
+        "label": "Tribander/wires overlay",
+        "cabrillo": "TB-WIRES"
+      },
+      {
+        "id": "rookie",
+        "label": "Rookie overlay",
+        "cabrillo": "ROOKIE"
+      },
+      {
+        "id": "classic",
+        "label": "Classic overlay",
+        "cabrillo": "CLASSIC"
+      },
+      {
+        "id": "youth",
+        "label": "Youth overlay",
+        "cabrillo": "YOUTH"
+      }
+    ]
+  },
+  "operatingLimits": [
+    {
+      "categories": [
+        "single-op"
+      ],
+      "maxHours": 36,
+      "minOffMinutes": 60,
+      "notes": "Single operators 36 of the 48 hours; off times at least 60 minutes."
+    },
+    {
+      "categories": [
+        "one"
+      ],
+      "maxBandChangesPerHour": 10
+    },
+    {
+      "categories": [
+        "two"
+      ],
+      "maxBandChangesPerHour": 8,
+      "notes": "Per transmitted signal."
+    }
+  ],
+  "exchange": {
+    "sent": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_SENT",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "nr",
+        "label": "Serial",
+        "kind": "serial",
+        "required": true,
+        "adif": "STX",
+        "cabrilloWidth": 6
+      }
+    ],
+    "received": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_RCVD",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "nr",
+        "label": "Serial",
+        "kind": "serial",
+        "required": true,
+        "adif": "SRX",
+        "cabrilloWidth": 6
+      }
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band"
+    ],
+    "locationSensitive": false
+  },
+  "points": [
+    {
+      "when": {
+        "same": "dxcc"
+      },
+      "points": 1
+    },
+    {
+      "when": {
+        "allOf": [
+          {
+            "not": {
+              "same": "continent"
+            }
+          },
+          {
+            "band": [
+              "160m",
+              "80m",
+              "40m"
+            ]
+          }
+        ]
+      },
+      "points": 6
+    },
+    {
+      "when": {
+        "not": {
+          "same": "continent"
+        }
+      },
+      "points": 3
+    },
+    {
+      "when": {
+        "allOf": [
+          {
+            "derived": "my.continent",
+            "in": [
+              "=NA"
+            ]
+          },
+          {
+            "derived": "their.continent",
+            "in": [
+              "=NA"
+            ]
+          },
+          {
+            "band": [
+              "160m",
+              "80m",
+              "40m"
+            ]
+          }
+        ]
+      },
+      "points": 4
+    },
+    {
+      "when": {
+        "allOf": [
+          {
+            "derived": "my.continent",
+            "in": [
+              "=NA"
+            ]
+          },
+          {
+            "derived": "their.continent",
+            "in": [
+              "=NA"
+            ]
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "when": {
+        "band": [
+          "160m",
+          "80m",
+          "40m"
+        ]
+      },
+      "points": 2
+    },
+    {
+      "points": 1
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "prefixes",
+      "label": "WPX prefixes",
+      "derive": "wpxPrefix",
+      "domains": [
+        "@wpx-prefix"
+      ],
+      "per": "once"
+    }
+  ],
+  "bonuses": [],
+  "score": {
+    "formula": "qsoPoints * multipliers"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.nr:6} {call:13} {rcvd.rst:3} {rcvd.nr:6} {tx}",
+    "modeMap": {
+      "CW": "CW",
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.rst",
+      "rcvd.nr"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.nr",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "derive": "wpxPrefix",
+      "columns": 10,
+      "per": "none",
+      "groupBy": "continent",
+      "label": "Prefixes worked"
+    },
+    "panels": [
+      {
+        "kind": "prefixIndicator",
+        "label": "Prefix",
+        "derive": "wpxPrefix",
+        "notes": "Shows the WPX prefix derived from the call as it is typed (PA/N8BJQ -> PA0, XEFTJW -> XE0, N8BJQ/3 -> N3) and whether it is a new multiplier."
+      }
+    ]
+  },
+  "messages": {
+    "cutNumbers": {
+      "0": "T",
+      "9": "N"
+    },
+    "run": [
+      {
+        "key": "F1",
+        "label": "CQ",
+        "cw": "CQ TEST {MYCALL} {MYCALL} TEST",
+        "voice": {
+          "slot": "cq",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "{CALL} {sent.rst} {SERIAL:3}",
+        "voice": {
+          "slot": "exchange",
+          "live": "only",
+          "prompt": "{CALL} {sent.rst} {SERIAL:3}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "cw": "TU {MYCALL} TEST",
+        "voice": {
+          "slot": "tu",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F4",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F5",
+        "label": "His call",
+        "cw": "{CALL}",
+        "voice": {
+          "slot": "his-call",
+          "live": "only",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {SERIAL:3:cut} {SERIAL:3:cut}",
+        "voice": {
+          "slot": "repeat",
+          "live": "only",
+          "prompt": "{sent.rst} {SERIAL:3} {SERIAL:3}"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F8",
+        "label": "NR?",
+        "cw": "NR?",
+        "voice": {
+          "slot": "nr-query",
+          "live": "none"
+        }
+      }
+    ],
+    "sp": [
+      {
+        "key": "F1",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "TU {sent.rst} {SERIAL:3}",
+        "voice": {
+          "slot": "exchange",
+          "live": "only",
+          "prompt": "thank you {sent.rst} {SERIAL:3}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {SERIAL:3:cut} {SERIAL:3:cut}",
+        "voice": {
+          "slot": "repeat",
+          "live": "only",
+          "prompt": "{sent.rst} {SERIAL:3} {SERIAL:3}"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      }
+    ]
+  }
+}

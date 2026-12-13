@@ -27,6 +27,86 @@
       "rulesURL": "https://13colonies.us/"
     },
     {
+      "id": "ac-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "c8af14437360add7e804082f6fb4627b24363ccda144311cf9717c023be60b4e",
+      "url": "https://qsoledger.com/contests/RA/ac-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "Atlantic Canada QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "AC-QSO-PARTY",
+      "cabrilloContest": "AC-QSO-PARTY",
+      "sponsor": "Atlantic Canada QSO Party committee",
+      "periods": [
+        {
+          "start": "2027-06-06T14:00:00Z",
+          "end": "2027-06-07T01:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "PH"
+      ],
+      "rulesURL": "https://www.acqp.ca/rules/"
+    },
+    {
+      "id": "arrl-10m",
+      "version": 202601,
+      "engineMin": 1,
+      "sha256": "61580f1c9e02e0443426c61c47ab037d73730c6cb1f3d05e2718c3a14aa41da8",
+      "url": "https://qsoledger.com/contests/RA/arrl-10m@202601.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "ARRL 10-Meter Contest",
+      "year": 2026,
+      "group": "arrl-10m",
+      "family": "arrl-10m",
+      "adifContestID": "ARRL-10",
+      "cabrilloContest": "ARRL-10",
+      "sponsor": "ARRL",
+      "periods": [
+        {
+          "start": "2026-12-12T00:00:00Z",
+          "end": "2026-12-14T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "PH"
+      ],
+      "rulesURL": "https://www.arrl.org/files/file/Contest%20Rules%20PDFs/2026/10%20Meter%20Rules%20v%202_0%20-%202026.pdf"
+    },
+    {
+      "id": "arrl-dx-cw",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "805b1621451039e7c946ef402a09da335075771a97e97ae987dfcc7d09056aba",
+      "url": "https://qsoledger.com/contests/RA/arrl-dx-cw@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "ARRL International DX Contest, CW",
+      "year": 2027,
+      "group": "arrl-dx",
+      "family": "arrl-dx",
+      "adifContestID": "ARRL-DX-CW",
+      "cabrilloContest": "ARRL-DX-CW",
+      "sponsor": "ARRL",
+      "periods": [
+        {
+          "start": "2027-02-20T00:00:00Z",
+          "end": "2027-02-22T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW"
+      ],
+      "rulesURL": "https://contests.arrl.org/ContestRules/DX-Rules.pdf"
+    },
+    {
       "id": "arrl-field-day",
       "version": 202701,
       "engineMin": 1,
@@ -130,6 +210,34 @@
         "PH"
       ],
       "rulesURL": "https://www.arrl.org/kids-day"
+    },
+    {
+      "id": "arrl-scr-feb",
+      "version": 202701,
+      "engineMin": 3,
+      "sha256": "3f88eb6a7c48ae8326b0f3bdac4fd6c351f4fe984ee6f9f0415de26e9254a853",
+      "url": "https://qsoledger.com/contests/RA/arrl-scr-feb@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "ARRL School Club Roundup (February)",
+      "year": 2027,
+      "group": "arrl-scr",
+      "family": "arrl-scr",
+      "adifContestID": "ARRL-SCR",
+      "cabrilloContest": "ARRL-SCR",
+      "sponsor": "ARRL",
+      "periods": [
+        {
+          "start": "2027-02-08T13:00:00Z",
+          "end": "2027-02-13T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://www.arrl.org/school-club-roundup"
     },
     {
       "id": "arrl-skn",
@@ -238,6 +346,164 @@
       "rulesURL": "https://www.orcadxcc.org/bcqp_rules.html"
     },
     {
+      "id": "co-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "75977688918c3ae1cc4f9665643b42d4484b518fb6adcd2025a1ed4244f2e688",
+      "url": "https://qsoledger.com/contests/RA/co-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "Colorado QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "CO-QSO-PARTY",
+      "cabrilloContest": "CO-QSO-PARTY",
+      "sponsor": "Colorado QSO Party committee",
+      "periods": [
+        {
+          "start": "2027-09-11T14:00:00Z",
+          "end": "2027-09-12T04:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "PH"
+      ],
+      "rulesURL": "https://coloradoqsoparty.org/getting-started/rules/"
+    },
+    {
+      "id": "cp-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "ce9cadf9c7ed37fb5dd68969548a4299a3cff8db08044542554872ae6d1ad91e",
+      "url": "https://qsoledger.com/contests/RA/cp-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "Canadian Prairies QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "CPQP",
+      "cabrilloContest": "CP-QSO-PARTY",
+      "sponsor": "Canadian Prairies QSO Party committee",
+      "periods": [
+        {
+          "start": "2027-05-08T17:00:00Z",
+          "end": "2027-05-09T03:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "PH"
+      ],
+      "rulesURL": "https://cpqp.ve6hams.ca/rules-2/"
+    },
+    {
+      "id": "cq-wpx-cw",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "c3685c9882d141ccfb064571350d2db16b3beb1325bc06d98eb5d136e62e4dd2",
+      "url": "https://qsoledger.com/contests/RA/cq-wpx-cw@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "CQ WPX Contest CW",
+      "year": 2027,
+      "group": "cq-wpx",
+      "family": "cq-wpx",
+      "adifContestID": "CQ-WPX-CW",
+      "cabrilloContest": "CQ-WPX-CW",
+      "sponsor": "CQ Communications",
+      "periods": [
+        {
+          "start": "2027-05-29T00:00:00Z",
+          "end": "2027-05-31T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW"
+      ],
+      "rulesURL": "https://www.cqwpx.com/rules.htm"
+    },
+    {
+      "id": "cq-wpx-ssb",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "27df8e6406155796056f3f6f54bb9035dd4ded5e172eca4a903150cad8de4002",
+      "url": "https://qsoledger.com/contests/RA/cq-wpx-ssb@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "CQ WPX Contest SSB",
+      "year": 2027,
+      "group": "cq-wpx",
+      "family": "cq-wpx",
+      "adifContestID": "CQ-WPX-SSB",
+      "cabrilloContest": "CQ-WPX-SSB",
+      "sponsor": "CQ Communications",
+      "periods": [
+        {
+          "start": "2027-03-27T00:00:00Z",
+          "end": "2027-03-29T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "PH"
+      ],
+      "rulesURL": "https://www.cqwpx.com/rules.htm"
+    },
+    {
+      "id": "cq-ww-cw",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "74eba8b9160890c3a9a6ecba4bb833411d7cc9bed3bb85645253f9063d6875e8",
+      "url": "https://qsoledger.com/contests/RA/cq-ww-cw@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "CQ World-Wide DX Contest CW",
+      "year": 2027,
+      "group": "cq-ww",
+      "family": "cq-ww",
+      "adifContestID": "CQ-WW-CW",
+      "cabrilloContest": "CQ-WW-CW",
+      "sponsor": "CQ Communications",
+      "periods": [
+        {
+          "start": "2027-11-27T00:00:00Z",
+          "end": "2027-11-29T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW"
+      ],
+      "rulesURL": "https://www.cqww.com/rules.htm"
+    },
+    {
+      "id": "cq-ww-ssb",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "27de4d26a86fd010166f9acc63616f381f99163692768f05a25350031efc8160",
+      "url": "https://qsoledger.com/contests/RA/cq-ww-ssb@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "CQ World-Wide DX Contest SSB",
+      "year": 2027,
+      "group": "cq-ww",
+      "family": "cq-ww",
+      "adifContestID": "CQ-WW-SSB",
+      "cabrilloContest": "CQ-WW-SSB",
+      "sponsor": "CQ Communications",
+      "periods": [
+        {
+          "start": "2027-10-30T00:00:00Z",
+          "end": "2027-11-01T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "PH"
+      ],
+      "rulesURL": "https://www.cqww.com/rules.htm"
+    },
+    {
       "id": "fl-qso-party",
       "version": 202701,
       "engineMin": 1,
@@ -328,6 +594,34 @@
       "rulesURL": "https://www.hawaiiqsoparty.org/rules-page/"
     },
     {
+      "id": "ia-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "88b07a3fad3757f96f08c23373fd4f139d5a7c45ff647a2c83172468279fcea4",
+      "url": "https://qsoledger.com/contests/RA/ia-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "Iowa QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "IA-QSO-PARTY",
+      "cabrilloContest": "IA-QSO-PARTY",
+      "sponsor": "Story County Amateur Radio Club",
+      "periods": [
+        {
+          "start": "2027-09-18T14:00:00Z",
+          "end": "2027-09-19T02:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "http://www.w0yl.com/IAQP"
+    },
+    {
       "id": "illw",
       "version": 202701,
       "engineMin": 2,
@@ -351,6 +645,33 @@
         "PH"
       ],
       "rulesURL": "https://illw.net/index.php/guidelines"
+    },
+    {
+      "id": "in-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "aafa4dd4028e17be526e51b9d052dd5eb487bc67e446535be0d73ddc3be9c87d",
+      "url": "https://qsoledger.com/contests/RA/in-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "Indiana QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "IN-QSO-PARTY",
+      "cabrilloContest": "IN-QSO-PARTY",
+      "sponsor": "Hoosier DX and Contest Club (HDXCC)",
+      "periods": [
+        {
+          "start": "2027-05-01T15:00:00Z",
+          "end": "2027-05-02T03:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "PH"
+      ],
+      "rulesURL": "http://www.hdxcc.org/inqp/rules.html"
     },
     {
       "id": "jota",
@@ -403,6 +724,33 @@
         "PH"
       ],
       "rulesURL": "https://laqp.w5gad.org/rules"
+    },
+    {
+      "id": "mdc-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "48c92b8f7ab7b776cdd0ed0c31ea9f3585b2b0b338e51e2f77a2ab6516a170e7",
+      "url": "https://qsoledger.com/contests/RA/mdc-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "Maryland-DC QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "MD-QSO-PARTY",
+      "cabrilloContest": "MDC-QSO-PARTY",
+      "sponsor": "Anne Arundel Radio Club (W3VPR)",
+      "periods": [
+        {
+          "start": "2027-08-14T14:00:00Z",
+          "end": "2027-08-15T04:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "PH"
+      ],
+      "rulesURL": "https://w3vpr.org/wp/wp-content/uploads/2026/05/MDCQSOPartyRules_Revised_8-06-24_ras_v5.pdf"
     },
     {
       "id": "mi-qso-party",
@@ -545,6 +893,32 @@
       "rulesURL": "https://nj2bb.org/museum/"
     },
     {
+      "id": "naqp-ssb",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "02dd033bcc75f87521c4d27de296cb981ade8dae86ef6437653dccc64f003dd1",
+      "url": "https://qsoledger.com/contests/RA/naqp-ssb@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "North American QSO Party SSB (January)",
+      "year": 2027,
+      "group": "naqp",
+      "family": "naqp",
+      "adifContestID": "NAQP-SSB",
+      "cabrilloContest": "NAQP-SSB",
+      "sponsor": "National Contest Journal (NCJ)",
+      "periods": [
+        {
+          "start": "2027-01-16T18:00:00Z",
+          "end": "2027-01-17T06:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "PH"
+      ],
+      "rulesURL": "https://ncjweb.com/NAQP-Rules.pdf"
+    },
+    {
       "id": "nc-qso-party",
       "version": 202701,
       "engineMin": 1,
@@ -601,6 +975,65 @@
       "rulesURL": "https://ndarrlsection.com/2026/2026_nd_qsp_party_rules.pdf"
     },
     {
+      "id": "neqp",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "cf3632ffb90cfad8efd4cc8d6d11721a8a4fa18f45b8648461f45c4dcfedfc71",
+      "url": "https://qsoledger.com/contests/RA/neqp@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "New England QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "NEQP",
+      "cabrilloContest": "NEQP",
+      "sponsor": "New England QSO Party committee",
+      "periods": [
+        {
+          "start": "2027-05-01T20:00:00Z",
+          "end": "2027-05-02T05:00:00Z"
+        },
+        {
+          "start": "2027-05-02T13:00:00Z",
+          "end": "2027-05-03T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "PH"
+      ],
+      "rulesURL": "https://neqp.org/rules/"
+    },
+    {
+      "id": "nj-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "5992370e7438776286c77d6225f7781901b5d8cacc454cabb2bcaefddbd9a3a2",
+      "url": "https://qsoledger.com/contests/RA/nj-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "New Jersey QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "NJ-QSO-PARTY",
+      "cabrilloContest": "NJ-QSO-PARTY",
+      "sponsor": "Burlington County Radio Club (K2TD)",
+      "periods": [
+        {
+          "start": "2027-09-18T14:00:00Z",
+          "end": "2027-09-19T02:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://sites.google.com/view/k2td-bcrc/nj-qp/rules"
+    },
+    {
       "id": "nm-qso-party",
       "version": 202701,
       "engineMin": 1,
@@ -627,6 +1060,34 @@
         "PH"
       ],
       "rulesURL": "https://www.newmexicoqsoparty.org/wp/details/rules/"
+    },
+    {
+      "id": "ny-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "4083504b0fc0c4bc9146386305c8aa3fa766990a81577234dcd9fc4d1fd5632b",
+      "url": "https://qsoledger.com/contests/RA/ny-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "New York QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "NY-QSO-PARTY",
+      "cabrilloContest": "NY-QSO-PARTY",
+      "sponsor": "NYQP committee",
+      "periods": [
+        {
+          "start": "2027-10-16T14:00:00Z",
+          "end": "2027-10-17T02:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://nyqp.org/wordpress/wp-content/uploads/2026/09/2026-New-York-QSO-Party-Rules-v1.1-2026-09-25.pdf"
     },
     {
       "id": "oh-qso-party",
@@ -714,6 +1175,33 @@
       "rulesURL": "https://quebecqsoparty.org/rules-quebec-qso-party/"
     },
     {
+      "id": "rac-winter",
+      "version": 202601,
+      "engineMin": 3,
+      "sha256": "ff4632b1c002e395c733d4c5b8c947478a363140451666b66977f72d0d9eecbe",
+      "url": "https://qsoledger.com/contests/RA/rac-winter@202601.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "RAC Canada Winter Contest",
+      "year": 2026,
+      "group": "rac-winter",
+      "family": "rac-canada",
+      "adifContestID": "RAC-CANADA-WINTER",
+      "cabrilloContest": "CANADA-WINTER",
+      "sponsor": "Radio Amateurs of Canada",
+      "periods": [
+        {
+          "start": "2026-12-27T00:00:00Z",
+          "end": "2026-12-28T00:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "PH"
+      ],
+      "rulesURL": "https://www.rac.ca/mivahih/2026/10/RAC_CanadaWinterContestRules_2026.pdf"
+    },
+    {
       "id": "route-66-ota",
       "version": 202701,
       "engineMin": 2,
@@ -737,6 +1225,34 @@
         "PH"
       ],
       "rulesURL": "https://w6jbt.org/"
+    },
+    {
+      "id": "tn-qso-party",
+      "version": 202701,
+      "engineMin": 1,
+      "sha256": "76e7d516562b245f964a880de0aaa66a4f136ef3e39cca84a6d94c7d5989ab7f",
+      "url": "https://qsoledger.com/contests/RA/tn-qso-party@202701.json",
+      "kind": "contest",
+      "status": "ready",
+      "name": "Tennessee QSO Party",
+      "year": 2027,
+      "group": "state-qso-party",
+      "family": "state-qso-party",
+      "adifContestID": "TN-QSO-PARTY",
+      "cabrilloContest": "TN-QSO-PARTY",
+      "sponsor": "Tennessee Contest Group",
+      "periods": [
+        {
+          "start": "2027-09-05T17:00:00Z",
+          "end": "2027-09-06T03:00:00Z"
+        }
+      ],
+      "modeGroups": [
+        "CW",
+        "DG",
+        "PH"
+      ],
+      "rulesURL": "https://tnqp.org/wp-content/uploads/2026/08/Tennessee-QSO-Party-2026-Rules.pdf"
     },
     {
       "id": "va-qso-party",

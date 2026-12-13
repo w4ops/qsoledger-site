@@ -1,0 +1,710 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "cq-ww-cw",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "CQ World-Wide DX Contest CW",
+  "sponsor": {
+    "name": "CQ Communications",
+    "url": "https://www.cq-amateur-radio.com/"
+  },
+  "year": 2027,
+  "adifContestID": "CQ-WW-CW",
+  "cabrilloContest": "CQ-WW-CW",
+  "source": {
+    "rulesURL": "https://www.cqww.com/rules.htm",
+    "rulesRetrieved": "2026-12-07",
+    "rulesEdition": "CQ WW DX Contest rules as published for 2026 (SSB Oct 24-25, CW Nov 28-29, 2026)",
+    "datesConfirmed": false,
+    "rulesProjected": true,
+    "datesSource": "Projected from the standing rule: last full weekend of November, 0000Z Saturday to 2400Z Sunday. 2027 rules not yet published."
+  },
+  "periods": [
+    {
+      "start": "2027-11-27T00:00:00Z",
+      "end": "2027-11-29T00:00:00Z"
+    }
+  ],
+  "modeGroups": {
+    "CW": [
+      "CW"
+    ]
+  },
+  "variants": [
+    {
+      "id": "all",
+      "label": "All stations"
+    }
+  ],
+  "ruleModules": [],
+  "openQuestions": [
+    "The 2027 rules are not published yet (checked 2026-12-07); exchange, QSO points, multipliers and score were verified against the 2026 rules. Re-read when the 2027 rules appear.",
+    "Same-country QSOs score 0 points but count for zone and country multipliers; the 0-point row sits first so those QSOs still reach the multiplier counters.",
+    "Country list is DXCC plus WAE plus IG9/IH9 (derive 'dxccWae'); the engine's country file must carry the WAE entities.",
+    "Maritime mobile (/MM) stations count for a zone only (countsWhen on countries).",
+    "Multi-single run/multiplier station rules (10-minute rule, multiplier station works only multipliers) are noted in operatingLimits but need the {tx} column and a station-role choice in setup.",
+    "Log-check penalties (busts, NIL) are applied by the sponsor and are not modelled."
+  ],
+  "group": "cq-ww",
+  "family": "cq-ww",
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "checklog",
+        "cabrillo": "CHECKLOG"
+      }
+    ],
+    "assisted": [
+      {
+        "id": "non-assisted",
+        "cabrillo": "NON-ASSISTED"
+      },
+      {
+        "id": "assisted",
+        "cabrillo": "ASSISTED"
+      }
+    ],
+    "band": [
+      {
+        "id": "all",
+        "label": "All band",
+        "cabrillo": "ALL"
+      },
+      {
+        "id": "b160m",
+        "label": "Single band 160m",
+        "cabrillo": "160M",
+        "bands": [
+          "160m"
+        ]
+      },
+      {
+        "id": "b80m",
+        "label": "Single band 80m",
+        "cabrillo": "80M",
+        "bands": [
+          "80m"
+        ]
+      },
+      {
+        "id": "b40m",
+        "label": "Single band 40m",
+        "cabrillo": "40M",
+        "bands": [
+          "40m"
+        ]
+      },
+      {
+        "id": "b20m",
+        "label": "Single band 20m",
+        "cabrillo": "20M",
+        "bands": [
+          "20m"
+        ]
+      },
+      {
+        "id": "b15m",
+        "label": "Single band 15m",
+        "cabrillo": "15M",
+        "bands": [
+          "15m"
+        ]
+      },
+      {
+        "id": "b10m",
+        "label": "Single band 10m",
+        "cabrillo": "10M",
+        "bands": [
+          "10m"
+        ]
+      }
+    ],
+    "transmitter": [
+      {
+        "id": "one",
+        "label": "Multi-single (MULTI-ONE)",
+        "cabrillo": "ONE"
+      },
+      {
+        "id": "two",
+        "label": "Multi-two",
+        "cabrillo": "TWO"
+      },
+      {
+        "id": "unlimited",
+        "label": "Multi-multi",
+        "cabrillo": "UNLIMITED"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "cabrillo": "FIXED"
+      },
+      {
+        "id": "distributed",
+        "label": "Multi-distributed",
+        "cabrillo": "DISTRIBUTED"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": 1500
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ],
+    "overlay": [
+      {
+        "id": "classic",
+        "label": "Classic overlay",
+        "cabrillo": "CLASSIC"
+      },
+      {
+        "id": "rookie",
+        "label": "Rookie overlay",
+        "cabrillo": "ROOKIE"
+      },
+      {
+        "id": "youth",
+        "label": "Youth overlay",
+        "cabrillo": "YOUTH"
+      }
+    ]
+  },
+  "operatingLimits": [
+    {
+      "categories": [
+        "two"
+      ],
+      "maxBandChangesPerHour": 8,
+      "notes": "Each of the two signals may make at most 8 band changes per clock hour."
+    },
+    {
+      "categories": [
+        "one"
+      ],
+      "minBandDwellMinutes": 10,
+      "notes": "10-minute rule for the run station; a second (multiplier) signal may work only multipliers on another band."
+    }
+  ],
+  "exchange": {
+    "sent": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_SENT",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "zone",
+        "label": "Zone",
+        "kind": "domain",
+        "domains": [
+          "cq-zones"
+        ],
+        "required": true,
+        "adif": "MY_CQ_ZONE",
+        "cabrilloWidth": 6
+      }
+    ],
+    "received": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_RCVD",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "zone",
+        "label": "Zone",
+        "kind": "domain",
+        "domains": [
+          "cq-zones"
+        ],
+        "required": true,
+        "adif": "CQZ",
+        "cabrilloWidth": 6
+      }
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band"
+    ],
+    "locationSensitive": false
+  },
+  "points": [
+    {
+      "when": {
+        "same": "dxccWae"
+      },
+      "points": 0
+    },
+    {
+      "when": {
+        "not": {
+          "same": "continent"
+        }
+      },
+      "points": 3
+    },
+    {
+      "when": {
+        "allOf": [
+          {
+            "derived": "my.continent",
+            "in": [
+              "=NA"
+            ]
+          },
+          {
+            "derived": "their.continent",
+            "in": [
+              "=NA"
+            ]
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "points": 1
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "zones",
+      "label": "CQ zones",
+      "field": "rcvd.zone",
+      "domains": [
+        "cq-zones"
+      ],
+      "per": "band"
+    },
+    {
+      "id": "countries",
+      "label": "Countries (DXCC + WAE)",
+      "derive": "dxccWae",
+      "domains": [
+        "@dxcc-wae"
+      ],
+      "per": "band",
+      "countsWhen": {
+        "not": {
+          "callSuffix": [
+            "MM"
+          ]
+        }
+      }
+    }
+  ],
+  "bonuses": [],
+  "score": {
+    "formula": "qsoPoints * multipliers"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.zone:6} {call:13} {rcvd.rst:3} {rcvd.zone:6} {tx}",
+    "modeMap": {
+      "CW": "CW",
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.rst",
+      "rcvd.zone"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.zone",
+      "domain": "cq-zones",
+      "columns": 10,
+      "per": "band",
+      "label": "Zones x bands"
+    },
+    "extraWorkedGrids": [
+      {
+        "derive": "dxccWae",
+        "domain": "@dxcc-wae",
+        "columns": 10,
+        "per": "band",
+        "groupBy": "continent",
+        "label": "Countries x bands"
+      }
+    ],
+    "panels": [
+      {
+        "kind": "neededBands",
+        "label": "Needed",
+        "multipliers": [
+          "zones",
+          "countries"
+        ],
+        "notes": "For the call being typed: its country and zone (zone pre-filled from the call), and on which bands each is still a new multiplier."
+      }
+    ]
+  },
+  "messages": {
+    "cutNumbers": {
+      "0": "T",
+      "9": "N"
+    },
+    "run": [
+      {
+        "key": "F1",
+        "label": "CQ",
+        "cw": "CQ TEST {MYCALL} {MYCALL} TEST",
+        "voice": {
+          "slot": "cq",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "{CALL} {sent.rst} {sent.zone}",
+        "voice": {
+          "slot": "exchange",
+          "live": "before",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "cw": "TU {MYCALL} TEST",
+        "voice": {
+          "slot": "tu",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F4",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F5",
+        "label": "His call",
+        "cw": "{CALL}",
+        "voice": {
+          "slot": "his-call",
+          "live": "only",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {sent.zone} {sent.zone}",
+        "voice": {
+          "slot": "repeat",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F8",
+        "label": "Zone?",
+        "cw": "ZONE?",
+        "voice": {
+          "slot": "zone-query",
+          "live": "none"
+        }
+      }
+    ],
+    "sp": [
+      {
+        "key": "F1",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "TU {sent.rst} {sent.zone}",
+        "voice": {
+          "slot": "exchange",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {sent.zone} {sent.zone}",
+        "voice": {
+          "slot": "repeat",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "cq-zones",
+      "title": "CQ zones",
+      "notes": "The 40 CQ zones (CQ WAZ map). Exchanged as a number; one-digit zones are often sent with a leading zero (05), stored without it.",
+      "entries": [
+        {
+          "code": "1",
+          "name": "CQ zone 1",
+          "aliases": [
+            "01"
+          ]
+        },
+        {
+          "code": "2",
+          "name": "CQ zone 2",
+          "aliases": [
+            "02"
+          ]
+        },
+        {
+          "code": "3",
+          "name": "CQ zone 3",
+          "aliases": [
+            "03"
+          ]
+        },
+        {
+          "code": "4",
+          "name": "CQ zone 4",
+          "aliases": [
+            "04"
+          ]
+        },
+        {
+          "code": "5",
+          "name": "CQ zone 5",
+          "aliases": [
+            "05"
+          ]
+        },
+        {
+          "code": "6",
+          "name": "CQ zone 6",
+          "aliases": [
+            "06"
+          ]
+        },
+        {
+          "code": "7",
+          "name": "CQ zone 7",
+          "aliases": [
+            "07"
+          ]
+        },
+        {
+          "code": "8",
+          "name": "CQ zone 8",
+          "aliases": [
+            "08"
+          ]
+        },
+        {
+          "code": "9",
+          "name": "CQ zone 9",
+          "aliases": [
+            "09"
+          ]
+        },
+        {
+          "code": "10",
+          "name": "CQ zone 10"
+        },
+        {
+          "code": "11",
+          "name": "CQ zone 11"
+        },
+        {
+          "code": "12",
+          "name": "CQ zone 12"
+        },
+        {
+          "code": "13",
+          "name": "CQ zone 13"
+        },
+        {
+          "code": "14",
+          "name": "CQ zone 14"
+        },
+        {
+          "code": "15",
+          "name": "CQ zone 15"
+        },
+        {
+          "code": "16",
+          "name": "CQ zone 16"
+        },
+        {
+          "code": "17",
+          "name": "CQ zone 17"
+        },
+        {
+          "code": "18",
+          "name": "CQ zone 18"
+        },
+        {
+          "code": "19",
+          "name": "CQ zone 19"
+        },
+        {
+          "code": "20",
+          "name": "CQ zone 20"
+        },
+        {
+          "code": "21",
+          "name": "CQ zone 21"
+        },
+        {
+          "code": "22",
+          "name": "CQ zone 22"
+        },
+        {
+          "code": "23",
+          "name": "CQ zone 23"
+        },
+        {
+          "code": "24",
+          "name": "CQ zone 24"
+        },
+        {
+          "code": "25",
+          "name": "CQ zone 25"
+        },
+        {
+          "code": "26",
+          "name": "CQ zone 26"
+        },
+        {
+          "code": "27",
+          "name": "CQ zone 27"
+        },
+        {
+          "code": "28",
+          "name": "CQ zone 28"
+        },
+        {
+          "code": "29",
+          "name": "CQ zone 29"
+        },
+        {
+          "code": "30",
+          "name": "CQ zone 30"
+        },
+        {
+          "code": "31",
+          "name": "CQ zone 31"
+        },
+        {
+          "code": "32",
+          "name": "CQ zone 32"
+        },
+        {
+          "code": "33",
+          "name": "CQ zone 33"
+        },
+        {
+          "code": "34",
+          "name": "CQ zone 34"
+        },
+        {
+          "code": "35",
+          "name": "CQ zone 35"
+        },
+        {
+          "code": "36",
+          "name": "CQ zone 36"
+        },
+        {
+          "code": "37",
+          "name": "CQ zone 37"
+        },
+        {
+          "code": "38",
+          "name": "CQ zone 38"
+        },
+        {
+          "code": "39",
+          "name": "CQ zone 39"
+        },
+        {
+          "code": "40",
+          "name": "CQ zone 40"
+        }
+      ]
+    }
+  ]
+}

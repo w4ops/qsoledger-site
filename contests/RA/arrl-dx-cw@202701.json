@@ -1,0 +1,855 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "arrl-dx-cw",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "ARRL International DX Contest, CW",
+  "sponsor": {
+    "name": "ARRL",
+    "url": "https://www.arrl.org/arrl-dx"
+  },
+  "year": 2027,
+  "adifContestID": "ARRL-DX-CW",
+  "cabrilloContest": "ARRL-DX-CW",
+  "group": "arrl-dx",
+  "family": "arrl-dx",
+  "source": {
+    "rulesURL": "https://contests.arrl.org/ContestRules/DX-Rules.pdf",
+    "rulesRetrieved": "2026-12-13",
+    "rulesEdition": "ARRL International DX Contest Rules Version 2.0",
+    "datesConfirmed": true,
+    "datesSource": "Rules: third full weekend in February, 0000 UTC Saturday through 2359 UTC Sunday (Feb 20-21, 2027)",
+    "discoveryURL": "https://www.arrl.org/arrl-dx"
+  },
+  "periods": [
+    {
+      "start": "2027-02-20T00:00:00Z",
+      "end": "2027-02-22T00:00:00Z"
+    }
+  ],
+  "modeGroups": {
+    "CW": [
+      "CW"
+    ]
+  },
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multioperator",
+        "cabrillo": "MULTI-OP"
+      },
+      {
+        "id": "checklog",
+        "cabrillo": "CHECKLOG"
+      }
+    ],
+    "assisted": [
+      {
+        "id": "non-assisted",
+        "label": "Not assisted",
+        "cabrillo": "NON-ASSISTED"
+      },
+      {
+        "id": "assisted",
+        "label": "Single operator unlimited (spotting)",
+        "cabrillo": "ASSISTED"
+      }
+    ],
+    "band": [
+      {
+        "id": "all",
+        "label": "All band",
+        "cabrillo": "ALL"
+      },
+      {
+        "id": "b160m",
+        "label": "Single band 160m",
+        "cabrillo": "160M",
+        "bands": [
+          "160m"
+        ]
+      },
+      {
+        "id": "b80m",
+        "label": "Single band 80m",
+        "cabrillo": "80M",
+        "bands": [
+          "80m"
+        ]
+      },
+      {
+        "id": "b40m",
+        "label": "Single band 40m",
+        "cabrillo": "40M",
+        "bands": [
+          "40m"
+        ]
+      },
+      {
+        "id": "b20m",
+        "label": "Single band 20m",
+        "cabrillo": "20M",
+        "bands": [
+          "20m"
+        ]
+      },
+      {
+        "id": "b15m",
+        "label": "Single band 15m",
+        "cabrillo": "15M",
+        "bands": [
+          "15m"
+        ]
+      },
+      {
+        "id": "b10m",
+        "label": "Single band 10m",
+        "cabrillo": "10M",
+        "bands": [
+          "10m"
+        ]
+      }
+    ],
+    "transmitter": [
+      {
+        "id": "one",
+        "label": "Multioperator, single transmitter",
+        "cabrillo": "ONE"
+      },
+      {
+        "id": "two",
+        "label": "Multioperator, two transmitter",
+        "cabrillo": "TWO"
+      },
+      {
+        "id": "unlimited",
+        "label": "Multioperator, multitransmitter",
+        "cabrillo": "UNLIMITED"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": 1500
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ],
+    "overlay": [
+      {
+        "id": "limited-antenna",
+        "label": "Limited antennas overlay"
+      }
+    ]
+  },
+  "operatingLimits": [
+    {
+      "categories": [
+        "one"
+      ],
+      "maxBandChangesPerHour": 10,
+      "notes": "Multioperator, single transmitter: at most 10 band changes per clock hour."
+    },
+    {
+      "categories": [
+        "two"
+      ],
+      "maxBandChangesPerHour": 6,
+      "notes": "Multioperator, two transmitter: at most 6 band changes per clock hour per transmitter."
+    }
+  ],
+  "domains": [
+    {
+      "id": "arrldx-ve",
+      "title": "Canadian provinces and territories, with Labrador separate (ARRL DX rule 5.2.3)",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland",
+          "aliases": [
+            "NF"
+          ]
+        },
+        {
+          "code": "LB",
+          "name": "Labrador"
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "exchange": {
+    "sent": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_SENT",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "exch",
+        "label": "State/Prov",
+        "kind": "domain",
+        "domains": [
+          "us-states",
+          "arrldx-ve"
+        ],
+        "required": true,
+        "adif": "STX_STRING",
+        "cabrilloWidth": 6
+      }
+    ],
+    "received": [
+      {
+        "id": "rst",
+        "label": "RST",
+        "kind": "rst",
+        "required": true,
+        "adif": "RST_RCVD",
+        "cabrilloWidth": 3,
+        "cwCut": true
+      },
+      {
+        "id": "exch",
+        "label": "Power",
+        "kind": "text",
+        "pattern": "[0-9]{1,4}|[0-9]?[A-Z]{1,3}",
+        "required": true,
+        "adif": "SRX_STRING",
+        "cabrilloWidth": 6
+      }
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band"
+    ],
+    "locationSensitive": false
+  },
+  "points": [
+    {
+      "points": 3
+    }
+  ],
+  "multipliers": [
+    {
+      "id": "countries",
+      "label": "DXCC entities",
+      "derive": "dxcc",
+      "domains": [
+        "@dxcc-entity"
+      ],
+      "per": "band",
+      "excludeEntities": [
+        "United States",
+        "Canada"
+      ]
+    }
+  ],
+  "bonuses": [],
+  "score": {
+    "formula": "qsoPoints * multipliers"
+  },
+  "variants": [
+    {
+      "id": "wve",
+      "label": "W/VE (state or province)",
+      "appliesWhen": {
+        "derived": "my.dxcc",
+        "in": [
+          "=K",
+          "=VE"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3,
+            "cwCut": true
+          },
+          {
+            "id": "exch",
+            "label": "State/Prov",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "arrldx-ve"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3,
+            "cwCut": true
+          },
+          {
+            "id": "exch",
+            "label": "Power",
+            "kind": "text",
+            "pattern": "[0-9]{1,4}|[0-9]?[A-Z]{1,3}",
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "multipliers": [
+        {
+          "id": "countries",
+          "label": "DXCC entities",
+          "derive": "dxcc",
+          "domains": [
+            "@dxcc-entity"
+          ],
+          "per": "band",
+          "excludeEntities": [
+            "United States",
+            "Canada"
+          ]
+        }
+      ],
+      "qsoCountsWhen": {
+        "not": {
+          "derived": "their.dxcc",
+          "in": [
+            "=K",
+            "=VE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dx",
+      "label": "DX (power)",
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3,
+            "cwCut": true
+          },
+          {
+            "id": "exch",
+            "label": "Power",
+            "kind": "text",
+            "pattern": "[0-9]{1,4}|[0-9]?[A-Z]{1,3}",
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3,
+            "cwCut": true
+          },
+          {
+            "id": "exch",
+            "label": "State/Prov",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "arrldx-ve"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "multipliers": [
+        {
+          "id": "states-provinces",
+          "label": "US states, DC, provinces and Labrador",
+          "field": "rcvd.exch",
+          "domains": [
+            "us-states",
+            "arrldx-ve"
+          ],
+          "per": "band",
+          "exclude": [
+            "AK",
+            "HI"
+          ]
+        }
+      ],
+      "qsoCountsWhen": {
+        "derived": "their.dxcc",
+        "in": [
+          "=K",
+          "=VE"
+        ]
+      }
+    }
+  ],
+  "ruleModules": [],
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.exch:6} {call:13} {rcvd.rst:3} {rcvd.exch:6} {tx:1}",
+    "modeMap": {
+      "CW": "CW"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.rst",
+      "rcvd.exch"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "derive": "dxcc",
+      "columns": 10,
+      "per": "band",
+      "label": "DXCC x band"
+    }
+  },
+  "messages": {
+    "cutNumbers": {
+      "0": "T",
+      "9": "N"
+    },
+    "run": [
+      {
+        "key": "F1",
+        "label": "CQ",
+        "cw": "CQ TEST {MYCALL} {MYCALL} TEST",
+        "voice": {
+          "slot": "cq",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "{CALL} {sent.rst} {sent.exch}",
+        "voice": {
+          "slot": "exchange",
+          "live": "before",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F3",
+        "label": "TU",
+        "cw": "TU {MYCALL} TEST",
+        "voice": {
+          "slot": "tu",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F4",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F5",
+        "label": "His call",
+        "cw": "{CALL}",
+        "voice": {
+          "slot": "his-call",
+          "live": "only",
+          "prompt": "{CALL}"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {sent.exch} {sent.exch}",
+        "voice": {
+          "slot": "repeat",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F8",
+        "label": "QTH?",
+        "cw": "QTH?",
+        "voice": {
+          "slot": "qth-query",
+          "live": "none"
+        }
+      }
+    ],
+    "sp": [
+      {
+        "key": "F1",
+        "label": "My call",
+        "cw": "{MYCALL}",
+        "voice": {
+          "slot": "my-call",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F2",
+        "label": "Exch",
+        "cw": "TU {sent.rst} {sent.exch}",
+        "voice": {
+          "slot": "exchange",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F6",
+        "label": "Repeat",
+        "cw": "{sent.rst} {sent.exch} {sent.exch}",
+        "voice": {
+          "slot": "repeat",
+          "live": "none"
+        }
+      },
+      {
+        "key": "F7",
+        "label": "AGN?",
+        "cw": "AGN?",
+        "voice": {
+          "slot": "agn",
+          "live": "none"
+        }
+      }
+    ]
+  },
+  "openQuestions": [
+    "W/VE stations (the 48 states, DC and Canada) work only DX and send a state or province; DX stations, including KH6, KL7, CY9 and CY0, work only W/VE and send their power (variant 'dx'). QSOs between two W/VE or two DX stations are logged but don't count.",
+    "W/VE multipliers are DXCC entities except the USA and Canada (KH6 and KL7 count); DX multipliers are the 48 states, DC, the provinces and territories, with Labrador (LB) separate from NL.",
+    "Power is accepted as a number or abbreviation (100, KW, 1K, 5H); it is not checked further.",
+    "The Phone weekend (first full weekend of March) is a separate contest file.",
+    "Single-band entries count only QSOs on the entered band; the category limits the bands."
+  ]
+}

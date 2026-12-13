@@ -1,0 +1,803 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "mdc-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Maryland-DC QSO Party",
+  "sponsor": {
+    "name": "Anne Arundel Radio Club (W3VPR)",
+    "url": "https://www.w3vpr.org/wp/"
+  },
+  "year": 2027,
+  "adifContestID": "MD-QSO-PARTY",
+  "cabrilloContest": "MDC-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://w3vpr.org/wp/wp-content/uploads/2026/05/MDCQSOPartyRules_Revised_8-06-24_ras_v5.pdf",
+    "rulesRetrieved": "2026-12-07",
+    "rulesEdition": "Rules revised 06 AUG 2024 (v.5), current sponsor PDF posted 2026-05",
+    "datesConfirmed": false,
+    "datesSource": "Sponsor rule 2: single 14-hour period starting the second Saturday in August at 1400 UTC, ending 0400 UTC Sunday -> 2027-08-14. No 2027 date announced by the sponsor; the 2026 event was 8 Aug.",
+    "discoveryURL": "https://www.contestcalendar.com/stateparties.php"
+  },
+  "periods": [
+    {
+      "start": "2027-08-14T14:00:00Z",
+      "end": "2027-08-15T04:00:00Z"
+    }
+  ],
+  "bands": [
+    "160m",
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m"
+  ],
+  "categories": {
+    "station": [
+      {
+        "id": "club",
+        "label": "Club (single or multi-op, one fixed location)",
+        "cabrillo": "FIXED",
+        "multiplier": 1
+      },
+      {
+        "id": "rover",
+        "label": "Rover (MDC, 3+ MDC locations)",
+        "cabrillo": "ROVER",
+        "multiplier": 4,
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "portable",
+        "label": "Portable",
+        "cabrillo": "PORTABLE",
+        "multiplier": 3
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile",
+        "cabrillo": "MOBILE",
+        "multiplier": 2
+      },
+      {
+        "id": "fixed",
+        "label": "Fixed (single op, single transmitter)",
+        "cabrillo": "FIXED",
+        "multiplier": 1
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null,
+        "multiplier": 1
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100,
+        "multiplier": 2
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5,
+        "multiplier": 3
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "mdc-jurisdictions",
+      "title": "Maryland counties, Baltimore City and Washington DC (sponsor Table 1 abbreviations)",
+      "entries": [
+        {
+          "code": "ALY",
+          "name": "Allegany"
+        },
+        {
+          "code": "ANA",
+          "name": "Anne Arundel"
+        },
+        {
+          "code": "BAL",
+          "name": "Baltimore City"
+        },
+        {
+          "code": "BCT",
+          "name": "Baltimore County"
+        },
+        {
+          "code": "CLV",
+          "name": "Calvert"
+        },
+        {
+          "code": "CLN",
+          "name": "Caroline"
+        },
+        {
+          "code": "CRL",
+          "name": "Carroll"
+        },
+        {
+          "code": "CEC",
+          "name": "Cecil"
+        },
+        {
+          "code": "CHS",
+          "name": "Charles"
+        },
+        {
+          "code": "DRC",
+          "name": "Dorchester"
+        },
+        {
+          "code": "FRD",
+          "name": "Frederick"
+        },
+        {
+          "code": "GAR",
+          "name": "Garrett"
+        },
+        {
+          "code": "HFD",
+          "name": "Harford"
+        },
+        {
+          "code": "HWD",
+          "name": "Howard"
+        },
+        {
+          "code": "KEN",
+          "name": "Kent"
+        },
+        {
+          "code": "MON",
+          "name": "Montgomery"
+        },
+        {
+          "code": "PGE",
+          "name": "Prince George's"
+        },
+        {
+          "code": "QAN",
+          "name": "Queen Anne's"
+        },
+        {
+          "code": "STM",
+          "name": "St. Mary's"
+        },
+        {
+          "code": "SMR",
+          "name": "Somerset"
+        },
+        {
+          "code": "TAL",
+          "name": "Talbot"
+        },
+        {
+          "code": "WAS",
+          "name": "Washington"
+        },
+        {
+          "code": "WIC",
+          "name": "Wicomico"
+        },
+        {
+          "code": "WRC",
+          "name": "Worcester"
+        },
+        {
+          "code": "WDC",
+          "name": "Washington DC"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Maryland-DC",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "mdc-jurisdictions"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "mdc-jurisdictions"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "mdc-jurisdictions",
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 3
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "jurisdictions",
+          "label": "Maryland counties, Baltimore City, DC",
+          "field": "rcvd.loc",
+          "domains": [
+            "mdc-jurisdictions"
+          ],
+          "per": "once"
+        },
+        {
+          "id": "states",
+          "label": "US states other than Maryland",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "once",
+          "exclude": [
+            "MD",
+            "DC"
+          ]
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "once"
+        },
+        {
+          "id": "dxcc",
+          "label": "DXCC entities",
+          "derive": "dxcc",
+          "domains": [
+            "@dxcc-entity"
+          ],
+          "per": "once",
+          "excludeEntities": [
+            "United States",
+            "Canada",
+            "Hawaii",
+            "Alaska"
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "w3vpr",
+          "label": "Worked W3VPR (one time)",
+          "kind": "qsoWith",
+          "calls": [
+            "W3VPR"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "all-25",
+          "label": "Worked all 25 MDC jurisdictions",
+          "kind": "manual",
+          "points": 500,
+          "maxCount": 1
+        },
+        {
+          "id": "thirteen",
+          "label": "Worked 13 of 25 MDC jurisdictions (instead of the 500-point bonus)",
+          "kind": "manual",
+          "points": 250,
+          "maxCount": 1
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Maryland-DC",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "mdc-jurisdictions"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "mdc-jurisdictions"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "@dxcc-prefix"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "mdc-jurisdictions"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 1
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 3
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "jurisdictions",
+          "label": "Maryland counties, Baltimore City, DC",
+          "field": "rcvd.loc",
+          "domains": [
+            "mdc-jurisdictions"
+          ],
+          "per": "once"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "w3vpr",
+          "label": "Worked W3VPR (one time)",
+          "kind": "qsoWith",
+          "calls": [
+            "W3VPR"
+          ],
+          "points": 50,
+          "maxCount": 1
+        },
+        {
+          "id": "all-25",
+          "label": "Worked all 25 MDC jurisdictions",
+          "kind": "manual",
+          "points": 500,
+          "maxCount": 1
+        },
+        {
+          "id": "thirteen",
+          "label": "Worked 13 of 25 MDC jurisdictions (instead of the 500-point bonus)",
+          "kind": "manual",
+          "points": 250,
+          "maxCount": 1
+        }
+      ]
+    }
+  ],
+  "score": {
+    "formula": "qsoPoints * powerMultiplier * multipliers + bonusPoints"
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 5,
+      "per": "none"
+    }
+  },
+  "ruleModules": [],
+  "openQuestions": [
+    "The sponsor has not published 2027 rules; scoring was verified against the current rules PDF (revised 06 AUG 2024, v.5). Re-read when a newer edition is posted.",
+    "Dates conflict: sponsor rule 2 says the second Saturday in August (2027-08-14 1400Z-0400Z); WA7BNM projects 31 Jul 2027. Sponsor rule used.",
+    "Rule 20e: (Contact Points) x (Maximum Power Multiplier) x (Station Category Multiplier) x (State Multiplier); the station (Club 1, Rover 4, Portable 3, Mobile 2, Fixed 1) and power (QRP 3, Low 2, High 1) category multipliers multiply together into powerMultiplier.",
+    "Multipliers count once per contest (not per band or mode), though QSOs count once per band per mode.",
+    "Jurisdiction bonus is tiered: 500 points for all 25 or 250 points for 13 of 25 (claim one, not both); entered as manual bonuses.",
+    "DX stations send their country name; logged here as a DXCC prefix, with the entity derived from the call sign.",
+    "Non-MDC stations may not count Maryland as a state; DC is a jurisdiction (WDC), not a state, for MDC stations.",
+    "Rules link supplied (2025/12/21 post) returns 404; the sponsor's current rules PDF was used.",
+    "The exchange is call sign and location only (rule 7); no signal report is sent or logged."
+  ],
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.loc:6} {call:13} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  }
+}

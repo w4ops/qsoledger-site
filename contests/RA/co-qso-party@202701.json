@@ -1,0 +1,983 @@
+{
+  "format": 2,
+  "kind": "contest",
+  "id": "co-qso-party",
+  "version": 202701,
+  "engineMin": 1,
+  "status": "ready",
+  "name": "Colorado QSO Party",
+  "sponsor": {
+    "name": "Colorado QSO Party committee",
+    "url": "https://coloradoqsoparty.org/"
+  },
+  "year": 2027,
+  "adifContestID": "CO-QSO-PARTY",
+  "cabrilloContest": "CO-QSO-PARTY",
+  "source": {
+    "rulesURL": "https://coloradoqsoparty.org/getting-started/rules/",
+    "rulesRetrieved": "2026-12-07",
+    "rulesEdition": "2026 rules (revised 2026-08-24)",
+    "datesConfirmed": true,
+    "datesSource": "Sponsor home page: 'Saturday, September 11, 2027'. Times per the 2026 rules (1400Z Saturday to 0359Z Sunday; second Saturday of September from 2026 on)."
+  },
+  "periods": [
+    {
+      "start": "2027-09-11T14:00:00Z",
+      "end": "2027-09-12T04:00:00Z"
+    }
+  ],
+  "bands": [
+    "80m",
+    "40m",
+    "20m",
+    "15m",
+    "10m",
+    "6m",
+    "2m"
+  ],
+  "categories": {
+    "operator": [
+      {
+        "id": "single-op",
+        "label": "Single operator",
+        "cabrillo": "SINGLE-OP"
+      },
+      {
+        "id": "multi-op",
+        "label": "Multi-operator",
+        "cabrillo": "MULTI-OP"
+      }
+    ],
+    "station": [
+      {
+        "id": "fixed",
+        "label": "Fixed (Colorado)",
+        "cabrillo": "FIXED",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile (Colorado, low power only)",
+        "cabrillo": "MOBILE",
+        "variants": [
+          "in-state"
+        ]
+      },
+      {
+        "id": "portable",
+        "label": "Portable (Colorado, QRP or low power)",
+        "cabrillo": "PORTABLE",
+        "variants": [
+          "in-state"
+        ]
+      }
+    ],
+    "mode": [
+      {
+        "id": "cw",
+        "label": "CW",
+        "cabrillo": "CW"
+      },
+      {
+        "id": "ph",
+        "label": "Phone",
+        "cabrillo": "SSB"
+      },
+      {
+        "id": "mixed",
+        "label": "Mixed",
+        "cabrillo": "MIXED"
+      }
+    ],
+    "power": [
+      {
+        "id": "high",
+        "cabrillo": "HIGH",
+        "maxWatts": null
+      },
+      {
+        "id": "low",
+        "cabrillo": "LOW",
+        "maxWatts": 100
+      },
+      {
+        "id": "qrp",
+        "cabrillo": "QRP",
+        "maxWatts": 5
+      }
+    ]
+  },
+  "domains": [
+    {
+      "id": "co-counties",
+      "title": "Colorado counties (sponsor three-letter abbreviations)",
+      "entries": [
+        {
+          "code": "ADA",
+          "name": "Adams"
+        },
+        {
+          "code": "ALA",
+          "name": "Alamosa"
+        },
+        {
+          "code": "ARA",
+          "name": "Arapahoe"
+        },
+        {
+          "code": "ARC",
+          "name": "Archuleta"
+        },
+        {
+          "code": "BAC",
+          "name": "Baca"
+        },
+        {
+          "code": "BEN",
+          "name": "Bent"
+        },
+        {
+          "code": "BOU",
+          "name": "Boulder"
+        },
+        {
+          "code": "BRO",
+          "name": "Broomfield"
+        },
+        {
+          "code": "CHA",
+          "name": "Chaffee"
+        },
+        {
+          "code": "CHE",
+          "name": "Cheyenne"
+        },
+        {
+          "code": "CLC",
+          "name": "Clear Creek"
+        },
+        {
+          "code": "CON",
+          "name": "Conejos"
+        },
+        {
+          "code": "COS",
+          "name": "Costilla"
+        },
+        {
+          "code": "CRO",
+          "name": "Crowley"
+        },
+        {
+          "code": "CUS",
+          "name": "Custer"
+        },
+        {
+          "code": "DEL",
+          "name": "Delta"
+        },
+        {
+          "code": "DEN",
+          "name": "Denver"
+        },
+        {
+          "code": "DOL",
+          "name": "Dolores"
+        },
+        {
+          "code": "DOU",
+          "name": "Douglas"
+        },
+        {
+          "code": "EAG",
+          "name": "Eagle"
+        },
+        {
+          "code": "ELP",
+          "name": "El Paso"
+        },
+        {
+          "code": "ELB",
+          "name": "Elbert"
+        },
+        {
+          "code": "FRE",
+          "name": "Fremont"
+        },
+        {
+          "code": "GAR",
+          "name": "Garfield"
+        },
+        {
+          "code": "GIL",
+          "name": "Gilpin"
+        },
+        {
+          "code": "GRA",
+          "name": "Grand"
+        },
+        {
+          "code": "GUN",
+          "name": "Gunnison"
+        },
+        {
+          "code": "HIN",
+          "name": "Hinsdale"
+        },
+        {
+          "code": "HUE",
+          "name": "Huerfano"
+        },
+        {
+          "code": "JAC",
+          "name": "Jackson"
+        },
+        {
+          "code": "JEF",
+          "name": "Jefferson"
+        },
+        {
+          "code": "KIO",
+          "name": "Kiowa"
+        },
+        {
+          "code": "KIC",
+          "name": "Kit Carson"
+        },
+        {
+          "code": "LAK",
+          "name": "Lake"
+        },
+        {
+          "code": "LAP",
+          "name": "La Plata"
+        },
+        {
+          "code": "LAR",
+          "name": "Larimer"
+        },
+        {
+          "code": "LAA",
+          "name": "Las Animas"
+        },
+        {
+          "code": "LIN",
+          "name": "Lincoln"
+        },
+        {
+          "code": "LOG",
+          "name": "Logan"
+        },
+        {
+          "code": "MES",
+          "name": "Mesa"
+        },
+        {
+          "code": "MIN",
+          "name": "Mineral"
+        },
+        {
+          "code": "MOF",
+          "name": "Moffat"
+        },
+        {
+          "code": "MON",
+          "name": "Montezuma"
+        },
+        {
+          "code": "MOT",
+          "name": "Montrose"
+        },
+        {
+          "code": "MOR",
+          "name": "Morgan"
+        },
+        {
+          "code": "OTE",
+          "name": "Otero"
+        },
+        {
+          "code": "OUR",
+          "name": "Ouray"
+        },
+        {
+          "code": "PAR",
+          "name": "Park"
+        },
+        {
+          "code": "PHI",
+          "name": "Phillips"
+        },
+        {
+          "code": "PIT",
+          "name": "Pitkin"
+        },
+        {
+          "code": "PRO",
+          "name": "Prowers"
+        },
+        {
+          "code": "PUE",
+          "name": "Pueblo"
+        },
+        {
+          "code": "RIB",
+          "name": "Rio Blanco"
+        },
+        {
+          "code": "RIG",
+          "name": "Rio Grande"
+        },
+        {
+          "code": "ROU",
+          "name": "Routt"
+        },
+        {
+          "code": "SAG",
+          "name": "Saguache"
+        },
+        {
+          "code": "SAJ",
+          "name": "San Juan"
+        },
+        {
+          "code": "SAM",
+          "name": "San Miguel"
+        },
+        {
+          "code": "SED",
+          "name": "Sedgwick"
+        },
+        {
+          "code": "SUM",
+          "name": "Summit"
+        },
+        {
+          "code": "TEL",
+          "name": "Teller"
+        },
+        {
+          "code": "WAS",
+          "name": "Washington"
+        },
+        {
+          "code": "WEL",
+          "name": "Weld"
+        },
+        {
+          "code": "YUM",
+          "name": "Yuma"
+        }
+      ]
+    },
+    {
+      "id": "ca-provinces",
+      "title": "Canadian provinces and territories (13, Canada Post abbreviations)",
+      "notes": "Aliases are spellings some sponsors accept in the exchange; a contest that treats an alias as its own multiplier (Quebec: NF and LB) defines a local domain instead.",
+      "entries": [
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "aliases": [
+            "NF",
+            "LB"
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia"
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island"
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick"
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "aliases": [
+            "PQ"
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario"
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba"
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan"
+        },
+        {
+          "code": "AB",
+          "name": "Alberta"
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia"
+        },
+        {
+          "code": "YT",
+          "name": "Yukon"
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "aliases": [
+            "NWT"
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut"
+        }
+      ]
+    },
+    {
+      "id": "us-states",
+      "title": "US states and the District of Columbia (USPS abbreviations)",
+      "notes": "50 states plus DC. DC carries isState=false so a contest can exclude it or fold it into MD.",
+      "entries": [
+        {
+          "code": "AL",
+          "name": "Alabama"
+        },
+        {
+          "code": "AK",
+          "name": "Alaska"
+        },
+        {
+          "code": "AZ",
+          "name": "Arizona"
+        },
+        {
+          "code": "AR",
+          "name": "Arkansas"
+        },
+        {
+          "code": "CA",
+          "name": "California"
+        },
+        {
+          "code": "CO",
+          "name": "Colorado"
+        },
+        {
+          "code": "CT",
+          "name": "Connecticut"
+        },
+        {
+          "code": "DE",
+          "name": "Delaware"
+        },
+        {
+          "code": "DC",
+          "name": "District of Columbia",
+          "isState": false
+        },
+        {
+          "code": "FL",
+          "name": "Florida"
+        },
+        {
+          "code": "GA",
+          "name": "Georgia"
+        },
+        {
+          "code": "HI",
+          "name": "Hawaii"
+        },
+        {
+          "code": "ID",
+          "name": "Idaho"
+        },
+        {
+          "code": "IL",
+          "name": "Illinois"
+        },
+        {
+          "code": "IN",
+          "name": "Indiana"
+        },
+        {
+          "code": "IA",
+          "name": "Iowa"
+        },
+        {
+          "code": "KS",
+          "name": "Kansas"
+        },
+        {
+          "code": "KY",
+          "name": "Kentucky"
+        },
+        {
+          "code": "LA",
+          "name": "Louisiana"
+        },
+        {
+          "code": "ME",
+          "name": "Maine"
+        },
+        {
+          "code": "MD",
+          "name": "Maryland"
+        },
+        {
+          "code": "MA",
+          "name": "Massachusetts"
+        },
+        {
+          "code": "MI",
+          "name": "Michigan"
+        },
+        {
+          "code": "MN",
+          "name": "Minnesota"
+        },
+        {
+          "code": "MS",
+          "name": "Mississippi"
+        },
+        {
+          "code": "MO",
+          "name": "Missouri"
+        },
+        {
+          "code": "MT",
+          "name": "Montana"
+        },
+        {
+          "code": "NE",
+          "name": "Nebraska"
+        },
+        {
+          "code": "NV",
+          "name": "Nevada"
+        },
+        {
+          "code": "NH",
+          "name": "New Hampshire"
+        },
+        {
+          "code": "NJ",
+          "name": "New Jersey"
+        },
+        {
+          "code": "NM",
+          "name": "New Mexico"
+        },
+        {
+          "code": "NY",
+          "name": "New York"
+        },
+        {
+          "code": "NC",
+          "name": "North Carolina"
+        },
+        {
+          "code": "ND",
+          "name": "North Dakota"
+        },
+        {
+          "code": "OH",
+          "name": "Ohio"
+        },
+        {
+          "code": "OK",
+          "name": "Oklahoma"
+        },
+        {
+          "code": "OR",
+          "name": "Oregon"
+        },
+        {
+          "code": "PA",
+          "name": "Pennsylvania"
+        },
+        {
+          "code": "RI",
+          "name": "Rhode Island"
+        },
+        {
+          "code": "SC",
+          "name": "South Carolina"
+        },
+        {
+          "code": "SD",
+          "name": "South Dakota"
+        },
+        {
+          "code": "TN",
+          "name": "Tennessee"
+        },
+        {
+          "code": "TX",
+          "name": "Texas"
+        },
+        {
+          "code": "UT",
+          "name": "Utah"
+        },
+        {
+          "code": "VT",
+          "name": "Vermont"
+        },
+        {
+          "code": "VA",
+          "name": "Virginia"
+        },
+        {
+          "code": "WA",
+          "name": "Washington"
+        },
+        {
+          "code": "WV",
+          "name": "West Virginia"
+        },
+        {
+          "code": "WI",
+          "name": "Wisconsin"
+        },
+        {
+          "code": "WY",
+          "name": "Wyoming"
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "in-state",
+      "label": "Inside Colorado",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "in": [
+          "co-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "co-counties"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "co-counties",
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Colorado counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "co-counties"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "states",
+          "label": "US states (including Colorado; DC counts as Maryland)",
+          "field": "rcvd.loc",
+          "domains": [
+            "us-states"
+          ],
+          "per": "modeGroup",
+          "aliases": {
+            "DC": "MD"
+          }
+        },
+        {
+          "id": "home-state",
+          "label": "Colorado (any Colorado county counts as CO)",
+          "field": "rcvd.loc",
+          "domains": [
+            "co-counties"
+          ],
+          "per": "modeGroup",
+          "countAs": "CO"
+        },
+        {
+          "id": "provinces",
+          "label": "Canadian provinces/territories",
+          "field": "rcvd.loc",
+          "domains": [
+            "ca-provinces"
+          ],
+          "per": "modeGroup"
+        },
+        {
+          "id": "dx",
+          "label": "DX (one multiplier for any DX)",
+          "field": "rcvd.loc",
+          "domains": [
+            "=DX"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": [
+        {
+          "id": "county-activation",
+          "label": "Mobile/portable: 500 points per county activated (15+ QSOs)",
+          "kind": "ruleModule",
+          "ruleModule": "location-activation-bonus",
+          "params": {
+            "points": 500,
+            "minQSOs": 15,
+            "minDistinctStations": 1
+          }
+        },
+        {
+          "id": "county-line",
+          "label": "County line: one QSO per county",
+          "kind": "ruleModule",
+          "ruleModule": "county-line-multi-log",
+          "params": {
+            "maxLocations": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "out-of-state",
+      "label": "Outside Colorado",
+      "appliesWhen": {
+        "field": "sent.loc",
+        "notIn": [
+          "co-counties"
+        ]
+      },
+      "qsoCountsWhen": {
+        "field": "rcvd.loc",
+        "in": [
+          "co-counties"
+        ]
+      },
+      "exchange": {
+        "sent": [
+          {
+            "id": "rst",
+            "label": "RST",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_SENT",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "QTH",
+            "kind": "domain",
+            "domains": [
+              "us-states",
+              "ca-provinces",
+              "=DX"
+            ],
+            "required": true,
+            "adif": "STX_STRING",
+            "cabrilloWidth": 6
+          }
+        ],
+        "received": [
+          {
+            "id": "rst",
+            "label": "Rcv",
+            "kind": "rst",
+            "required": true,
+            "adif": "RST_RCVD",
+            "cabrilloWidth": 3
+          },
+          {
+            "id": "loc",
+            "label": "County",
+            "kind": "domain",
+            "domains": [
+              "co-counties"
+            ],
+            "required": true,
+            "adif": "SRX_STRING",
+            "cabrilloWidth": 6
+          }
+        ]
+      },
+      "points": [
+        {
+          "modeGroups": [
+            "PH"
+          ],
+          "points": 2
+        },
+        {
+          "modeGroups": [
+            "CW"
+          ],
+          "points": 2
+        }
+      ],
+      "multipliers": [
+        {
+          "id": "counties",
+          "label": "Colorado counties",
+          "field": "rcvd.loc",
+          "domains": [
+            "co-counties"
+          ],
+          "per": "modeGroup"
+        }
+      ],
+      "bonuses": []
+    }
+  ],
+  "ruleModules": [
+    "location-activation-bonus",
+    "county-line-multi-log"
+  ],
+  "openQuestions": [
+    "Follows the 2026 rules (revised 2026-08-24), the latest the sponsor has published; the home page gives Saturday, September 11, 2027, and rule 2 holds the event on the second Saturday of September from 2026 on. Re-check if 2027 rules are posted.",
+    "Multipliers are per mode (CW, phone), not per band; Colorado's maximum of 128 per mode (64 counties + 50 states + 13 provinces/territories + DX) means Colorado itself is a state multiplier, modelled as CO counted via any Colorado county.",
+    "The 500-point county activation bonus is for Colorado mobile and portable entries only; the engine pays location-activation-bonus only to mobile/portable station categories, and only the in-state variant carries it.",
+    "County-line stations may claim two or more counties with no stated maximum and are logged as one QSO per county (rule 15); the entry screen takes up to 4 counties (maxLocations 4).",
+    "Digital, repeater, satellite and cross-mode QSOs do not count."
+  ],
+  "group": "state-qso-party",
+  "family": "state-qso-party",
+  "modeGroups": {
+    "PH": [
+      "SSB",
+      "USB",
+      "LSB",
+      "FM",
+      "AM"
+    ],
+    "CW": [
+      "CW"
+    ]
+  },
+  "dupe": {
+    "per": [
+      "band",
+      "modeGroup"
+    ],
+    "locationSensitive": true
+  },
+  "score": {
+    "formula": "qsoPoints * multipliers + bonusPoints"
+  },
+  "cabrillo": {
+    "version": "3.0",
+    "qsoTemplate": "QSO: {freq:5} {mode:2} {date} {time} {mycall:13} {sent.rst:3} {sent.loc:6} {call:13} {rcvd.rst:3} {rcvd.loc:6}",
+    "modeMap": {
+      "SSB": "PH",
+      "USB": "PH",
+      "LSB": "PH",
+      "FM": "FM",
+      "AM": "PH",
+      "CW": "CW",
+      "RTTY": "RY",
+      "PSK31": "DG",
+      "PSK63": "DG",
+      "OLIVIA": "DG",
+      "JS8": "DG",
+      "MFSK": "DG",
+      "FT8": "DG",
+      "FT4": "DG",
+      "CONTESTI": "DG",
+      "HELL": "DG",
+      "SSTV": "DG",
+      "PKT": "DG",
+      "DMR": "FM",
+      "C4FM": "FM",
+      "DSTAR": "FM",
+      "MCW": "CW",
+      "ATV": "DG",
+      "FT2": "DG",
+      "FST4": "DG",
+      "JT4": "DG",
+      "JT9": "DG",
+      "JT65": "DG",
+      "Q65": "DG",
+      "MSK144": "DG"
+    }
+  },
+  "layout": {
+    "entryOrder": [
+      "call",
+      "sent.rst",
+      "rcvd.rst",
+      "rcvd.loc"
+    ],
+    "statusBar": [
+      "band",
+      "mode",
+      "sent.loc",
+      "qsoCount",
+      "multiplierCount",
+      "score"
+    ],
+    "workedGrid": {
+      "field": "rcvd.loc",
+      "columns": 8,
+      "per": "band-modeGroup"
+    }
+  }
+}
