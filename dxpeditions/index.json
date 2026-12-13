@@ -1,0 +1,228 @@
+{
+ "format": 1,
+ "updated": "2026-12-13",
+ "dxpeditions": [
+  {
+   "call": "5R8IC",
+   "location": "Madagascar",
+   "start": "2026-10-25",
+   "end": "2026-12-20"
+  },
+  {
+   "call": "5X7W",
+   "location": "Uganda",
+   "start": "2026-11-08",
+   "end": "2026-12-29"
+  },
+  {
+   "call": "XU7O",
+   "location": "Cambodia",
+   "start": "2026-11-21",
+   "end": "2026-12-31"
+  },
+  {
+   "call": "VP8TAA",
+   "location": "Falkland Is",
+   "start": "2026-11-26",
+   "end": "2026-12-31"
+  },
+  {
+   "call": "VP8TAB",
+   "location": "Falkland Is",
+   "start": "2026-11-26",
+   "end": "2027-01-06"
+  },
+  {
+   "call": "C93PA",
+   "location": "Mozambique",
+   "start": "2026-11-28",
+   "end": "2027-01-31"
+  },
+  {
+   "call": "5H1LM",
+   "location": "Tanzania",
+   "start": "2026-12-06",
+   "end": "2026-12-15"
+  },
+  {
+   "call": "9L1BXU",
+   "location": "Sierra Leone",
+   "start": "2026-12-08",
+   "end": "2026-12-22"
+  },
+  {
+   "call": "C21GD",
+   "location": "Nauru",
+   "start": "2026-12-10",
+   "end": "2026-12-16"
+  },
+  {
+   "call": "VP8THW",
+   "location": "Falkland Is",
+   "start": "2026-12-12",
+   "end": "2027-01-02"
+  },
+  {
+   "call": "ZD7LC",
+   "location": "St Helena",
+   "start": "2026-12-14",
+   "end": "2027-01-01"
+  },
+  {
+   "call": "VP8DPD",
+   "location": "Falkland Is",
+   "start": "2026-12-14",
+   "end": "2027-01-20"
+  },
+  {
+   "call": "5H1RK",
+   "location": "Tanzania",
+   "start": "2026-12-23",
+   "end": "2027-01-06"
+  },
+  {
+   "call": "3D2GE",
+   "location": "Fiji",
+   "start": "2026-12-26",
+   "end": "2027-01-01"
+  },
+  {
+   "call": "C5H",
+   "location": "Gambia",
+   "start": "2026-12-27",
+   "end": "2027-01-03"
+  },
+  {
+   "call": "3D2GE",
+   "location": "Fiji",
+   "start": "2027-01-07",
+   "end": "2027-01-09"
+  },
+  {
+   "call": "T88SM",
+   "location": "Palau",
+   "start": "2027-01-08",
+   "end": "2027-01-14"
+  },
+  {
+   "call": "VU4DX",
+   "location": "Andaman Is",
+   "start": "2027-01-09",
+   "end": "2027-01-17"
+  },
+  {
+   "call": "8P9CB",
+   "location": "Barbados",
+   "start": "2027-01-09",
+   "end": "2027-01-21"
+  },
+  {
+   "call": "VP8TOG",
+   "location": "Falkland Is",
+   "start": "2027-01-10",
+   "end": "2027-10-17"
+  },
+  {
+   "call": "TY5GG",
+   "location": "Benin",
+   "start": "2027-01-10",
+   "end": "2027-04-05"
+  },
+  {
+   "call": "V6XG",
+   "location": "Micronesia",
+   "start": "2027-01-14",
+   "end": "2027-01-22"
+  },
+  {
+   "call": "ZC4A",
+   "location": "Cyprus SBA",
+   "start": "2027-01-16",
+   "end": "2027-01-23"
+  },
+  {
+   "call": "XT2MAX",
+   "location": "Burkina Faso",
+   "start": "2027-01-17",
+   "end": "2027-01-24"
+  },
+  {
+   "call": "3Y0L",
+   "location": "Peter I",
+   "start": "2027-02-01",
+   "end": "2027-02-28"
+  },
+  {
+   "call": "H44MS",
+   "location": "Solomon Is",
+   "start": "2027-02-05",
+   "end": "2027-05-07"
+  },
+  {
+   "call": "T8KT",
+   "location": "Palau",
+   "start": "2027-02-10",
+   "end": "2027-02-18"
+  },
+  {
+   "call": "6O6X",
+   "location": "Somalia",
+   "start": "2027-02-15",
+   "end": "2027-02-27"
+  },
+  {
+   "call": "A52P",
+   "location": "Bhutan",
+   "start": "2027-02-23",
+   "end": "2027-03-09"
+  },
+  {
+   "call": "8Q7HT",
+   "location": "Maldives",
+   "start": "2027-03-01",
+   "end": "2027-03-14"
+  },
+  {
+   "call": "VP0SG",
+   "location": "South Georgia I",
+   "start": "2027-03-12",
+   "end": "2027-03-26"
+  },
+  {
+   "call": "ZC4MK",
+   "location": "Cyprus SBA",
+   "start": "2027-03-21",
+   "end": "2027-03-29"
+  },
+  {
+   "call": "E51RAR",
+   "location": "South Cook Is",
+   "start": "2027-04-12",
+   "end": "2027-04-22"
+  },
+  {
+   "call": "VK2LHW",
+   "location": "Lord Howe I",
+   "start": "2027-05-24",
+   "end": "2027-06-07"
+  },
+  {
+   "call": "VP6W",
+   "location": "Pitcairn I",
+   "start": "2027-05-27",
+   "end": "2027-06-12"
+  },
+  {
+   "call": "9M8T",
+   "location": "East Malaysia",
+   "start": "2027-06-04",
+   "end": "2027-06-20"
+  },
+  {
+   "call": "XU7X",
+   "location": "Cambodia",
+   "start": "2027-11-13",
+   "end": "2027-11-23"
+  }
+ ]
+}

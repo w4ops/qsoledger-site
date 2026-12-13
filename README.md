@@ -1,6 +1,16 @@
 # qsoledger-site
 QSOledger.com marketing site for QSO Ledger, the ham radio logbook for Mac (GitHub Pages)
 
+## Upcoming DXpeditions list
+
+QSO Ledger's Upcoming DXpeditions window, the DXpeditions list in the iPhone/iPad Spots tab, the DXpeditions widget and the DXpedition tag on DX spots all read `https://qsoledger.com/dxpeditions/index.json`, checking it at most every 6 hours.
+
+```json
+{"format": 1, "updated": "2026-12-13", "dxpeditions": [{"call": "3Y0L", "location": "Peter I", "start": "2027-02-01", "end": "2027-02-28"}]}
+```
+
+`start` and `end` are the first and last UTC days on the air. Use full calls only (no bare prefixes like `T8`). Rows whose last day has passed may stay; the app hides them. The list is kept by hand from published announcements and credits NG3K's Announced DX Operations in the app. Don't automate copying from NG3K's page without his permission.
+
 ## Contest definitions feed
 
 QSO Ledger downloads contest definitions from `https://qsoledger.com/contests/RA/`, so new contests reach the app without an App Store release.
