@@ -16,7 +16,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "QSO Ledger", "operatingSystem": "macOS 15 or later, iOS 18 or later, iPadOS 18 or later", "applicationCategory": "UtilitiesApplication", "description": "Native ham radio logbook for Mac, iPhone and iPad with CAT control, CW keying, rotator control, DX clusters, POTA spots, Winter Field Day and ARRL Field Day, awards, iCloud sync and ADIF import, with a layout inspired by N3FJP's AC Log.", "url": "https://qsoledger.com/", "image": "https://qsoledger.com/icon.png", "author": {"@type": "Person", "name": "Mike Turner", "alternateName": "W4OPS"}, "offers": [{"@type": "Offer", "name": "45-day free trial", "price": "0.00", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Unlock QSO Ledger (one-time universal in-app purchase for Mac, iPhone and iPad)", "price": "39.99", "priceCurrency": "USD"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is QSO Ledger affiliated with N3FJP?", "acceptedAnswer": {"@type": "Answer", "text": "No. QSO Ledger is an independent app. It was inspired by the simple, classic layout that made N3FJP's AC Log a favorite: recent contacts on top and entry boxes below. Everything else was designed and built from scratch as a native app for Mac, iPhone and iPad. If you love AC Log on Windows, keep using it. QSO Ledger is for hams who want that same simple way of logging on Apple devices. Layout inspired by N3FJP's AC Log, used with permission from Scott, N3FJP. N3FJP and AC Log are trademarks of N3FJP Software - Affirmatech, Inc. QSO Ledger is not affiliated with or endorsed by N3FJP Software."}}, {"@type": "Question", "name": "Is there an N3FJP logger for Mac?", "acceptedAnswer": {"@type": "Answer", "text": "N3FJP Software makes its loggers for Windows. Mac users have usually run them in Parallels or another Windows virtual machine, or through Wine. A virtual machine means paying for and maintaining a second operating system, Wine can be hit-or-miss, and radio control over USB can be fiddly with either. QSO Ledger is a native Mac logbook with a similar layout, so there's no Windows install and no emulation. Layout inspired by N3FJP's AC Log, used with permission from Scott, N3FJP. N3FJP and AC Log are trademarks of N3FJP Software - Affirmatech, Inc. QSO Ledger is not affiliated with or endorsed by N3FJP Software."}}, {"@type": "Question", "name": "Can I move my N3FJP AC Log contacts (or an earlier beta log) to QSO Ledger?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in a few minutes. Export your log as an ADIF file from AC Log, any other logger, or an earlier QSO Ledger build, then choose File → Import ADIF… or drag the file onto the QSO Ledger window. This version of QSO Ledger uses a new iCloud container, so existing logs from earlier builds move over the same way by ADIF export and import. Your original file isn't changed, and your WAS, DXCC and grid progress is worked out right away."}}, {"@type": "Question", "name": "Does QSO Ledger work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your logbook is stored on your Mac, iPhone and iPad, so logging, award tracking, search and ADIF import and export all work with no internet: in the shack, at a park, on a hilltop or at Field Day. DX cluster and POTA spots, callbook lookups, iCloud sync and eLog uploads pick up again when you're back online."}}, {"@type": "Question", "name": "Does it support POTA, CAT control, CW and DX clusters?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. On the Mac, CAT control works with Icom, Kenwood, Elecraft and current Yaesu over USB, plus FlexRadio over the network, Hamlib rigctld, flrig and TCI; CW keys through your radio or a K1EL WinKeyer with F1–F8 messages; and multiple DX clusters run alongside live POTA spots. On iPhone and iPad, you can find nearby POTA parks by GPS (including two-fers), view live POTA and DX spots, and connect to an IC-705 over Bluetooth or FlexRadio and TCI over Wi-Fi."}}, {"@type": "Question", "name": "Which Apple devices does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "Any Mac running macOS 15 Sequoia or later (runs natively on Apple Silicon and Intel Macs), and any iPhone or iPad running iOS 18 / iPadOS 18 or later."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "QSO Ledger is coming soon to the App Store in the United States and Canada. Free to download. Every feature free for 45 days. After that, keep logging for free (15 new contacts a day), or unlock everything once for $39.99. One purchase covers your Mac, iPhone and iPad on the same Apple Account. Free updates for life. No subscription."}}, {"@type": "Question", "name": "Where is my log stored, and how is it backed up?", "acceptedAnswer": {"@type": "Answer", "text": "Your log stays on your devices and your own iCloud. It only goes somewhere else when you upload to an online logbook or look up a call. On the Mac, QSO Ledger saves after every contact, keeps every edit in the contact's history, and saves automatic ADIF backups daily, weekly or on quit to a folder you choose (keeping the last 7 by default). Restore from Backup only adds missing contacts and never deletes anything. Time Machine covers your log too, and you can export ADIF anytime."}}, {"@type": "Question", "name": "Does it support Field Day or contests?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Field Day, Winter Field Day and the contests in the QSO Ledger feed have their own screens with dupe checking, a live score and Cabrillo export. New contests arrive through the feed with no app update."}}, {"@type": "Question", "name": "How do I report a bug or request a feature?", "acceptedAnswer": {"@type": "Answer", "text": "Email support@qsoledger.com or post in the Facebook group (facebook.com/groups/qsoledger). Include your macOS, iOS or iPadOS version and what you were doing, and attach a screenshot if you can."}}]}]}
 </script>
-<link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css?v=3">
 </head><body>
 <nav><div class="wrap">
  <div class="navl"><a class="brand" href="/"><img src="icon.png" alt="">QSO Ledger</a><a class="fb" href="https://www.facebook.com/groups/qsoledger/" target="_blank" rel="noopener">Facebook group ↗</a></div>
@@ -70,6 +70,10 @@
 </div></section>
 
 <section id="apple"><div class="wrap two">
+ <figure>
+  <img class="shot" src="shots/apple-devices.png" width="1600" height="968" loading="lazy" alt="QSO Ledger running on Mac, iPad and iPhone">
+  <figcaption class="cap">QSO Ledger on Mac, iPad and iPhone — synced through your own iCloud.</figcaption>
+ </figure>
  <div>
   <div class="eyebrow" style="color:var(--gold)">Built for Apple</div>
   <h2>From the shack to the field.</h2>
@@ -78,24 +82,20 @@
   <p>Your log syncs through your own iCloud account. Log in the field, and it's on your Mac when you get home. No signal? Keep logging, and it catches up when you're back online.</p>
   <p><b>One purchase covers Mac, iPhone and iPad.</b> <a href="features/apple.html">Explore Mac, iPhone and iPad logging →</a></p>
  </div>
- <figure>
-  <img class="shot" src="shots/apple-devices.png" width="1600" height="968" loading="lazy" alt="QSO Ledger running on Mac, iPad and iPhone">
-  <figcaption class="cap">QSO Ledger on Mac, iPad and iPhone — synced through your own iCloud.</figcaption>
- </figure>
 </div></section>
 
 <section id="windows"><div class="wrap two">
- <figure>
-  <img class="shot" src="shots/navy.png" width="1552" height="1012" loading="lazy" alt="A QSO Ledger log in the Navy colors: recent contacts on top, entry fields below">
- </figure>
  <div>
   <div class="eyebrow" style="color:var(--gold)">Coming from Windows?</div>
-  <h2>Your contacts have a new home.</h2>
+  <h2>Everything you love about logging, now on Mac.</h2>
   <p>If you've spent years with a Windows logger, you'll feel right at home here. Recent contacts are on top, entry fields are below, and everything is built for the keyboard. You don't need a virtual machine, Wine or a second computer in the shack.</p>
   <p>Moving your log is simple. Export an ADIF file from your old logger, drag it into QSO Ledger, and your contacts are ready to go. Your LoTW, QRZ, eQSL and Club Log accounts work the same as before.</p>
   <p>Many of the programs you already use can connect too. WSJT-X and JTDX work out of the box, and QSO Ledger supports the N3FJP API, so most programs written to send contacts to N3FJP software can send them to QSO Ledger.</p>
   <p><b>Years of contacts. One drag and drop.</b> <a href="guides/import-adif.html">How to import your log →</a></p>
  </div>
+ <figure>
+  <img class="shot" src="shots/navy.png" width="1552" height="1012" loading="lazy" alt="A QSO Ledger log in the Navy colors: recent contacts on top, entry fields below">
+ </figure>
 </div></section>
 
 <section id="features" class="ledger"><div class="wrap center">
