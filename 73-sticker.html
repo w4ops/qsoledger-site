@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>73 · Claim Your QSO Ledger Sticker</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css?v=3"><style>
+.sticker-card{max-width:640px;background:#fff;border:1px solid rgba(24,63,53,.14);border-radius:14px;padding:28px 28px 24px;box-shadow:0 8px 28px rgba(24,63,53,.06);margin-top:20px}
+.sticker-morse{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.18em;color:var(--gold);font-weight:700;font-size:14px;margin-bottom:6px}
+.sticker-form{display:grid;gap:14px;margin-top:18px}
+.sticker-form label{display:grid;gap:6px;font-weight:600;font-size:14px;color:var(--ink)}
+.sticker-form input,.sticker-form textarea{font:inherit;font-weight:400;padding:10px 12px;border:1px solid rgba(24,63,53,.22);border-radius:8px;background:#fdfcf9;color:var(--ink)}
+.sticker-form input:focus,.sticker-form textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.sticker-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sticker-row-3{display:grid;grid-template-columns:1.2fr .9fr .9fr;gap:12px}
+@media(max-width:600px){.sticker-row,.sticker-row-3{grid-template-columns:1fr}}
+.sticker-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px}
+.sticker-btn{appearance:none;border:0;border-radius:9px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer;background:var(--pine,#183f35);color:#fff}
+.sticker-btn:hover{opacity:.92}
+.sticker-btn.secondary{background:transparent;color:var(--pine,#183f35);border:1px solid rgba(24,63,53,.28)}
+.sticker-note{font-size:13px;color:var(--muted,#5a6661);margin-top:14px}
+.sticker-status{font-size:14px;font-weight:600;color:var(--pine,#183f35);min-height:1.2em}
+</style></head><body>
+<nav><div class="wrap"><div class="navl"><a class="brand" href="index.html"><img src="icon.png" alt="">QSO Ledger</a><a class="fb" href="https://www.facebook.com/groups/qsoledger/" target="_blank" rel="noopener">Facebook group ↗</a></div><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#download">Download</a></li><li><a href="getting-started.html">Get Started</a></li><li><a href="faq.html">FAQ</a></li><li><a href="support.html">Support</a></li></ul></div></nav>
+<section><div class="wrap">
+ <div class="sticker-morse">--... ...--</div>
+ <h1 class="pagehead" style="margin-top:0">73! You found the secret.</h1>
+ <p>Thanks for exploring QSO Ledger. Fill in your callsign and mailing address below and we'll drop a free QSO Ledger sticker in the mail while supplies last.</p>
+ <div class="sticker-card">
+  <form id="stickerForm" class="sticker-form" action="mailto:support@qsoledger.com?subject=QSO%20Ledger%20Sticker%20Claim%20(73)" method="post" enctype="text/plain">
+   <div class="sticker-row">
+    <label>Callsign <input id="callsign" name="Callsign" type="text" placeholder="W4OPS" autocomplete="off" autocapitalize="characters"></label>
+    <label>Name <input id="name" name="Name" type="text" placeholder="Your name" required autocomplete="name"></label>
+   </div>
+   <label>Street address <input id="street" name="Street" type="text" placeholder="123 Radio Ln" required autocomplete="street-address"></label>
+   <div class="sticker-row-3">
+    <label>City <input id="city" name="City" type="text" placeholder="City" required autocomplete="address-level2"></label>
+    <label>State / Province <input id="state" name="State" type="text" placeholder="ST" required autocomplete="address-level1"></label>
+    <label>ZIP / Postal <input id="postal" name="Postal" type="text" placeholder="12345" required autocomplete="postal-code"></label>
+   </div>
+   <label>Country <input id="country" name="Country" type="text" value="USA" required autocomplete="country-name"></label>
+   <label>Note (optional) <textarea id="note" name="Note" rows="2" placeholder="How you found it or what you're logging with QSO Ledger"></textarea></label>
+   <div class="sticker-actions">
+    <button type="submit" class="sticker-btn">Send Sticker Request by Email</button>
+    <button type="button" id="copyBtn" class="sticker-btn secondary">Copy Details for Webmail</button>
+   </div>
+   <div id="status" class="sticker-status" aria-live="polite"></div>
+  </form>
+  <p class="sticker-note">Opens your email app addressed to <a href="mailto:support@qsoledger.com">support@qsoledger.com</a> (or use Copy Details if you prefer Gmail/webmail). Your address is only used to mail your sticker and is never shared.</p>
+ </div>
+</div></section>
+<footer><div class="wrap">
+ <span>© 2026 QSO Ledger · Built by W4OPS</span>
+ <span><a href="privacy.html">Privacy</a><a href="faq.html">FAQ</a><a href="support.html">Support</a><a href="getting-started.html">Get Started</a><a href="https://www.facebook.com/groups/qsoledger/">Facebook group</a><a href="releases.html">Release notes</a></span>
+</div></footer>
+<script>
+(function(){
+ var form=document.getElementById('stickerForm');
+ var copyBtn=document.getElementById('copyBtn');
+ var status=document.getElementById('status');
+ function buildBody(){
+  var call=(document.getElementById('callsign').value||'').trim().toUpperCase();
+  var name=(document.getElementById('name').value||'').trim();
+  var street=(document.getElementById('street').value||'').trim();
+  var city=(document.getElementById('city').value||'').trim();
+  var state=(document.getElementById('state').value||'').trim();
+  var postal=(document.getElementById('postal').value||'').trim();
+  var country=(document.getElementById('country').value||'').trim();
+  var note=(document.getElementById('note').value||'').trim();
+  var cityLine=[city,state].filter(Boolean).join(', ')+(postal?' '+postal:'');
+  var lines=[
+   'QSO Ledger Sticker Claim (73 Easter Egg)',
+   '',
+   'Callsign: '+(call||'(none)'),
+   'Name: '+name,
+   'Address:',
+   street,
+   cityLine,
+   country
+  ];
+  if(note){lines.push('','Note: '+note);}
+  return {call:call,body:lines.join('\n')};
+ }
+ form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var data=buildBody();
+  var subject='QSO Ledger Sticker Claim'+(data.call?' ('+data.call+')':' (73)');
+  window.location.href='mailto:support@qsoledger.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(data.body);
+  status.textContent='Opening your email app — hit Send to claim your sticker!';
+ });
+ copyBtn.addEventListener('click',function(){
+  if(!form.reportValidity())return;
+  var data=buildBody();
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+   navigator.clipboard.writeText('To: support@qsoledger.com\nSubject: QSO Ledger Sticker Claim'+(data.call?' ('+data.call+')':' (73)')+'\n\n'+data.body).then(function(){
+    status.textContent='Copied! Paste into an email to support@qsoledger.com.';
+   }).catch(function(){
+    status.textContent='Could not copy automatically — please email your details to support@qsoledger.com.';
+   });
+  }else{
+   status.textContent='Email your details to support@qsoledger.com.';
+  }
+ });
+})();
+</script></body></html>
